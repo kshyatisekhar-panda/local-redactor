@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+eval/results/*.tmp.json
+.claude/
+.vscode/
+*.log
+.DS_Store
+scratch/
