@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      The page may only talk to itself and to Hugging Face, where the model files live.
+      Even a bug in this code could not send your text anywhere else.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="Redact personal data from Swedish and English text in your browser before you paste it into ChatGPT or Claude, then put the real values back into the answer." />
+    <title>Local Redactor</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#input">Skip to the text box</a>
+    <header class="site">
+      <div class="wrap">
+        <div class="brand">
+          <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="26" height="5" rx="2.5" /><rect x="3" y="15" width="16" height="5" rx="2.5" class="soft" /><rect x="3" y="23" width="21" height="5" rx="2.5" /></svg>
+          <div>
+            <h1>Local Redactor</h1>
+            <p class="tagline">Hide personal data before you paste text into an AI chat. Everything runs in this tab.</p>
+          </div>
+        </div>
+        <section class="model" aria-labelledby="model-title">
+          <h2 id="model-title" class="visually-hidden">Name detection model</h2>
+          <div class="model-row">
+            <span id="model-badge" class="badge">Rules only</span>
+            <span id="model-text" class="model-text">Numbers, emails and addresses are found by rules. Names need the model.</span>
+          </div>
+          <div class="model-row">
+            <button id="model-load" type="button" class="btn primary small">Turn on name detection</button>
+            <label class="check"><input id="model-webgpu" type="checkbox" checked /> Use WebGPU when available</label>
+          </div>
+          <div id="model-progress" class="progress" hidden>
+            <div class="bar"><span id="model-progress-bar"></span></div>
+            <span id="model-progress-text" class="muted small"></span>
+          </div>
+          <p class="muted small privacy">The model downloads once from Hugging Face and your browser keeps it. Your text never leaves this device.</p>
+        </section>
+      </div>
+    </header>
+
+    <main class="wrap grid">
+      <section class="panel" aria-labelledby="step1">
+        <div class="panel-head">
+          <h2 id="step1"><span class="step">1</span> Paste your text</h2>
+          <div class="actions">
+            <button type="button" class="btn ghost small" data-example="sv">Swedish example</button>
+            <button type="button" class="btn ghost small" data-example="en">English example</button>
+            <button type="button" id="clear-input" class="btn ghost small">Clear</button>
+          </div>
+        </div>
+        <label for="input" class="visually-hidden">Text to redact</label>
+        <textarea id="input" spellcheck="false" placeholder="Paste an email, a support ticket or meeting notes. Swedish and English both work."></textarea>
+        <p class="muted small" id="input-hint">Tip: press Ctrl + Enter to copy the redacted text.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="step2">
+        <div class="panel-head">
+          <h2 id="step2"><span class="step">2</span> Review what gets hidden</h2>
+          <span id="detect-status" class="muted small" aria-live="polite"></span>
+        </div>
+        <fieldset class="legend">
+          <legend class="visually-hidden">Types to redact</legend>
+          <div id="legend"></div>
+        </fieldset>
+        <div id="review" class="review" tabindex="-1" aria-describedby="review-help"></div>
+        <p id="review-help" class="muted small">Select a highlight to keep that value visible everywhere. Select any other text with the mouse to hide it too.</p>
+        <div id="selection-bar" class="selection-bar" hidden>
+          <span class="small">Hide <strong id="selection-text"></strong> as</span>
+          <label for="selection-type" class="visually-hidden">Type</label>
+          <select id="selection-type"></select>
+          <button id="selection-add" type="button" class="btn primary small">Hide it</button>
+        </div>
+        <details class="manual">
+          <summary>Add a value by typing it</summary>
+          <form id="term-form" class="term-form">
+            <label for="term-text">Value to hide</label>
+            <input id="term-text" type="text" autocomplete="off" />
+            <label for="term-type">Type</label>
+            <select id="term-type"></select>
+            <button type="submit" class="btn small">Add</button>
+          </form>
+        </details>
+        <div id="choices" class="choices"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="step3">
+        <div class="panel-head">
+          <h2 id="step3"><span class="step">3</span> Copy the redacted text</h2>
+          <button id="copy-output" type="button" class="btn primary small">Copy</button>
+        </div>
+        <label for="output" class="visually-hidden">Redacted text</label>
+        <textarea id="output" readonly spellcheck="false" placeholder="The redacted text appears here."></textarea>
+        <p id="output-summary" class="muted small" aria-live="polite"></p>
+      </section>
+
+      <section class="panel" aria-labelledby="step4">
+        <div class="panel-head">
+          <h2 id="step4"><span class="step">4</span> Put the real values back</h2>
+          <button id="copy-restored" type="button" class="btn small">Copy</button>
+        </div>
+        <label for="answer" class="field-label">Paste the AI's answer</label>
+        <textarea id="answer" spellcheck="false" placeholder="Paste the reply that contains [PERSON_1] and friends."></textarea>
+        <label for="restored" class="field-label">With real values</label>
+        <textarea id="restored" readonly spellcheck="false"></textarea>
+        <p id="restore-summary" class="muted small" aria-live="polite"></p>
+      </section>
+
+      <section class="panel wide" aria-labelledby="mapping-title">
+        <details id="mapping">
+          <summary><span id="mapping-title" class="summary-title">Placeholder mapping</span> <span id="mapping-count" class="muted small"></span></summary>
+          <p class="muted small">Kept in memory only. It is gone when you close or reload this tab, or press the button below.</p>
+          <div class="table-wrap"><table><thead><tr><th scope="col">Placeholder</th><th scope="col">Real value</th></tr></thead><tbody id="mapping-body"></tbody></table></div>
+        </details>
+        <button id="forget" type="button" class="btn danger small">Forget everything</button>
+      </section>
+    </main>
+
+    <footer class="wrap site-foot">
+      <p class="muted small">No backend, no analytics, no cookies, nothing saved. The page's security policy only allows connections to this site and to Hugging Face for the model files. Detection is good, not perfect: always read the result before you share it.</p>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
