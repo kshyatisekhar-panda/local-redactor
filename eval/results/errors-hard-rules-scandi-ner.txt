@@ -1,0 +1,12 @@
+hard-sv-01  MISSED PERSON "björn"
+hard-sv-03  MISSED PERSON "Lindgren"  (got PERSON "fru Lindgren")
+hard-sv-05  MISSED EMAIL "erik punkt sandberg at example punkt com"  (got PERSON "erik punkt sandberg")
+hard-sv-09  MISSED PERSON "Ola Nordmann"
+hard-sv-11  MISSED PERSON "oskar.nyberg"  (got PERSON "oskar")
+hard-en-01  MISSED PERSON "bill"
+hard-en-01  MISSED PERSON "hope"
+hard-en-01  MISSED PERSON "bill"
+hard-en-02  MISSED ORG "Pinecrest Medical"  (got LOCATION "Pinecrest Medical")
+hard-en-05  MISSED PERSON "Priya"  (got ORG "Priya")
+hard-en-08  MISSED LOCATION "Washington"  (got ORG "Washington")
+hard-en-13  MISSED PERSON "Ashworth"  (got PERSON "Mr Ashworth")

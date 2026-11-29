@@ -1,0 +1,108 @@
+[
+  {
+    "name": "rules only",
+    "examples": 176,
+    "perType": {
+      "PERSON": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 328
+      },
+      "LOCATION": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 96
+      },
+      "ORG": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 120
+      },
+      "PHONE": {
+        "tp": 76,
+        "fp": 0,
+        "fn": 0
+      },
+      "EMAIL": {
+        "tp": 76,
+        "fp": 0,
+        "fn": 0
+      },
+      "PERSONNUMMER": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "IBAN": {
+        "tp": 28,
+        "fp": 0,
+        "fn": 0
+      },
+      "ADDRESS": {
+        "tp": 68,
+        "fp": 0,
+        "fn": 0
+      },
+      "ORGNR": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "POSTCODE": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "IP": {
+        "tp": 24,
+        "fp": 0,
+        "fn": 0
+      },
+      "SAMORDNINGSNUMMER": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "CARD": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "URL": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "perLang": {
+      "sv": {
+        "tp": 192,
+        "fp": 0,
+        "fn": 268
+      },
+      "en": {
+        "tp": 164,
+        "fp": 0,
+        "fn": 276
+      }
+    },
+    "names": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 544
+    },
+    "overall": {
+      "tp": 356,
+      "fp": 0,
+      "fn": 544
+    },
+    "chars": {
+      "goldChars": 12630,
+      "coveredChars": 6515,
+      "predictedChars": 6515,
+      "correctChars": 6515
+    },
+    "msPerText": 0.17680681818181815,
+    "errorCount": 544
+  }
+]

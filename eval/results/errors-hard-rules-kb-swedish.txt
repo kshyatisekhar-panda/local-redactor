@@ -1,0 +1,23 @@
+hard-sv-01  MISSED PERSON "anna-karin ek-lund"  (got PERSON "karin")
+hard-sv-01  MISSED PERSON "björn"
+hard-sv-03  MISSED PERSON "Lindgren"  (got PERSON "fru Lindgren")
+hard-sv-04  EXTRA  PERSON "MVH" (model)
+hard-sv-05  MISSED EMAIL "erik punkt sandberg at example punkt com"
+hard-sv-07  EXTRA  LOCATION "Malmökontoret" (model)
+hard-sv-11  MISSED PERSON "oskar.nyberg"
+hard-en-01  MISSED PERSON "bill"
+hard-en-01  MISSED PERSON "hope"
+hard-en-01  MISSED PERSON "bill"
+hard-en-02  MISSED ORG "Pinecrest Medical"
+hard-en-05  MISSED ORG "Copperleaf Consulting"
+hard-en-05  MISSED PERSON "Priya"
+hard-en-07  MISSED PERSON "KWAME MENSAH"
+hard-en-07  MISSED ORG "Brightmoor Systems"
+hard-en-08  MISSED LOCATION "Washington"
+hard-en-08  MISSED PERSON "Georgia"  (got LOCATION "Georgia")
+hard-en-08  MISSED PERSON "Austin"
+hard-en-12  MISSED ORG "Redwater Logistics"
+hard-en-12  MISSED ORG "Ashford & Lowe"  (got PERSON "Ashford & Lowe")
+hard-en-13  MISSED PERSON "Ashworth"  (got PERSON "Mr Ashworth")
+hard-en-15  MISSED ORG "Kestrel Payroll Oy"
+hard-en-15  MISSED PERSON "Mei"

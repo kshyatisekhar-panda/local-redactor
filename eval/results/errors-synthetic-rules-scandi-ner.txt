@@ -1,0 +1,36 @@
+sv-01-4  MISSED ORG "Skärgårdens Elservice"  (got ORG "Skärgårdens")
+sv-03-4  MISSED ORG "Solvik Tandvård"  (got PERSON "Solvik Tandvård")
+sv-05-4  MISSED ORG "Västanvind Försäkring"  (got ORG "Västanvind")
+sv-06-2  MISSED PERSON "Lucas Thornton"  (got ORG "Lucas Thornton")
+sv-14-3  MISSED ORG "Kvarnbo Redovisning"  (got ORG "Kvarnbo")
+sv-15-1  MISSED ORG "Västanvind Försäkring"  (got ORG "Västanvind")
+sv-15-3  MISSED ORG "Västanvind Försäkring"  (got ORG "Västanvind")
+sv-15-4  MISSED ORG "Kvarnbo Redovisning"  (got ORG "Kvarnbo")
+sv-17-1  MISSED PERSON "Sara Nordin"  (got PERSON "Ordförande Sara Nordin")
+sv-17-2  MISSED PERSON "Hanna Hassan"  (got PERSON "Ordförande Hanna Hassan")
+sv-17-3  MISSED PERSON "Märta Sjöberg"  (got PERSON "Ordförande Märta Sjöberg")
+sv-17-4  MISSED PERSON "Olof Nowak"  (got PERSON "Ordförande Olof Nowak")
+sv-18-3  MISSED PERSON "Klara Nordin"  (got ORG "Klara Nordin")
+sv-18-4  MISSED PERSON "Kwame Thornton"  (got ORG "Kwame Thornton")
+sv-20-3  MISSED ORG "Skärgårdens Elservice"  (got ORG "Skärgårdens")
+en-01-1  MISSED ORG "Oakhurst Lettings"  (got PERSON "Oakhurst")
+en-01-2  MISSED ORG "Ashford & Lowe"  (got PERSON "Ashford & Lowe")
+en-01-4  MISSED PERSON "Oliver"
+en-01-4  MISSED ORG "Pinecrest Medical"
+en-03-1  MISSED LOCATION "Manchester"
+en-03-2  MISSED LOCATION "London"
+en-03-3  MISSED LOCATION "Glasgow"
+en-03-4  MISSED LOCATION "Bristol"
+en-04-1  MISSED LOCATION "Stockholm"  (got ORG "Stockholm")
+en-04-2  MISSED LOCATION "Dublin"  (got ORG "Dublin")
+en-04-3  MISSED LOCATION "Dublin"
+en-04-4  MISSED LOCATION "Cardiff"  (got ORG "Cardiff")
+en-06-2  MISSED ORG "Pinecrest Medical"  (got ORG "Pinecrest")
+en-08-4  MISSED ORG "Kestrel Payroll"
+en-17-1  MISSED ORG "Copperleaf Consulting"
+en-17-3  MISSED ORG "Harrowgate Software"
+en-17-4  MISSED ORG "Bluefin Analytics"
+en-18-1  MISSED ORG "Bluefin Analytics"
+en-18-2  MISSED ORG "Redwater Logistics"
+en-18-3  MISSED ORG "Kestrel Payroll"
+en-20-3  MISSED LOCATION "Göteborg"

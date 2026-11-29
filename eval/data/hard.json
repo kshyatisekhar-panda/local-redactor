@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hard-sv-01",
+    "lang": "sv",
+    "text": "tjena! pratade med anna-karin ek-lund igår, hon ringer från 0701740655 imorn. hälsa björn",
+    "labels": [["PERSON", "anna-karin ek-lund"], ["PHONE", "0701740655"], ["PERSON", "björn"]]
+  },
+  {
+    "id": "hard-sv-02",
+    "lang": "sv",
+    "text": "Hej! Jag heter Stig Björk och bor på Kungsgatan 5 i Uppsala. Mitt personnummer är 199011172385, tack för hjälpen.",
+    "labels": [["PERSON", "Stig Björk"], ["ADDRESS", "Kungsgatan 5"], ["LOCATION", "Uppsala"], ["PERSONNUMMER", "199011172385"]]
+  },
+  {
+    "id": "hard-sv-03",
+    "lang": "sv",
+    "text": "Ärende 20240115-0042 gäller fakturan från Region Stockholm. Handläggare: fru Lindgren, tfn 08-46 500 412.",
+    "labels": [["ORG", "Region Stockholm"], ["PERSON", "Lindgren"], ["PHONE", "08-46 500 412"]]
+  },
+  {
+    "id": "hard-sv-04",
+    "lang": "sv",
+    "text": "MVH\nMÄRTA HOLMGREN\nEkonomiansvarig, Granskog Data AB\nBox 1234, 111 22 Stockholm\nOrg.nr 5590123450",
+    "labels": [["PERSON", "MÄRTA HOLMGREN"], ["ORG", "Granskog Data AB"], ["ADDRESS", "Box 1234, 111 22 Stockholm"], ["ORGNR", "5590123450"]]
+  },
+  {
+    "id": "hard-sv-05",
+    "lang": "sv",
+    "text": "Kan du maila mig på erik punkt sandberg at example punkt com? Min gamla adress erik.s@example.org funkar inte längre.",
+    "labels": [["EMAIL", "erik punkt sandberg at example punkt com"], ["EMAIL", "erik.s@example.org"]]
+  },
+  {
+    "id": "hard-sv-06",
+    "lang": "sv",
+    "text": "Patienten (pnr 981285-2391) kom in akut. Anhörig är dottern Ebba, nås på +46 (0)70-174 06 61. Remitterande enhet Tallåsen Vårdcentral i Umeå.",
+    "labels": [["SAMORDNINGSNUMMER", "981285-2391"], ["PERSON", "Ebba"], ["PHONE", "+46 (0)70-174 06 61"], ["ORG", "Tallåsen Vårdcentral"], ["LOCATION", "Umeå"]]
+  },
+  {
+    "id": "hard-sv-07",
+    "lang": "sv",
+    "text": "Rose och Mark från Malmökontoret kommer på julbordet. Rosa ska ta med glögg.",
+    "labels": [["PERSON", "Rose"], ["PERSON", "Mark"], ["PERSON", "Rosa"]]
+  },
+  {
+    "id": "hard-sv-08",
+    "lang": "sv",
+    "text": "Lönen för december betalas ut den 25:e. Kontakta löneavdelningen om du har frågor om semesterersättning eller friskvårdsbidrag.",
+    "labels": []
+  },
+  {
+    "id": "hard-sv-09",
+    "lang": "sv",
+    "text": "Hyran 8 450 kr ska betalas till bankgiro 5050-1055 eller IBAN NO93 8601 1117 947 för den norska hyresvärden Ola Nordmann.",
+    "labels": [["IBAN", "NO93 8601 1117 947"], ["PERSON", "Ola Nordmann"]]
+  },
+  {
+    "id": "hard-sv-10",
+    "lang": "sv",
+    "text": "Sjöberg ringde igen om bygglovet på Ängsvägen 12 B. Hon vill att vi återkommer före fredag. Ring 031-390 06 77.",
+    "labels": [["PERSON", "Sjöberg"], ["ADDRESS", "Ängsvägen 12 B"], ["PHONE", "031-390 06 77"]]
+  },
+  {
+    "id": "hard-sv-11",
+    "lang": "sv",
+    "text": "Inloggningen från 203.0.113.77 kl 03:12 ser misstänkt ut. Användare: oskar.nyberg. Spärra kontot och meddela Fredrik på säkerhet.",
+    "labels": [["IP", "203.0.113.77"], ["PERSON", "oskar.nyberg"], ["PERSON", "Fredrik"]]
+  },
+  {
+    "id": "hard-sv-12",
+    "lang": "sv",
+    "text": "Version 19.12.12 av appen släpptes 2026-03-01. Byggnummer 4111111111111112 är ett internt testvärde.",
+    "labels": []
+  },
+  {
+    "id": "hard-sv-13",
+    "lang": "sv",
+    "text": "Jag vill reklamera skorna. Ordernummer 8812281234. Leveransadress: Hamngatan 3, lgh 1201, 211 22 Malmö. /Göran",
+    "labels": [["ADDRESS", "Hamngatan 3, lgh 1201, 211 22 Malmö"], ["PERSON", "Göran"]]
+  },
+  {
+    "id": "hard-sv-14",
+    "lang": "sv",
+    "text": "Kortet som slutar på 4444 är spärrat. Fullständigt nummer 5555-5555-5555-4444 får inte skickas i mejl.",
+    "labels": [["CARD", "5555-5555-5555-4444"]]
+  },
+  {
+    "id": "hard-sv-15",
+    "lang": "sv",
+    "text": "Ny konsult från Fjällvind Konsult AB (556721-0934): Aleksandra Nowak, aleksandra.nowak@example.com, github.com/anowak-dev",
+    "labels": [["ORG", "Fjällvind Konsult AB"], ["ORGNR", "556721-0934"], ["PERSON", "Aleksandra Nowak"], ["EMAIL", "aleksandra.nowak@example.com"], ["URL", "github.com/anowak-dev"]]
+  },
+  {
+    "id": "hard-en-01",
+    "lang": "en",
+    "text": "spoke to bill and hope this morning, bill said he'd send the contract to hope.gallagher@example.net by friday",
+    "labels": [["PERSON", "bill"], ["PERSON", "hope"], ["EMAIL", "hope.gallagher@example.net"]]
+  },
+  {
+    "id": "hard-en-02",
+    "lang": "en",
+    "text": "Dr. Kowalski will see the patient at Pinecrest Medical on Thursday. Call the ward on 0113 496 0123 ext 4.",
+    "labels": [["PERSON", "Kowalski"], ["ORG", "Pinecrest Medical"], ["PHONE", "0113 496 0123"]]
+  },
+  {
+    "id": "hard-en-03",
+    "lang": "en",
+    "text": "Please update my address to Flat 3, 47 Mill Road, Cambridge CB1 2AB. Old address was 12 Station Rd, Leeds.",
+    "labels": [["ADDRESS", "Flat 3, 47 Mill Road, Cambridge CB1 2AB"], ["ADDRESS", "12 Station Rd, Leeds"]]
+  },
+  {
+    "id": "hard-en-04",
+    "lang": "en",
+    "text": "Hi team, the Q3 numbers are in. Revenue was up 12.5% and churn fell to 2.1%. Great work everyone, see you at the offsite.",
+    "labels": []
+  },
+  {
+    "id": "hard-en-05",
+    "lang": "en",
+    "text": "Transfer to DK50 0040 0440 1162 43 (Copperleaf Consulting) was rejected. Contact Priya in finance, priya@example.com.",
+    "labels": [["IBAN", "DK50 0040 0440 1162 43"], ["ORG", "Copperleaf Consulting"], ["PERSON", "Priya"], ["EMAIL", "priya@example.com"]]
+  },
+  {
+    "id": "hard-en-06",
+    "lang": "en",
+    "text": "Server logs show requests from 2001:db8:85a3::8a2e:370:7334 and 198.51.100.23 hitting /api/users/1043 at 10:42:17.",
+    "labels": [["IP", "2001:db8:85a3::8a2e:370:7334"], ["IP", "198.51.100.23"]]
+  },
+  {
+    "id": "hard-en-07",
+    "lang": "en",
+    "text": "Thanks,\nKWAME MENSAH\nHead of Data | Brightmoor Systems\nM: +44 (0)7700 900 412\nhttps://www.linkedin.com/in/kwame-mensah-data",
+    "labels": [["PERSON", "KWAME MENSAH"], ["ORG", "Brightmoor Systems"], ["PHONE", "+44 (0)7700 900 412"], ["URL", "https://www.linkedin.com/in/kwame-mensah-data"]]
+  },
+  {
+    "id": "hard-en-08",
+    "lang": "en",
+    "text": "Jordan from Paris joined the Washington team. Georgia will mentor him until Austin is back.",
+    "labels": [["PERSON", "Jordan"], ["LOCATION", "Paris"], ["LOCATION", "Washington"], ["PERSON", "Georgia"], ["PERSON", "Austin"]]
+  },
+  {
+    "id": "hard-en-09",
+    "lang": "en",
+    "text": "The Swedish employee's personal number is 19861270-2392 according to HR, but her colleague Anders says it is a coordination number.",
+    "labels": [["SAMORDNINGSNUMMER", "19861270-2392"], ["PERSON", "Anders"]]
+  },
+  {
+    "id": "hard-en-10",
+    "lang": "en",
+    "text": "Order #4839201 shipped. Tracking code 1Z999AA10123456784. Your invoice INV-2026-0042 for $1,299.00 is attached.",
+    "labels": []
+  },
+  {
+    "id": "hard-en-11",
+    "lang": "en",
+    "text": "Can you book a table for Rachel O'Brien and her partner at 7pm? Her mobile is 07700 900 233 and she's allergic to nuts.",
+    "labels": [["PERSON", "Rachel O'Brien"], ["PHONE", "07700 900 233"]]
+  },
+  {
+    "id": "hard-en-12",
+    "lang": "en",
+    "text": "Meeting moved: Oliver Chen (Redwater Logistics) and Siobhan Doyle (Ashford & Lowe) will dial in from Dublin.",
+    "labels": [["PERSON", "Oliver Chen"], ["ORG", "Redwater Logistics"], ["PERSON", "Siobhan Doyle"], ["ORG", "Ashford & Lowe"], ["LOCATION", "Dublin"]]
+  },
+  {
+    "id": "hard-en-13",
+    "lang": "en",
+    "text": "Card 3782 822463 10005 was declined for customer ref 55512. The cardholder, Mr Ashworth, asked us to call (415) 555-0172.",
+    "labels": [["CARD", "3782 822463 10005"], ["PERSON", "Ashworth"], ["PHONE", "(415) 555-0172"]]
+  },
+  {
+    "id": "hard-en-14",
+    "lang": "en",
+    "text": "Reset link: https://app.example.com/reset?email=grace.turner%40example.com&token=8f3a2c. Do not share this with anyone.",
+    "labels": [["URL", "https://app.example.com/reset?email=grace.turner%40example.com&token=8f3a2c"]]
+  },
+  {
+    "id": "hard-en-15",
+    "lang": "en",
+    "text": "Our Finnish supplier Kestrel Payroll Oy uses FI21 1234 5600 0007 85. Their contact, Mei, prefers email over calls.",
+    "labels": [["ORG", "Kestrel Payroll Oy"], ["IBAN", "FI21 1234 5600 0007 85"], ["PERSON", "Mei"]]
+  }
+]

@@ -1,0 +1,6802 @@
+[
+ {
+  "id": "sv-01-1",
+  "lang": "sv",
+  "kind": "email",
+  "text": "Hej Märta!\n\nTack för mötet i Malmö igår. Jag har pratat med Lars Håkansson på Blåklint Fastigheter och de vill gå vidare med offerten. Kan du ringa mig på +46 40 628 04 80 när du har en stund?\n\nVänliga hälsningar\nEbba Nyberg\nHavsörn IT AB\nebba.nyberg@example.net",
+  "spans": [
+   {
+    "start": 4,
+    "end": 9,
+    "type": "PERSON",
+    "text": "Märta"
+   },
+   {
+    "start": 29,
+    "end": 34,
+    "type": "LOCATION",
+    "text": "Malmö"
+   },
+   {
+    "start": 60,
+    "end": 74,
+    "type": "PERSON",
+    "text": "Lars Håkansson"
+   },
+   {
+    "start": 78,
+    "end": 98,
+    "type": "ORG",
+    "text": "Blåklint Fastigheter"
+   },
+   {
+    "start": 155,
+    "end": 171,
+    "type": "PHONE",
+    "text": "+46 40 628 04 80"
+   },
+   {
+    "start": 213,
+    "end": 224,
+    "type": "PERSON",
+    "text": "Ebba Nyberg"
+   },
+   {
+    "start": 225,
+    "end": 238,
+    "type": "ORG",
+    "text": "Havsörn IT AB"
+   },
+   {
+    "start": 239,
+    "end": 262,
+    "type": "EMAIL",
+    "text": "ebba.nyberg@example.net"
+   }
+  ]
+ },
+ {
+  "id": "sv-01-2",
+  "lang": "sv",
+  "kind": "email",
+  "text": "Hej Johan!\n\nTack för mötet i Visby igår. Jag har pratat med Magnus Björk på Lingonberg Bygg AB och de vill gå vidare med offerten. Kan du ringa mig på 08-465 004 54 när du har en stund?\n\nVänliga hälsningar\nElin Lindqvist\nTallåsen Vårdcentral\nelindqvist@example.org",
+  "spans": [
+   {
+    "start": 4,
+    "end": 9,
+    "type": "PERSON",
+    "text": "Johan"
+   },
+   {
+    "start": 29,
+    "end": 34,
+    "type": "LOCATION",
+    "text": "Visby"
+   },
+   {
+    "start": 60,
+    "end": 72,
+    "type": "PERSON",
+    "text": "Magnus Björk"
+   },
+   {
+    "start": 76,
+    "end": 94,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   },
+   {
+    "start": 151,
+    "end": 164,
+    "type": "PHONE",
+    "text": "08-465 004 54"
+   },
+   {
+    "start": 206,
+    "end": 220,
+    "type": "PERSON",
+    "text": "Elin Lindqvist"
+   },
+   {
+    "start": 221,
+    "end": 241,
+    "type": "ORG",
+    "text": "Tallåsen Vårdcentral"
+   },
+   {
+    "start": 242,
+    "end": 264,
+    "type": "EMAIL",
+    "text": "elindqvist@example.org"
+   }
+  ]
+ },
+ {
+  "id": "sv-01-3",
+  "lang": "sv",
+  "kind": "email",
+  "text": "Hej Ebba!\n\nTack för mötet i Uppsala igår. Jag har pratat med Lucas Patel på Norrsken Logistik AB och de vill gå vidare med offerten. Kan du ringa mig på +46 70 174 06 92 när du har en stund?\n\nVänliga hälsningar\nOlof Lundgren\nHavsörn IT AB\nolundgren@example.org",
+  "spans": [
+   {
+    "start": 4,
+    "end": 8,
+    "type": "PERSON",
+    "text": "Ebba"
+   },
+   {
+    "start": 28,
+    "end": 35,
+    "type": "LOCATION",
+    "text": "Uppsala"
+   },
+   {
+    "start": 61,
+    "end": 72,
+    "type": "PERSON",
+    "text": "Lucas Patel"
+   },
+   {
+    "start": 76,
+    "end": 96,
+    "type": "ORG",
+    "text": "Norrsken Logistik AB"
+   },
+   {
+    "start": 153,
+    "end": 169,
+    "type": "PHONE",
+    "text": "+46 70 174 06 92"
+   },
+   {
+    "start": 211,
+    "end": 224,
+    "type": "PERSON",
+    "text": "Olof Lundgren"
+   },
+   {
+    "start": 225,
+    "end": 238,
+    "type": "ORG",
+    "text": "Havsörn IT AB"
+   },
+   {
+    "start": 239,
+    "end": 260,
+    "type": "EMAIL",
+    "text": "olundgren@example.org"
+   }
+  ]
+ },
+ {
+  "id": "sv-01-4",
+  "lang": "sv",
+  "kind": "email",
+  "text": "Hej Gustav!\n\nTack för mötet i Göteborg igår. Jag har pratat med Ebba Lundgren på Skärgårdens Elservice och de vill gå vidare med offerten. Kan du ringa mig på 08-465 004 21 när du har en stund?\n\nVänliga hälsningar\nKarin Karlsson\nGranskog Data AB\nkkarlsson@example.org",
+  "spans": [
+   {
+    "start": 4,
+    "end": 10,
+    "type": "PERSON",
+    "text": "Gustav"
+   },
+   {
+    "start": 30,
+    "end": 38,
+    "type": "LOCATION",
+    "text": "Göteborg"
+   },
+   {
+    "start": 64,
+    "end": 77,
+    "type": "PERSON",
+    "text": "Ebba Lundgren"
+   },
+   {
+    "start": 81,
+    "end": 102,
+    "type": "ORG",
+    "text": "Skärgårdens Elservice"
+   },
+   {
+    "start": 159,
+    "end": 172,
+    "type": "PHONE",
+    "text": "08-465 004 21"
+   },
+   {
+    "start": 214,
+    "end": 228,
+    "type": "PERSON",
+    "text": "Karin Karlsson"
+   },
+   {
+    "start": 229,
+    "end": 245,
+    "type": "ORG",
+    "text": "Granskog Data AB"
+   },
+   {
+    "start": 246,
+    "end": 267,
+    "type": "EMAIL",
+    "text": "kkarlsson@example.org"
+   }
+  ]
+ },
+ {
+  "id": "sv-02-1",
+  "lang": "sv",
+  "kind": "support",
+  "text": "Ärende SR-9712: Kunden Viktor Ek hör av sig om fakturan på 3 644 kr som förföll 16 mars. Hon nås på viktor11@example.org eller 0701740671. Personnummer 202005032392. Kontrollera betalningen mot konto SE41 8000 1062 4084 6299 7993 innan vi skickar påminnelse.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 32,
+    "type": "PERSON",
+    "text": "Viktor Ek"
+   },
+   {
+    "start": 100,
+    "end": 120,
+    "type": "EMAIL",
+    "text": "viktor11@example.org"
+   },
+   {
+    "start": 127,
+    "end": 137,
+    "type": "PHONE",
+    "text": "0701740671"
+   },
+   {
+    "start": 152,
+    "end": 164,
+    "type": "PERSONNUMMER",
+    "text": "202005032392"
+   },
+   {
+    "start": 200,
+    "end": 229,
+    "type": "IBAN",
+    "text": "SE41 8000 1062 4084 6299 7993"
+   }
+  ]
+ },
+ {
+  "id": "sv-02-2",
+  "lang": "sv",
+  "kind": "support",
+  "text": "Ärende SR-3614: Kunden Sofia Dahl hör av sig om fakturan på 3 465 kr som förföll 13 maj. Hon nås på sofia.dahl@example.org eller 070-174 06 89. Personnummer 961212-2383. Kontrollera betalningen mot konto SE80 6009 5450 4935 4529 7809 innan vi skickar påminnelse.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 33,
+    "type": "PERSON",
+    "text": "Sofia Dahl"
+   },
+   {
+    "start": 100,
+    "end": 122,
+    "type": "EMAIL",
+    "text": "sofia.dahl@example.org"
+   },
+   {
+    "start": 129,
+    "end": 142,
+    "type": "PHONE",
+    "text": "070-174 06 89"
+   },
+   {
+    "start": 157,
+    "end": 168,
+    "type": "PERSONNUMMER",
+    "text": "961212-2383"
+   },
+   {
+    "start": 204,
+    "end": 233,
+    "type": "IBAN",
+    "text": "SE80 6009 5450 4935 4529 7809"
+   }
+  ]
+ },
+ {
+  "id": "sv-02-3",
+  "lang": "sv",
+  "kind": "support",
+  "text": "Ärende SR-7539: Kunden Frida Åkesson hör av sig om fakturan på 4 536 kr som förföll 11 oktober. Hon nås på frida22@example.net eller 070-174 06 58. Personnummer 18900104-9817. Kontrollera betalningen mot konto SE77 3000 1718 7575 0033 2393 innan vi skickar påminnelse.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 36,
+    "type": "PERSON",
+    "text": "Frida Åkesson"
+   },
+   {
+    "start": 107,
+    "end": 126,
+    "type": "EMAIL",
+    "text": "frida22@example.net"
+   },
+   {
+    "start": 133,
+    "end": 146,
+    "type": "PHONE",
+    "text": "070-174 06 58"
+   },
+   {
+    "start": 161,
+    "end": 174,
+    "type": "PERSONNUMMER",
+    "text": "18900104-9817"
+   },
+   {
+    "start": 210,
+    "end": 239,
+    "type": "IBAN",
+    "text": "SE77 3000 1718 7575 0033 2393"
+   }
+  ]
+ },
+ {
+  "id": "sv-02-4",
+  "lang": "sv",
+  "kind": "support",
+  "text": "Ärende SR-4004: Kunden Göran Nowak hör av sig om fakturan på 19 123 kr som förföll 2026-03-22. Hon nås på gnowak@mail.example.com eller 0846500473. Personnummer 000816-2398. Kontrollera betalningen mot konto SE24 5005 9560 4809 5493 8036 innan vi skickar påminnelse.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 34,
+    "type": "PERSON",
+    "text": "Göran Nowak"
+   },
+   {
+    "start": 106,
+    "end": 129,
+    "type": "EMAIL",
+    "text": "gnowak@mail.example.com"
+   },
+   {
+    "start": 136,
+    "end": 146,
+    "type": "PHONE",
+    "text": "0846500473"
+   },
+   {
+    "start": 161,
+    "end": 172,
+    "type": "PERSONNUMMER",
+    "text": "000816-2398"
+   },
+   {
+    "start": 208,
+    "end": 237,
+    "type": "IBAN",
+    "text": "SE24 5005 9560 4809 5493 8036"
+   }
+  ]
+ },
+ {
+  "id": "sv-03-1",
+  "lang": "sv",
+  "kind": "meeting",
+  "text": "Mötesanteckningar 22 mars\nNärvarande: Mikael Engström, Sara Nowak, Per\n1. Sara går igenom budgeten för kontoret i Sundsvall.\n2. Mikael tar kontakt med Norrsken Logistik AB om det nya avtalet, version 2.6.1.\n3. Nästa möte 2026-09-20 kl. 12.00 i rum 3A.",
+  "spans": [
+   {
+    "start": 38,
+    "end": 53,
+    "type": "PERSON",
+    "text": "Mikael Engström"
+   },
+   {
+    "start": 55,
+    "end": 65,
+    "type": "PERSON",
+    "text": "Sara Nowak"
+   },
+   {
+    "start": 67,
+    "end": 70,
+    "type": "PERSON",
+    "text": "Per"
+   },
+   {
+    "start": 74,
+    "end": 78,
+    "type": "PERSON",
+    "text": "Sara"
+   },
+   {
+    "start": 114,
+    "end": 123,
+    "type": "LOCATION",
+    "text": "Sundsvall"
+   },
+   {
+    "start": 128,
+    "end": 134,
+    "type": "PERSON",
+    "text": "Mikael"
+   },
+   {
+    "start": 151,
+    "end": 171,
+    "type": "ORG",
+    "text": "Norrsken Logistik AB"
+   }
+  ]
+ },
+ {
+  "id": "sv-03-2",
+  "lang": "sv",
+  "kind": "meeting",
+  "text": "Mötesanteckningar 3 januari\nNärvarande: Ryan Ramirez, Olof Ek, Erik\n1. Olof går igenom budgeten för kontoret i Örebro.\n2. Ryan tar kontakt med Lingonberg Bygg AB om det nya avtalet, version 5.3.3.\n3. Nästa möte 2026-05-19 kl. 10.15 i rum 6C.",
+  "spans": [
+   {
+    "start": 40,
+    "end": 52,
+    "type": "PERSON",
+    "text": "Ryan Ramirez"
+   },
+   {
+    "start": 54,
+    "end": 61,
+    "type": "PERSON",
+    "text": "Olof Ek"
+   },
+   {
+    "start": 63,
+    "end": 67,
+    "type": "PERSON",
+    "text": "Erik"
+   },
+   {
+    "start": 71,
+    "end": 75,
+    "type": "PERSON",
+    "text": "Olof"
+   },
+   {
+    "start": 111,
+    "end": 117,
+    "type": "LOCATION",
+    "text": "Örebro"
+   },
+   {
+    "start": 122,
+    "end": 126,
+    "type": "PERSON",
+    "text": "Ryan"
+   },
+   {
+    "start": 143,
+    "end": 161,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   }
+  ]
+ },
+ {
+  "id": "sv-03-3",
+  "lang": "sv",
+  "kind": "meeting",
+  "text": "Mötesanteckningar 16 januari\nNärvarande: Sarah Patel, Magnus Ek, Astrid\n1. Magnus går igenom budgeten för kontoret i Göteborg.\n2. Sarah tar kontakt med Granskog Data AB om det nya avtalet, version 1.3.4.\n3. Nästa möte 1 januari kl. 14.00 i rum 9B.",
+  "spans": [
+   {
+    "start": 41,
+    "end": 52,
+    "type": "PERSON",
+    "text": "Sarah Patel"
+   },
+   {
+    "start": 54,
+    "end": 63,
+    "type": "PERSON",
+    "text": "Magnus Ek"
+   },
+   {
+    "start": 65,
+    "end": 71,
+    "type": "PERSON",
+    "text": "Astrid"
+   },
+   {
+    "start": 75,
+    "end": 81,
+    "type": "PERSON",
+    "text": "Magnus"
+   },
+   {
+    "start": 117,
+    "end": 125,
+    "type": "LOCATION",
+    "text": "Göteborg"
+   },
+   {
+    "start": 130,
+    "end": 135,
+    "type": "PERSON",
+    "text": "Sarah"
+   },
+   {
+    "start": 152,
+    "end": 168,
+    "type": "ORG",
+    "text": "Granskog Data AB"
+   }
+  ]
+ },
+ {
+  "id": "sv-03-4",
+  "lang": "sv",
+  "kind": "meeting",
+  "text": "Mötesanteckningar 2026-08-22\nNärvarande: Aleksandra Sjöberg, Frida Hedlund, Fatima\n1. Frida går igenom budgeten för kontoret i Stockholm.\n2. Aleksandra tar kontakt med Solvik Tandvård om det nya avtalet, version 6.16.3.\n3. Nästa möte 18 oktober kl. 16.00 i rum 5B.",
+  "spans": [
+   {
+    "start": 41,
+    "end": 59,
+    "type": "PERSON",
+    "text": "Aleksandra Sjöberg"
+   },
+   {
+    "start": 61,
+    "end": 74,
+    "type": "PERSON",
+    "text": "Frida Hedlund"
+   },
+   {
+    "start": 76,
+    "end": 82,
+    "type": "PERSON",
+    "text": "Fatima"
+   },
+   {
+    "start": 86,
+    "end": 91,
+    "type": "PERSON",
+    "text": "Frida"
+   },
+   {
+    "start": 127,
+    "end": 136,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   },
+   {
+    "start": 141,
+    "end": 151,
+    "type": "PERSON",
+    "text": "Aleksandra"
+   },
+   {
+    "start": 168,
+    "end": 183,
+    "type": "ORG",
+    "text": "Solvik Tandvård"
+   }
+  ]
+ },
+ {
+  "id": "sv-04-1",
+  "lang": "sv",
+  "kind": "hr",
+  "text": "Ny medarbetare: Grace Okafor, personnummer 202404062396, börjar på avdelningen i Stockholm den 27 januari. Adress: Kyrkvägen 30B, 137 45 Uppsala. Lönen betalas till SE86 5009 2828 4413 5309 5106. Närmaste chef är Mikael Nyberg.",
+  "spans": [
+   {
+    "start": 16,
+    "end": 28,
+    "type": "PERSON",
+    "text": "Grace Okafor"
+   },
+   {
+    "start": 43,
+    "end": 55,
+    "type": "PERSONNUMMER",
+    "text": "202404062396"
+   },
+   {
+    "start": 81,
+    "end": 90,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   },
+   {
+    "start": 115,
+    "end": 144,
+    "type": "ADDRESS",
+    "text": "Kyrkvägen 30B, 137 45 Uppsala"
+   },
+   {
+    "start": 165,
+    "end": 194,
+    "type": "IBAN",
+    "text": "SE86 5009 2828 4413 5309 5106"
+   },
+   {
+    "start": 213,
+    "end": 226,
+    "type": "PERSON",
+    "text": "Mikael Nyberg"
+   }
+  ]
+ },
+ {
+  "id": "sv-04-2",
+  "lang": "sv",
+  "kind": "hr",
+  "text": "Ny medarbetare: Frida Lindgren, personnummer 189402159801, börjar på avdelningen i Lund den 2026-08-21. Adress: Kyrkbacken 42, lgh 1002, 690 27 Visby. Lönen betalas till SE95 6000 3228 8641 8975 3649. Närmaste chef är Hanna Strand.",
+  "spans": [
+   {
+    "start": 16,
+    "end": 30,
+    "type": "PERSON",
+    "text": "Frida Lindgren"
+   },
+   {
+    "start": 45,
+    "end": 57,
+    "type": "PERSONNUMMER",
+    "text": "189402159801"
+   },
+   {
+    "start": 83,
+    "end": 87,
+    "type": "LOCATION",
+    "text": "Lund"
+   },
+   {
+    "start": 112,
+    "end": 149,
+    "type": "ADDRESS",
+    "text": "Kyrkbacken 42, lgh 1002, 690 27 Visby"
+   },
+   {
+    "start": 170,
+    "end": 199,
+    "type": "IBAN",
+    "text": "SE95 6000 3228 8641 8975 3649"
+   },
+   {
+    "start": 218,
+    "end": 230,
+    "type": "PERSON",
+    "text": "Hanna Strand"
+   }
+  ]
+ },
+ {
+  "id": "sv-04-3",
+  "lang": "sv",
+  "kind": "hr",
+  "text": "Ny medarbetare: Elin Björk, personnummer 6506232880, börjar på avdelningen i Örebro den 18 oktober. Adress: Tallgränd 31B, 338 67 Lund. Lönen betalas till SE16 6005 7205 0698 9311 2689. Närmaste chef är Per Lundgren.",
+  "spans": [
+   {
+    "start": 16,
+    "end": 26,
+    "type": "PERSON",
+    "text": "Elin Björk"
+   },
+   {
+    "start": 41,
+    "end": 51,
+    "type": "PERSONNUMMER",
+    "text": "6506232880"
+   },
+   {
+    "start": 77,
+    "end": 83,
+    "type": "LOCATION",
+    "text": "Örebro"
+   },
+   {
+    "start": 108,
+    "end": 134,
+    "type": "ADDRESS",
+    "text": "Tallgränd 31B, 338 67 Lund"
+   },
+   {
+    "start": 155,
+    "end": 184,
+    "type": "IBAN",
+    "text": "SE16 6005 7205 0698 9311 2689"
+   },
+   {
+    "start": 203,
+    "end": 215,
+    "type": "PERSON",
+    "text": "Per Lundgren"
+   }
+  ]
+ },
+ {
+  "id": "sv-04-4",
+  "lang": "sv",
+  "kind": "hr",
+  "text": "Ny medarbetare: Ebba Bergström, personnummer 199812222389, börjar på avdelningen i Uppsala den 2026-06-15. Adress: Ekbacksstigen 45, 474 28 Malmö. Lönen betalas till SE83 6006 9043 3077 1865 5578. Närmaste chef är Karin Karlsson.",
+  "spans": [
+   {
+    "start": 16,
+    "end": 30,
+    "type": "PERSON",
+    "text": "Ebba Bergström"
+   },
+   {
+    "start": 45,
+    "end": 57,
+    "type": "PERSONNUMMER",
+    "text": "199812222389"
+   },
+   {
+    "start": 83,
+    "end": 90,
+    "type": "LOCATION",
+    "text": "Uppsala"
+   },
+   {
+    "start": 115,
+    "end": 145,
+    "type": "ADDRESS",
+    "text": "Ekbacksstigen 45, 474 28 Malmö"
+   },
+   {
+    "start": 166,
+    "end": 195,
+    "type": "IBAN",
+    "text": "SE83 6006 9043 3077 1865 5578"
+   },
+   {
+    "start": 214,
+    "end": 228,
+    "type": "PERSON",
+    "text": "Karin Karlsson"
+   }
+  ]
+ },
+ {
+  "id": "sv-05-1",
+  "lang": "sv",
+  "kind": "rental",
+  "text": "Hyresgästen Ingrid Andersson på Älvgränd 16 har anmält vattenläcka i badrummet. Hantverkare från Mälarstrand Advokatbyrå kommer 2026-01-17 mellan 14.30 och 12.00. Kontakta Ingrid på +46846500492 om nyckel behövs.",
+  "spans": [
+   {
+    "start": 12,
+    "end": 28,
+    "type": "PERSON",
+    "text": "Ingrid Andersson"
+   },
+   {
+    "start": 32,
+    "end": 43,
+    "type": "ADDRESS",
+    "text": "Älvgränd 16"
+   },
+   {
+    "start": 97,
+    "end": 120,
+    "type": "ORG",
+    "text": "Mälarstrand Advokatbyrå"
+   },
+   {
+    "start": 172,
+    "end": 178,
+    "type": "PERSON",
+    "text": "Ingrid"
+   },
+   {
+    "start": 182,
+    "end": 194,
+    "type": "PHONE",
+    "text": "+46846500492"
+   }
+  ]
+ },
+ {
+  "id": "sv-05-2",
+  "lang": "sv",
+  "kind": "rental",
+  "text": "Hyresgästen George Okafor på Sjöstigen 37 har anmält vattenläcka i badrummet. Hantverkare från Norrsken Logistik AB kommer 2026-07-13 mellan 11.00 och 12.00. Kontakta George på +46313900655 om nyckel behövs.",
+  "spans": [
+   {
+    "start": 12,
+    "end": 25,
+    "type": "PERSON",
+    "text": "George Okafor"
+   },
+   {
+    "start": 29,
+    "end": 41,
+    "type": "ADDRESS",
+    "text": "Sjöstigen 37"
+   },
+   {
+    "start": 95,
+    "end": 115,
+    "type": "ORG",
+    "text": "Norrsken Logistik AB"
+   },
+   {
+    "start": 167,
+    "end": 173,
+    "type": "PERSON",
+    "text": "George"
+   },
+   {
+    "start": 177,
+    "end": 189,
+    "type": "PHONE",
+    "text": "+46313900655"
+   }
+  ]
+ },
+ {
+  "id": "sv-05-3",
+  "lang": "sv",
+  "kind": "rental",
+  "text": "Hyresgästen Emily Fletcher på Rönnbacken 27B har anmält vattenläcka i badrummet. Hantverkare från Tallåsen Vårdcentral kommer 5 oktober mellan 12.30 och 12.00. Kontakta Emily på 0701740616 om nyckel behövs.",
+  "spans": [
+   {
+    "start": 12,
+    "end": 26,
+    "type": "PERSON",
+    "text": "Emily Fletcher"
+   },
+   {
+    "start": 30,
+    "end": 44,
+    "type": "ADDRESS",
+    "text": "Rönnbacken 27B"
+   },
+   {
+    "start": 98,
+    "end": 118,
+    "type": "ORG",
+    "text": "Tallåsen Vårdcentral"
+   },
+   {
+    "start": 169,
+    "end": 174,
+    "type": "PERSON",
+    "text": "Emily"
+   },
+   {
+    "start": 178,
+    "end": 188,
+    "type": "PHONE",
+    "text": "0701740616"
+   }
+  ]
+ },
+ {
+  "id": "sv-05-4",
+  "lang": "sv",
+  "kind": "rental",
+  "text": "Hyresgästen Lars Sundberg på Lönnstigen 29 har anmält vattenläcka i badrummet. Hantverkare från Västanvind Försäkring kommer 2026-06-13 mellan 15.45 och 12.00. Kontakta Lars på +46846500403 om nyckel behövs.",
+  "spans": [
+   {
+    "start": 12,
+    "end": 25,
+    "type": "PERSON",
+    "text": "Lars Sundberg"
+   },
+   {
+    "start": 29,
+    "end": 42,
+    "type": "ADDRESS",
+    "text": "Lönnstigen 29"
+   },
+   {
+    "start": 96,
+    "end": 117,
+    "type": "ORG",
+    "text": "Västanvind Försäkring"
+   },
+   {
+    "start": 169,
+    "end": 173,
+    "type": "PERSON",
+    "text": "Lars"
+   },
+   {
+    "start": 177,
+    "end": 189,
+    "type": "PHONE",
+    "text": "+46846500403"
+   }
+  ]
+ },
+ {
+  "id": "sv-06-1",
+  "lang": "sv",
+  "kind": "invoice",
+  "text": "Faktura ORD-47430\nLeverantör: Lingonberg Bygg AB, org.nr 559427-0919\nKund: Göran Björk, Lingonstigen 1, 288 68 Göteborg\nBelopp att betala: 17 729 kr\nBetala till IBAN SE98 6007 1642 2200 2710 3586 senast 28 mars. Frågor? Mejla siobhan.turner@example.net.",
+  "spans": [
+   {
+    "start": 30,
+    "end": 48,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   },
+   {
+    "start": 57,
+    "end": 68,
+    "type": "ORGNR",
+    "text": "559427-0919"
+   },
+   {
+    "start": 75,
+    "end": 86,
+    "type": "PERSON",
+    "text": "Göran Björk"
+   },
+   {
+    "start": 88,
+    "end": 119,
+    "type": "ADDRESS",
+    "text": "Lingonstigen 1, 288 68 Göteborg"
+   },
+   {
+    "start": 166,
+    "end": 195,
+    "type": "IBAN",
+    "text": "SE98 6007 1642 2200 2710 3586"
+   },
+   {
+    "start": 226,
+    "end": 252,
+    "type": "EMAIL",
+    "text": "siobhan.turner@example.net"
+   }
+  ]
+ },
+ {
+  "id": "sv-06-2",
+  "lang": "sv",
+  "kind": "invoice",
+  "text": "Faktura ORD-10019\nLeverantör: Lingonberg Bygg AB, org.nr 559721-6448\nKund: Lucas Thornton, Kyrkbacken 21A, 728 45 Stockholm\nBelopp att betala: 24 817 kr\nBetala till IBAN SE84 5007 1053 5991 3941 2566 senast 2026-06-14. Frågor? Mejla erik37@mail.example.com.",
+  "spans": [
+   {
+    "start": 30,
+    "end": 48,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   },
+   {
+    "start": 57,
+    "end": 68,
+    "type": "ORGNR",
+    "text": "559721-6448"
+   },
+   {
+    "start": 75,
+    "end": 89,
+    "type": "PERSON",
+    "text": "Lucas Thornton"
+   },
+   {
+    "start": 91,
+    "end": 123,
+    "type": "ADDRESS",
+    "text": "Kyrkbacken 21A, 728 45 Stockholm"
+   },
+   {
+    "start": 170,
+    "end": 199,
+    "type": "IBAN",
+    "text": "SE84 5007 1053 5991 3941 2566"
+   },
+   {
+    "start": 233,
+    "end": 256,
+    "type": "EMAIL",
+    "text": "erik37@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-06-3",
+  "lang": "sv",
+  "kind": "invoice",
+  "text": "Faktura 2025-9889\nLeverantör: Kvarnbo Redovisning, org.nr 556933-0128\nKund: Maria Strand, Älvgränd 42, lgh 1047, 271 22 Umeå\nBelopp att betala: 19 515 kr\nBetala till IBAN SE49 6002 1737 3242 8900 5416 senast 2026-03-15. Frågor? Mejla mikael66@example.com.",
+  "spans": [
+   {
+    "start": 30,
+    "end": 49,
+    "type": "ORG",
+    "text": "Kvarnbo Redovisning"
+   },
+   {
+    "start": 58,
+    "end": 69,
+    "type": "ORGNR",
+    "text": "556933-0128"
+   },
+   {
+    "start": 76,
+    "end": 88,
+    "type": "PERSON",
+    "text": "Maria Strand"
+   },
+   {
+    "start": 90,
+    "end": 124,
+    "type": "ADDRESS",
+    "text": "Älvgränd 42, lgh 1047, 271 22 Umeå"
+   },
+   {
+    "start": 171,
+    "end": 200,
+    "type": "IBAN",
+    "text": "SE49 6002 1737 3242 8900 5416"
+   },
+   {
+    "start": 234,
+    "end": 254,
+    "type": "EMAIL",
+    "text": "mikael66@example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-06-4",
+  "lang": "sv",
+  "kind": "invoice",
+  "text": "Faktura #838136\nLeverantör: Solvik Tandvård, org.nr 556555-1602\nKund: Maja Lundgren, Ängsallén 4, 644 77 Stockholm\nBelopp att betala: 20 663 kr\nBetala till IBAN SE52 5004 6527 7724 1858 6866 senast 2026-04-18. Frågor? Mejla grace55@mail.example.com.",
+  "spans": [
+   {
+    "start": 28,
+    "end": 43,
+    "type": "ORG",
+    "text": "Solvik Tandvård"
+   },
+   {
+    "start": 52,
+    "end": 63,
+    "type": "ORGNR",
+    "text": "556555-1602"
+   },
+   {
+    "start": 70,
+    "end": 83,
+    "type": "PERSON",
+    "text": "Maja Lundgren"
+   },
+   {
+    "start": 85,
+    "end": 114,
+    "type": "ADDRESS",
+    "text": "Ängsallén 4, 644 77 Stockholm"
+   },
+   {
+    "start": 161,
+    "end": 190,
+    "type": "IBAN",
+    "text": "SE52 5004 6527 7724 1858 6866"
+   },
+   {
+    "start": 224,
+    "end": 248,
+    "type": "EMAIL",
+    "text": "grace55@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-07-1",
+  "lang": "sv",
+  "kind": "chat",
+  "text": "hej Hanna, kan du skicka Astrids nummer? jag har bara hennes mejl akarlsson@mail.example.com. vi ses i Linköping på fredag 😊",
+  "spans": [
+   {
+    "start": 4,
+    "end": 9,
+    "type": "PERSON",
+    "text": "Hanna"
+   },
+   {
+    "start": 25,
+    "end": 31,
+    "type": "PERSON",
+    "text": "Astrid"
+   },
+   {
+    "start": 66,
+    "end": 92,
+    "type": "EMAIL",
+    "text": "akarlsson@mail.example.com"
+   },
+   {
+    "start": 103,
+    "end": 112,
+    "type": "LOCATION",
+    "text": "Linköping"
+   }
+  ]
+ },
+ {
+  "id": "sv-07-2",
+  "lang": "sv",
+  "kind": "chat",
+  "text": "hej Mikael, kan du skicka Oskars nummer? jag har bara hennes mejl oskar3@example.org. vi ses i Västerås på fredag 😊",
+  "spans": [
+   {
+    "start": 4,
+    "end": 10,
+    "type": "PERSON",
+    "text": "Mikael"
+   },
+   {
+    "start": 26,
+    "end": 31,
+    "type": "PERSON",
+    "text": "Oskar"
+   },
+   {
+    "start": 66,
+    "end": 84,
+    "type": "EMAIL",
+    "text": "oskar3@example.org"
+   },
+   {
+    "start": 95,
+    "end": 103,
+    "type": "LOCATION",
+    "text": "Västerås"
+   }
+  ]
+ },
+ {
+  "id": "sv-07-3",
+  "lang": "sv",
+  "kind": "chat",
+  "text": "hej Hanna, kan du skicka Lars nummer? jag har bara hennes mejl lars23@example.net. vi ses i Malmö på fredag 😊",
+  "spans": [
+   {
+    "start": 4,
+    "end": 9,
+    "type": "PERSON",
+    "text": "Hanna"
+   },
+   {
+    "start": 25,
+    "end": 29,
+    "type": "PERSON",
+    "text": "Lars"
+   },
+   {
+    "start": 63,
+    "end": 81,
+    "type": "EMAIL",
+    "text": "lars23@example.net"
+   },
+   {
+    "start": 92,
+    "end": 97,
+    "type": "LOCATION",
+    "text": "Malmö"
+   }
+  ]
+ },
+ {
+  "id": "sv-07-4",
+  "lang": "sv",
+  "kind": "chat",
+  "text": "hej Rachel, kan du skicka Thomas nummer? jag har bara hennes mejl thomas16@example.org. vi ses i Visby på fredag 😊",
+  "spans": [
+   {
+    "start": 4,
+    "end": 10,
+    "type": "PERSON",
+    "text": "Rachel"
+   },
+   {
+    "start": 26,
+    "end": 32,
+    "type": "PERSON",
+    "text": "Thomas"
+   },
+   {
+    "start": 66,
+    "end": 86,
+    "type": "EMAIL",
+    "text": "thomas16@example.org"
+   },
+   {
+    "start": 97,
+    "end": 102,
+    "type": "LOCATION",
+    "text": "Visby"
+   }
+  ]
+ },
+ {
+  "id": "sv-08-1",
+  "lang": "sv",
+  "kind": "medical",
+  "text": "Remiss från Havsörn IT AB. Patient: Charlotte Morrison, 110803-2390, 231 59 Linköping. Telefon 0846500432. Patienten har haft besvär sedan 2 maj. Ansvarig läkare Anders Nowak.",
+  "spans": [
+   {
+    "start": 12,
+    "end": 25,
+    "type": "ORG",
+    "text": "Havsörn IT AB"
+   },
+   {
+    "start": 36,
+    "end": 54,
+    "type": "PERSON",
+    "text": "Charlotte Morrison"
+   },
+   {
+    "start": 56,
+    "end": 67,
+    "type": "PERSONNUMMER",
+    "text": "110803-2390"
+   },
+   {
+    "start": 69,
+    "end": 75,
+    "type": "POSTCODE",
+    "text": "231 59"
+   },
+   {
+    "start": 76,
+    "end": 85,
+    "type": "LOCATION",
+    "text": "Linköping"
+   },
+   {
+    "start": 95,
+    "end": 105,
+    "type": "PHONE",
+    "text": "0846500432"
+   },
+   {
+    "start": 162,
+    "end": 174,
+    "type": "PERSON",
+    "text": "Anders Nowak"
+   }
+  ]
+ },
+ {
+  "id": "sv-08-2",
+  "lang": "sv",
+  "kind": "medical",
+  "text": "Remiss från Västanvind Försäkring. Patient: Aleksandra Wallin, 19901117-2393, 860 41 Örebro. Telefon 0846500462. Patienten har haft besvär sedan 28 oktober. Ansvarig läkare Frida Engström.",
+  "spans": [
+   {
+    "start": 12,
+    "end": 33,
+    "type": "ORG",
+    "text": "Västanvind Försäkring"
+   },
+   {
+    "start": 44,
+    "end": 61,
+    "type": "PERSON",
+    "text": "Aleksandra Wallin"
+   },
+   {
+    "start": 63,
+    "end": 76,
+    "type": "PERSONNUMMER",
+    "text": "19901117-2393"
+   },
+   {
+    "start": 78,
+    "end": 84,
+    "type": "POSTCODE",
+    "text": "860 41"
+   },
+   {
+    "start": 85,
+    "end": 91,
+    "type": "LOCATION",
+    "text": "Örebro"
+   },
+   {
+    "start": 101,
+    "end": 111,
+    "type": "PHONE",
+    "text": "0846500462"
+   },
+   {
+    "start": 173,
+    "end": 187,
+    "type": "PERSON",
+    "text": "Frida Engström"
+   }
+  ]
+ },
+ {
+  "id": "sv-08-3",
+  "lang": "sv",
+  "kind": "medical",
+  "text": "Remiss från Solvik Tandvård. Patient: Ebba Andersson, 18900106-9815, 602 51 Kiruna. Telefon 08-465 004 38. Patienten har haft besvär sedan 2026-09-11. Ansvarig läkare Fredrik Hassan.",
+  "spans": [
+   {
+    "start": 12,
+    "end": 27,
+    "type": "ORG",
+    "text": "Solvik Tandvård"
+   },
+   {
+    "start": 38,
+    "end": 52,
+    "type": "PERSON",
+    "text": "Ebba Andersson"
+   },
+   {
+    "start": 54,
+    "end": 67,
+    "type": "PERSONNUMMER",
+    "text": "18900106-9815"
+   },
+   {
+    "start": 69,
+    "end": 75,
+    "type": "POSTCODE",
+    "text": "602 51"
+   },
+   {
+    "start": 76,
+    "end": 82,
+    "type": "LOCATION",
+    "text": "Kiruna"
+   },
+   {
+    "start": 92,
+    "end": 105,
+    "type": "PHONE",
+    "text": "08-465 004 38"
+   },
+   {
+    "start": 167,
+    "end": 181,
+    "type": "PERSON",
+    "text": "Fredrik Hassan"
+   }
+  ]
+ },
+ {
+  "id": "sv-08-4",
+  "lang": "sv",
+  "kind": "medical",
+  "text": "Remiss från Lingonberg Bygg AB. Patient: Henrik Sjöberg, 0008152381, 268 49 Lund. Telefon 031-390 06 15. Patienten har haft besvär sedan 2026-02-11. Ansvarig läkare Magnus Sundberg.",
+  "spans": [
+   {
+    "start": 12,
+    "end": 30,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   },
+   {
+    "start": 41,
+    "end": 55,
+    "type": "PERSON",
+    "text": "Henrik Sjöberg"
+   },
+   {
+    "start": 57,
+    "end": 67,
+    "type": "PERSONNUMMER",
+    "text": "0008152381"
+   },
+   {
+    "start": 69,
+    "end": 75,
+    "type": "POSTCODE",
+    "text": "268 49"
+   },
+   {
+    "start": 76,
+    "end": 80,
+    "type": "LOCATION",
+    "text": "Lund"
+   },
+   {
+    "start": 90,
+    "end": 103,
+    "type": "PHONE",
+    "text": "031-390 06 15"
+   },
+   {
+    "start": 165,
+    "end": 180,
+    "type": "PERSON",
+    "text": "Magnus Sundberg"
+   }
+  ]
+ },
+ {
+  "id": "sv-09-1",
+  "lang": "sv",
+  "kind": "it",
+  "text": "Incident #45848: Användaren ahmed73@example.org har låsts ute efter för många inloggningsförsök från IP 198.51.100.30. Senaste lyckade inloggning kom från 198.51.100.83. Lars Lindqvist på IT i Umeå har återställt kontot. Klient 6.6.3.",
+  "spans": [
+   {
+    "start": 28,
+    "end": 47,
+    "type": "EMAIL",
+    "text": "ahmed73@example.org"
+   },
+   {
+    "start": 104,
+    "end": 117,
+    "type": "IP",
+    "text": "198.51.100.30"
+   },
+   {
+    "start": 155,
+    "end": 168,
+    "type": "IP",
+    "text": "198.51.100.83"
+   },
+   {
+    "start": 170,
+    "end": 184,
+    "type": "PERSON",
+    "text": "Lars Lindqvist"
+   },
+   {
+    "start": 193,
+    "end": 197,
+    "type": "LOCATION",
+    "text": "Umeå"
+   }
+  ]
+ },
+ {
+  "id": "sv-09-2",
+  "lang": "sv",
+  "kind": "it",
+  "text": "Incident #41799: Användaren mwhitaker@example.com har låsts ute efter för många inloggningsförsök från IP 198.51.100.91. Senaste lyckade inloggning kom från 198.51.100.148. Hanna Wallin på IT i Kiruna har återställt kontot. Klient 2.14.3.",
+  "spans": [
+   {
+    "start": 28,
+    "end": 49,
+    "type": "EMAIL",
+    "text": "mwhitaker@example.com"
+   },
+   {
+    "start": 106,
+    "end": 119,
+    "type": "IP",
+    "text": "198.51.100.91"
+   },
+   {
+    "start": 157,
+    "end": 171,
+    "type": "IP",
+    "text": "198.51.100.148"
+   },
+   {
+    "start": 173,
+    "end": 185,
+    "type": "PERSON",
+    "text": "Hanna Wallin"
+   },
+   {
+    "start": 194,
+    "end": 200,
+    "type": "LOCATION",
+    "text": "Kiruna"
+   }
+  ]
+ },
+ {
+  "id": "sv-09-3",
+  "lang": "sv",
+  "kind": "it",
+  "text": "Incident #44907: Användaren jonas46@example.net har låsts ute efter för många inloggningsförsök från IP 2001:db8::9. Senaste lyckade inloggning kom från 2001:db8::bb. Ingrid Hedlund på IT i Västerås har återställt kontot. Klient 7.15.6.",
+  "spans": [
+   {
+    "start": 28,
+    "end": 47,
+    "type": "EMAIL",
+    "text": "jonas46@example.net"
+   },
+   {
+    "start": 104,
+    "end": 115,
+    "type": "IP",
+    "text": "2001:db8::9"
+   },
+   {
+    "start": 153,
+    "end": 165,
+    "type": "IP",
+    "text": "2001:db8::bb"
+   },
+   {
+    "start": 167,
+    "end": 181,
+    "type": "PERSON",
+    "text": "Ingrid Hedlund"
+   },
+   {
+    "start": 190,
+    "end": 198,
+    "type": "LOCATION",
+    "text": "Västerås"
+   }
+  ]
+ },
+ {
+  "id": "sv-09-4",
+  "lang": "sv",
+  "kind": "it",
+  "text": "Incident SR-1458: Användaren fnordin@example.org har låsts ute efter för många inloggningsförsök från IP 192.0.2.190. Senaste lyckade inloggning kom från 198.51.100.102. Charlotte Harding på IT i Stockholm har återställt kontot. Klient 9.15.6.",
+  "spans": [
+   {
+    "start": 29,
+    "end": 48,
+    "type": "EMAIL",
+    "text": "fnordin@example.org"
+   },
+   {
+    "start": 105,
+    "end": 116,
+    "type": "IP",
+    "text": "192.0.2.190"
+   },
+   {
+    "start": 154,
+    "end": 168,
+    "type": "IP",
+    "text": "198.51.100.102"
+   },
+   {
+    "start": 170,
+    "end": 187,
+    "type": "PERSON",
+    "text": "Charlotte Harding"
+   },
+   {
+    "start": 196,
+    "end": 205,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   }
+  ]
+ },
+ {
+  "id": "sv-10-1",
+  "lang": "sv",
+  "kind": "coordination",
+  "text": "Aleksandra Ek saknar svenskt personnummer men har samordningsnummer 000874-2389. Hon arbetar för Havsörn IT AB i Kiruna sedan 2026-07-10. Kontaktuppgifter: +46 70 174 06 82, aek@example.net.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 13,
+    "type": "PERSON",
+    "text": "Aleksandra Ek"
+   },
+   {
+    "start": 68,
+    "end": 79,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "000874-2389"
+   },
+   {
+    "start": 97,
+    "end": 110,
+    "type": "ORG",
+    "text": "Havsörn IT AB"
+   },
+   {
+    "start": 113,
+    "end": 119,
+    "type": "LOCATION",
+    "text": "Kiruna"
+   },
+   {
+    "start": 156,
+    "end": 172,
+    "type": "PHONE",
+    "text": "+46 70 174 06 82"
+   },
+   {
+    "start": 174,
+    "end": 189,
+    "type": "EMAIL",
+    "text": "aek@example.net"
+   }
+  ]
+ },
+ {
+  "id": "sv-10-2",
+  "lang": "sv",
+  "kind": "coordination",
+  "text": "Nils Holmgren saknar svenskt personnummer men har samordningsnummer 881287-2391. Hon arbetar för Blåklint Fastigheter i Linköping sedan 2026-01-28. Kontaktuppgifter: 08 465 004 44, nils40@example.org.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 13,
+    "type": "PERSON",
+    "text": "Nils Holmgren"
+   },
+   {
+    "start": 68,
+    "end": 79,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "881287-2391"
+   },
+   {
+    "start": 97,
+    "end": 117,
+    "type": "ORG",
+    "text": "Blåklint Fastigheter"
+   },
+   {
+    "start": 120,
+    "end": 129,
+    "type": "LOCATION",
+    "text": "Linköping"
+   },
+   {
+    "start": 166,
+    "end": 179,
+    "type": "PHONE",
+    "text": "08 465 004 44"
+   },
+   {
+    "start": 181,
+    "end": 199,
+    "type": "EMAIL",
+    "text": "nils40@example.org"
+   }
+  ]
+ },
+ {
+  "id": "sv-10-3",
+  "lang": "sv",
+  "kind": "coordination",
+  "text": "James Bennett saknar svenskt personnummer men har samordningsnummer 030791-9803. Hon arbetar för Lingonberg Bygg AB i Visby sedan 2026-08-24. Kontaktuppgifter: 031 390 06 40, james.bennett@mail.example.com.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 13,
+    "type": "PERSON",
+    "text": "James Bennett"
+   },
+   {
+    "start": 68,
+    "end": 79,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "030791-9803"
+   },
+   {
+    "start": 97,
+    "end": 115,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   },
+   {
+    "start": 118,
+    "end": 123,
+    "type": "LOCATION",
+    "text": "Visby"
+   },
+   {
+    "start": 160,
+    "end": 173,
+    "type": "PHONE",
+    "text": "031 390 06 40"
+   },
+   {
+    "start": 175,
+    "end": 205,
+    "type": "EMAIL",
+    "text": "james.bennett@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-10-4",
+  "lang": "sv",
+  "kind": "coordination",
+  "text": "Viktor Forsberg saknar svenskt personnummer men har samordningsnummer 061069-2394. Hon arbetar för Västanvind Försäkring i Göteborg sedan 12 mars. Kontaktuppgifter: 0701740676, vforsberg@example.net.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 15,
+    "type": "PERSON",
+    "text": "Viktor Forsberg"
+   },
+   {
+    "start": 70,
+    "end": 81,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "061069-2394"
+   },
+   {
+    "start": 99,
+    "end": 120,
+    "type": "ORG",
+    "text": "Västanvind Försäkring"
+   },
+   {
+    "start": 123,
+    "end": 131,
+    "type": "LOCATION",
+    "text": "Göteborg"
+   },
+   {
+    "start": 165,
+    "end": 175,
+    "type": "PHONE",
+    "text": "0701740676"
+   },
+   {
+    "start": 177,
+    "end": 198,
+    "type": "EMAIL",
+    "text": "vforsberg@example.net"
+   }
+  ]
+ },
+ {
+  "id": "sv-11-1",
+  "lang": "sv",
+  "kind": "order",
+  "text": "Beställning #197406 från Ryan Ramirez har skickats till Ekbacksgränd 17, 719 99 Örebro. Betalt med kort 4000 0566 5566 5556. Leverans beräknas 10 januari. Spåra paketet på https://status.example.org",
+  "spans": [
+   {
+    "start": 25,
+    "end": 37,
+    "type": "PERSON",
+    "text": "Ryan Ramirez"
+   },
+   {
+    "start": 56,
+    "end": 86,
+    "type": "ADDRESS",
+    "text": "Ekbacksgränd 17, 719 99 Örebro"
+   },
+   {
+    "start": 104,
+    "end": 123,
+    "type": "CARD",
+    "text": "4000 0566 5566 5556"
+   }
+  ]
+ },
+ {
+  "id": "sv-11-2",
+  "lang": "sv",
+  "kind": "order",
+  "text": "Beställning #700785 från James Turner har skickats till Skolbacken 38, lgh 1290, 518 91 Göteborg. Betalt med kort 5555 5555 5555 4444. Leverans beräknas 2026-07-23. Spåra paketet på https://www.example.net/support/faq",
+  "spans": [
+   {
+    "start": 25,
+    "end": 37,
+    "type": "PERSON",
+    "text": "James Turner"
+   },
+   {
+    "start": 56,
+    "end": 96,
+    "type": "ADDRESS",
+    "text": "Skolbacken 38, lgh 1290, 518 91 Göteborg"
+   },
+   {
+    "start": 114,
+    "end": 133,
+    "type": "CARD",
+    "text": "5555 5555 5555 4444"
+   }
+  ]
+ },
+ {
+  "id": "sv-11-3",
+  "lang": "sv",
+  "kind": "order",
+  "text": "Beställning 2026-6894 från Nils Lundgren har skickats till Kyrkvägen 45A, 845 65 Västerås. Betalt med kort 3782 822463 10005. Leverans beräknas 2026-02-19. Spåra paketet på https://status.example.org",
+  "spans": [
+   {
+    "start": 27,
+    "end": 40,
+    "type": "PERSON",
+    "text": "Nils Lundgren"
+   },
+   {
+    "start": 59,
+    "end": 89,
+    "type": "ADDRESS",
+    "text": "Kyrkvägen 45A, 845 65 Västerås"
+   },
+   {
+    "start": 107,
+    "end": 124,
+    "type": "CARD",
+    "text": "3782 822463 10005"
+   }
+  ]
+ },
+ {
+  "id": "sv-11-4",
+  "lang": "sv",
+  "kind": "order",
+  "text": "Beställning 2026-9748 från Siobhan Gallagher har skickats till Lönnvägen 6, 714 64 Uppsala. Betalt med kort 3782 822463 10005. Leverans beräknas 2026-03-27. Spåra paketet på https://www.example.net/support/faq",
+  "spans": [
+   {
+    "start": 27,
+    "end": 44,
+    "type": "PERSON",
+    "text": "Siobhan Gallagher"
+   },
+   {
+    "start": 63,
+    "end": 90,
+    "type": "ADDRESS",
+    "text": "Lönnvägen 6, 714 64 Uppsala"
+   },
+   {
+    "start": 108,
+    "end": 125,
+    "type": "CARD",
+    "text": "3782 822463 10005"
+   }
+  ]
+ },
+ {
+  "id": "sv-12-1",
+  "lang": "sv",
+  "kind": "reference",
+  "text": "Referens för Astrid Öberg: Astrid arbetade hos oss på Kvarnbo Redovisning mellan 2019 och 2023 som projektledare. Ring gärna mig, Charlotte Ashworth, på 031-390 06 59 för mer information.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 25,
+    "type": "PERSON",
+    "text": "Astrid Öberg"
+   },
+   {
+    "start": 27,
+    "end": 33,
+    "type": "PERSON",
+    "text": "Astrid"
+   },
+   {
+    "start": 54,
+    "end": 73,
+    "type": "ORG",
+    "text": "Kvarnbo Redovisning"
+   },
+   {
+    "start": 130,
+    "end": 148,
+    "type": "PERSON",
+    "text": "Charlotte Ashworth"
+   },
+   {
+    "start": 153,
+    "end": 166,
+    "type": "PHONE",
+    "text": "031-390 06 59"
+   }
+  ]
+ },
+ {
+  "id": "sv-12-2",
+  "lang": "sv",
+  "kind": "reference",
+  "text": "Referens för Erik Andersson: Erik arbetade hos oss på Solvik Tandvård mellan 2019 och 2023 som projektledare. Ring gärna mig, Erik Hassan, på +46846500487 för mer information.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 27,
+    "type": "PERSON",
+    "text": "Erik Andersson"
+   },
+   {
+    "start": 29,
+    "end": 33,
+    "type": "PERSON",
+    "text": "Erik"
+   },
+   {
+    "start": 54,
+    "end": 69,
+    "type": "ORG",
+    "text": "Solvik Tandvård"
+   },
+   {
+    "start": 126,
+    "end": 137,
+    "type": "PERSON",
+    "text": "Erik Hassan"
+   },
+   {
+    "start": 142,
+    "end": 154,
+    "type": "PHONE",
+    "text": "+46846500487"
+   }
+  ]
+ },
+ {
+  "id": "sv-12-3",
+  "lang": "sv",
+  "kind": "reference",
+  "text": "Referens för Oliver Bennett: Oliver arbetade hos oss på Granskog Data AB mellan 2019 och 2023 som projektledare. Ring gärna mig, Chloe Okafor, på +46 70 174 06 78 för mer information.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 27,
+    "type": "PERSON",
+    "text": "Oliver Bennett"
+   },
+   {
+    "start": 29,
+    "end": 35,
+    "type": "PERSON",
+    "text": "Oliver"
+   },
+   {
+    "start": 56,
+    "end": 72,
+    "type": "ORG",
+    "text": "Granskog Data AB"
+   },
+   {
+    "start": 129,
+    "end": 141,
+    "type": "PERSON",
+    "text": "Chloe Okafor"
+   },
+   {
+    "start": 146,
+    "end": 162,
+    "type": "PHONE",
+    "text": "+46 70 174 06 78"
+   }
+  ]
+ },
+ {
+  "id": "sv-12-4",
+  "lang": "sv",
+  "kind": "reference",
+  "text": "Referens för Sofia Forsberg: Sofia arbetade hos oss på Fjällvind Konsult AB mellan 2019 och 2023 som projektledare. Ring gärna mig, Michael Whitaker, på +46406280453 för mer information.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 27,
+    "type": "PERSON",
+    "text": "Sofia Forsberg"
+   },
+   {
+    "start": 29,
+    "end": 34,
+    "type": "PERSON",
+    "text": "Sofia"
+   },
+   {
+    "start": 55,
+    "end": 75,
+    "type": "ORG",
+    "text": "Fjällvind Konsult AB"
+   },
+   {
+    "start": 132,
+    "end": 148,
+    "type": "PERSON",
+    "text": "Michael Whitaker"
+   },
+   {
+    "start": 153,
+    "end": 165,
+    "type": "PHONE",
+    "text": "+46406280453"
+   }
+  ]
+ },
+ {
+  "id": "sv-13-1",
+  "lang": "sv",
+  "kind": "school",
+  "text": "Till vårdnadshavare för Lars Sjöberg i klass 2B. Utvecklingssamtalet blir 2026-06-15 kl. 16.30. Hör av er till mentor Nils Dahl på nils35@example.org om tiden inte passar.",
+  "spans": [
+   {
+    "start": 24,
+    "end": 36,
+    "type": "PERSON",
+    "text": "Lars Sjöberg"
+   },
+   {
+    "start": 118,
+    "end": 127,
+    "type": "PERSON",
+    "text": "Nils Dahl"
+   },
+   {
+    "start": 131,
+    "end": 149,
+    "type": "EMAIL",
+    "text": "nils35@example.org"
+   }
+  ]
+ },
+ {
+  "id": "sv-13-2",
+  "lang": "sv",
+  "kind": "school",
+  "text": "Till vårdnadshavare för Oskar Bergström i klass 7B. Utvecklingssamtalet blir 2026-05-28 kl. 11.30. Hör av er till mentor Karin Sjöberg på ksjoberg@mail.example.com om tiden inte passar.",
+  "spans": [
+   {
+    "start": 24,
+    "end": 39,
+    "type": "PERSON",
+    "text": "Oskar Bergström"
+   },
+   {
+    "start": 121,
+    "end": 134,
+    "type": "PERSON",
+    "text": "Karin Sjöberg"
+   },
+   {
+    "start": 138,
+    "end": 163,
+    "type": "EMAIL",
+    "text": "ksjoberg@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-13-3",
+  "lang": "sv",
+  "kind": "school",
+  "text": "Till vårdnadshavare för Maja Hedlund i klass 9C. Utvecklingssamtalet blir 9 maj kl. 13.30. Hör av er till mentor Charlotte Gallagher på charlotte.gallagher@mail.example.com om tiden inte passar.",
+  "spans": [
+   {
+    "start": 24,
+    "end": 36,
+    "type": "PERSON",
+    "text": "Maja Hedlund"
+   },
+   {
+    "start": 113,
+    "end": 132,
+    "type": "PERSON",
+    "text": "Charlotte Gallagher"
+   },
+   {
+    "start": 136,
+    "end": 172,
+    "type": "EMAIL",
+    "text": "charlotte.gallagher@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-13-4",
+  "lang": "sv",
+  "kind": "school",
+  "text": "Till vårdnadshavare för Daniel Doyle i klass 3A. Utvecklingssamtalet blir 2026-09-24 kl. 9.15. Hör av er till mentor Fredrik Åkesson på fakesson@example.net om tiden inte passar.",
+  "spans": [
+   {
+    "start": 24,
+    "end": 36,
+    "type": "PERSON",
+    "text": "Daniel Doyle"
+   },
+   {
+    "start": 117,
+    "end": 132,
+    "type": "PERSON",
+    "text": "Fredrik Åkesson"
+   },
+   {
+    "start": 136,
+    "end": 156,
+    "type": "EMAIL",
+    "text": "fakesson@example.net"
+   }
+  ]
+ },
+ {
+  "id": "sv-14-1",
+  "lang": "sv",
+  "kind": "profile",
+  "text": "Kandidat: Sofia Björk, Uppsala. LinkedIn: https://www.linkedin.com/in/sofia-bjork-73a1. Har tidigare arbetat på Mälarstrand Advokatbyrå och Fjällvind Konsult AB. Rekommenderas av Johan Håkansson.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 21,
+    "type": "PERSON",
+    "text": "Sofia Björk"
+   },
+   {
+    "start": 23,
+    "end": 30,
+    "type": "LOCATION",
+    "text": "Uppsala"
+   },
+   {
+    "start": 42,
+    "end": 86,
+    "type": "URL",
+    "text": "https://www.linkedin.com/in/sofia-bjork-73a1"
+   },
+   {
+    "start": 112,
+    "end": 135,
+    "type": "ORG",
+    "text": "Mälarstrand Advokatbyrå"
+   },
+   {
+    "start": 140,
+    "end": 160,
+    "type": "ORG",
+    "text": "Fjällvind Konsult AB"
+   },
+   {
+    "start": 179,
+    "end": 194,
+    "type": "PERSON",
+    "text": "Johan Håkansson"
+   }
+  ]
+ },
+ {
+  "id": "sv-14-2",
+  "lang": "sv",
+  "kind": "profile",
+  "text": "Kandidat: Jonas Sjöberg, Lund. LinkedIn: https://www.linkedin.com/in/jonas-sjoberg-14x2. Har tidigare arbetat på Granskog Data AB och Kvarnbo Redovisning. Rekommenderas av Anders Andersson.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 23,
+    "type": "PERSON",
+    "text": "Jonas Sjöberg"
+   },
+   {
+    "start": 25,
+    "end": 29,
+    "type": "LOCATION",
+    "text": "Lund"
+   },
+   {
+    "start": 41,
+    "end": 87,
+    "type": "URL",
+    "text": "https://www.linkedin.com/in/jonas-sjoberg-14x2"
+   },
+   {
+    "start": 113,
+    "end": 129,
+    "type": "ORG",
+    "text": "Granskog Data AB"
+   },
+   {
+    "start": 134,
+    "end": 153,
+    "type": "ORG",
+    "text": "Kvarnbo Redovisning"
+   },
+   {
+    "start": 172,
+    "end": 188,
+    "type": "PERSON",
+    "text": "Anders Andersson"
+   }
+  ]
+ },
+ {
+  "id": "sv-14-3",
+  "lang": "sv",
+  "kind": "profile",
+  "text": "Kandidat: Aleksandra Karlsson, Uppsala. LinkedIn: https://www.linkedin.com/in/aleksandra-karlsson-70x2. Har tidigare arbetat på Kvarnbo Redovisning och Granskog Data AB. Rekommenderas av Ahmed Lindgren.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 29,
+    "type": "PERSON",
+    "text": "Aleksandra Karlsson"
+   },
+   {
+    "start": 31,
+    "end": 38,
+    "type": "LOCATION",
+    "text": "Uppsala"
+   },
+   {
+    "start": 50,
+    "end": 102,
+    "type": "URL",
+    "text": "https://www.linkedin.com/in/aleksandra-karlsson-70x2"
+   },
+   {
+    "start": 128,
+    "end": 147,
+    "type": "ORG",
+    "text": "Kvarnbo Redovisning"
+   },
+   {
+    "start": 152,
+    "end": 168,
+    "type": "ORG",
+    "text": "Granskog Data AB"
+   },
+   {
+    "start": 187,
+    "end": 201,
+    "type": "PERSON",
+    "text": "Ahmed Lindgren"
+   }
+  ]
+ },
+ {
+  "id": "sv-14-4",
+  "lang": "sv",
+  "kind": "profile",
+  "text": "Kandidat: Oskar Håkansson, Örebro. LinkedIn: https://www.linkedin.com/in/oskar-hakansson-90x2. Har tidigare arbetat på Solvik Tandvård och Blåklint Fastigheter. Rekommenderas av Olof Engström.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 25,
+    "type": "PERSON",
+    "text": "Oskar Håkansson"
+   },
+   {
+    "start": 27,
+    "end": 33,
+    "type": "LOCATION",
+    "text": "Örebro"
+   },
+   {
+    "start": 45,
+    "end": 93,
+    "type": "URL",
+    "text": "https://www.linkedin.com/in/oskar-hakansson-90x2"
+   },
+   {
+    "start": 119,
+    "end": 134,
+    "type": "ORG",
+    "text": "Solvik Tandvård"
+   },
+   {
+    "start": 139,
+    "end": 159,
+    "type": "ORG",
+    "text": "Blåklint Fastigheter"
+   },
+   {
+    "start": 178,
+    "end": 191,
+    "type": "PERSON",
+    "text": "Olof Engström"
+   }
+  ]
+ },
+ {
+  "id": "sv-15-1",
+  "lang": "sv",
+  "kind": "insurance",
+  "text": "Skadeanmälan #94852. Försäkringstagare Gustav Håkansson (040921-2396), Lönnallén 44B, 328 88 Örebro. Cykeln stals utanför Västanvind Försäkring den 24 januari. Ersättning betalas till SE81 3006 4107 7499 5426 1235.",
+  "spans": [
+   {
+    "start": 39,
+    "end": 55,
+    "type": "PERSON",
+    "text": "Gustav Håkansson"
+   },
+   {
+    "start": 57,
+    "end": 68,
+    "type": "PERSONNUMMER",
+    "text": "040921-2396"
+   },
+   {
+    "start": 71,
+    "end": 99,
+    "type": "ADDRESS",
+    "text": "Lönnallén 44B, 328 88 Örebro"
+   },
+   {
+    "start": 122,
+    "end": 143,
+    "type": "ORG",
+    "text": "Västanvind Försäkring"
+   },
+   {
+    "start": 184,
+    "end": 213,
+    "type": "IBAN",
+    "text": "SE81 3006 4107 7499 5426 1235"
+   }
+  ]
+ },
+ {
+  "id": "sv-15-2",
+  "lang": "sv",
+  "kind": "insurance",
+  "text": "Skadeanmälan #27486. Försäkringstagare Maja Holmgren (240409-2385), Björkvägen 23, 344 35 Kiruna. Cykeln stals utanför Fjällvind Konsult AB den 1 mars. Ersättning betalas till SE81 6006 6432 4088 8881 7231.",
+  "spans": [
+   {
+    "start": 39,
+    "end": 52,
+    "type": "PERSON",
+    "text": "Maja Holmgren"
+   },
+   {
+    "start": 54,
+    "end": 65,
+    "type": "PERSONNUMMER",
+    "text": "240409-2385"
+   },
+   {
+    "start": 68,
+    "end": 96,
+    "type": "ADDRESS",
+    "text": "Björkvägen 23, 344 35 Kiruna"
+   },
+   {
+    "start": 119,
+    "end": 139,
+    "type": "ORG",
+    "text": "Fjällvind Konsult AB"
+   },
+   {
+    "start": 176,
+    "end": 205,
+    "type": "IBAN",
+    "text": "SE81 6006 6432 4088 8881 7231"
+   }
+  ]
+ },
+ {
+  "id": "sv-15-3",
+  "lang": "sv",
+  "kind": "insurance",
+  "text": "Skadeanmälan SR-6946. Försäkringstagare Chloe Fletcher (201712112398), Lönnvägen 36, 623 57 Umeå. Cykeln stals utanför Västanvind Försäkring den 4 maj. Ersättning betalas till SE10 5002 8614 8375 3194 0146.",
+  "spans": [
+   {
+    "start": 40,
+    "end": 54,
+    "type": "PERSON",
+    "text": "Chloe Fletcher"
+   },
+   {
+    "start": 56,
+    "end": 68,
+    "type": "PERSONNUMMER",
+    "text": "201712112398"
+   },
+   {
+    "start": 71,
+    "end": 96,
+    "type": "ADDRESS",
+    "text": "Lönnvägen 36, 623 57 Umeå"
+   },
+   {
+    "start": 119,
+    "end": 140,
+    "type": "ORG",
+    "text": "Västanvind Försäkring"
+   },
+   {
+    "start": 176,
+    "end": 205,
+    "type": "IBAN",
+    "text": "SE10 5002 8614 8375 3194 0146"
+   }
+  ]
+ },
+ {
+  "id": "sv-15-4",
+  "lang": "sv",
+  "kind": "insurance",
+  "text": "Skadeanmälan #47122. Försäkringstagare Göran Andersson (081029-2383), Björkstigen 22, 546 68 Västerås. Cykeln stals utanför Kvarnbo Redovisning den 15 maj. Ersättning betalas till SE1830090318088345502772.",
+  "spans": [
+   {
+    "start": 39,
+    "end": 54,
+    "type": "PERSON",
+    "text": "Göran Andersson"
+   },
+   {
+    "start": 56,
+    "end": 67,
+    "type": "PERSONNUMMER",
+    "text": "081029-2383"
+   },
+   {
+    "start": 70,
+    "end": 101,
+    "type": "ADDRESS",
+    "text": "Björkstigen 22, 546 68 Västerås"
+   },
+   {
+    "start": 124,
+    "end": 143,
+    "type": "ORG",
+    "text": "Kvarnbo Redovisning"
+   },
+   {
+    "start": 180,
+    "end": 204,
+    "type": "IBAN",
+    "text": "SE1830090318088345502772"
+   }
+  ]
+ },
+ {
+  "id": "sv-16-1",
+  "lang": "sv",
+  "kind": "noise",
+  "text": "Påminnelse: systemuppdatering till version 7.19.4 sker 1 mars kl. 12.45. Planerat avbrott cirka 6565382 minuter. Se https://status.example.org för detaljer. Ärende SR-5256.",
+  "spans": []
+ },
+ {
+  "id": "sv-16-2",
+  "lang": "sv",
+  "kind": "noise",
+  "text": "Påminnelse: systemuppdatering till version 6.6.2 sker 2026-04-24 kl. 11.00. Planerat avbrott cirka 8016164 minuter. Se https://status.example.org för detaljer. Ärende #27401.",
+  "spans": []
+ },
+ {
+  "id": "sv-16-3",
+  "lang": "sv",
+  "kind": "noise",
+  "text": "Påminnelse: systemuppdatering till version 8.10.9 sker 2026-01-13 kl. 12.15. Planerat avbrott cirka 3825105 minuter. Se https://www.example.net/support/faq för detaljer. Ärende SR-2874.",
+  "spans": []
+ },
+ {
+  "id": "sv-16-4",
+  "lang": "sv",
+  "kind": "noise",
+  "text": "Påminnelse: systemuppdatering till version 4.1.2 sker 2026-09-21 kl. 12.45. Planerat avbrott cirka 30 minuter. Se https://www.example.net/support/faq för detaljer. Ärende INC186739.",
+  "spans": []
+ },
+ {
+  "id": "sv-17-1",
+  "lang": "sv",
+  "kind": "board",
+  "text": "Protokoll styrelsemöte i Västanvind Försäkring, org.nr 559985-3917. Ordförande Sara Nordin öppnade mötet. Sofia Nowak valdes till sekreterare. Föreningens adress är Älvstigen 45A, 519 79 Lund.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 46,
+    "type": "ORG",
+    "text": "Västanvind Försäkring"
+   },
+   {
+    "start": 55,
+    "end": 66,
+    "type": "ORGNR",
+    "text": "559985-3917"
+   },
+   {
+    "start": 79,
+    "end": 90,
+    "type": "PERSON",
+    "text": "Sara Nordin"
+   },
+   {
+    "start": 106,
+    "end": 117,
+    "type": "PERSON",
+    "text": "Sofia Nowak"
+   },
+   {
+    "start": 165,
+    "end": 191,
+    "type": "ADDRESS",
+    "text": "Älvstigen 45A, 519 79 Lund"
+   }
+  ]
+ },
+ {
+  "id": "sv-17-2",
+  "lang": "sv",
+  "kind": "board",
+  "text": "Protokoll styrelsemöte i Granskog Data AB, org.nr 556681-8398. Ordförande Hanna Hassan öppnade mötet. Ahmed Sjöberg valdes till sekreterare. Föreningens adress är Kvarngatan 31, lgh 1275, 377 84 Kiruna.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 41,
+    "type": "ORG",
+    "text": "Granskog Data AB"
+   },
+   {
+    "start": 50,
+    "end": 61,
+    "type": "ORGNR",
+    "text": "556681-8398"
+   },
+   {
+    "start": 74,
+    "end": 86,
+    "type": "PERSON",
+    "text": "Hanna Hassan"
+   },
+   {
+    "start": 102,
+    "end": 115,
+    "type": "PERSON",
+    "text": "Ahmed Sjöberg"
+   },
+   {
+    "start": 163,
+    "end": 201,
+    "type": "ADDRESS",
+    "text": "Kvarngatan 31, lgh 1275, 377 84 Kiruna"
+   }
+  ]
+ },
+ {
+  "id": "sv-17-3",
+  "lang": "sv",
+  "kind": "board",
+  "text": "Protokoll styrelsemöte i Blåklint Fastigheter, org.nr 556723-3803. Ordförande Märta Sjöberg öppnade mötet. Oliver Nguyen valdes till sekreterare. Föreningens adress är Ängsallén 10, 818 77 Umeå.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 45,
+    "type": "ORG",
+    "text": "Blåklint Fastigheter"
+   },
+   {
+    "start": 54,
+    "end": 65,
+    "type": "ORGNR",
+    "text": "556723-3803"
+   },
+   {
+    "start": 78,
+    "end": 91,
+    "type": "PERSON",
+    "text": "Märta Sjöberg"
+   },
+   {
+    "start": 107,
+    "end": 120,
+    "type": "PERSON",
+    "text": "Oliver Nguyen"
+   },
+   {
+    "start": 168,
+    "end": 193,
+    "type": "ADDRESS",
+    "text": "Ängsallén 10, 818 77 Umeå"
+   }
+  ]
+ },
+ {
+  "id": "sv-17-4",
+  "lang": "sv",
+  "kind": "board",
+  "text": "Protokoll styrelsemöte i Mälarstrand Advokatbyrå, org.nr 556091-5927. Ordförande Olof Nowak öppnade mötet. Ryan Gallagher valdes till sekreterare. Föreningens adress är Hamnstigen 15, lgh 1204, 661 87 Visby.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 48,
+    "type": "ORG",
+    "text": "Mälarstrand Advokatbyrå"
+   },
+   {
+    "start": 57,
+    "end": 68,
+    "type": "ORGNR",
+    "text": "556091-5927"
+   },
+   {
+    "start": 81,
+    "end": 91,
+    "type": "PERSON",
+    "text": "Olof Nowak"
+   },
+   {
+    "start": 107,
+    "end": 121,
+    "type": "PERSON",
+    "text": "Ryan Gallagher"
+   },
+   {
+    "start": 169,
+    "end": 206,
+    "type": "ADDRESS",
+    "text": "Hamnstigen 15, lgh 1204, 661 87 Visby"
+   }
+  ]
+ },
+ {
+  "id": "sv-18-1",
+  "lang": "sv",
+  "kind": "handover",
+  "text": "Överlämning: Siobhan tar över kunden Lingonberg Bygg AB från Olivia Doyle. Kontaktperson hos kunden är Priya Morrison, 0313900624, priya23@example.net. Avtalet löper till 2026-04-17.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 20,
+    "type": "PERSON",
+    "text": "Siobhan"
+   },
+   {
+    "start": 37,
+    "end": 55,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   },
+   {
+    "start": 61,
+    "end": 73,
+    "type": "PERSON",
+    "text": "Olivia Doyle"
+   },
+   {
+    "start": 103,
+    "end": 117,
+    "type": "PERSON",
+    "text": "Priya Morrison"
+   },
+   {
+    "start": 119,
+    "end": 129,
+    "type": "PHONE",
+    "text": "0313900624"
+   },
+   {
+    "start": 131,
+    "end": 150,
+    "type": "EMAIL",
+    "text": "priya23@example.net"
+   }
+  ]
+ },
+ {
+  "id": "sv-18-2",
+  "lang": "sv",
+  "kind": "handover",
+  "text": "Överlämning: Märta tar över kunden Granskog Data AB från Sarah Hughes. Kontaktperson hos kunden är Nils Holmgren, 070 174 06 91, nholmgren@mail.example.com. Avtalet löper till 22 januari.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 18,
+    "type": "PERSON",
+    "text": "Märta"
+   },
+   {
+    "start": 35,
+    "end": 51,
+    "type": "ORG",
+    "text": "Granskog Data AB"
+   },
+   {
+    "start": 57,
+    "end": 69,
+    "type": "PERSON",
+    "text": "Sarah Hughes"
+   },
+   {
+    "start": 99,
+    "end": 112,
+    "type": "PERSON",
+    "text": "Nils Holmgren"
+   },
+   {
+    "start": 114,
+    "end": 127,
+    "type": "PHONE",
+    "text": "070 174 06 91"
+   },
+   {
+    "start": 129,
+    "end": 155,
+    "type": "EMAIL",
+    "text": "nholmgren@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-18-3",
+  "lang": "sv",
+  "kind": "handover",
+  "text": "Överlämning: Astrid tar över kunden Lingonberg Bygg AB från Klara Nordin. Kontaktperson hos kunden är Sara Strand, +46 70 174 06 33, sstrand@mail.example.com. Avtalet löper till 24 januari.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 19,
+    "type": "PERSON",
+    "text": "Astrid"
+   },
+   {
+    "start": 36,
+    "end": 54,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   },
+   {
+    "start": 60,
+    "end": 72,
+    "type": "PERSON",
+    "text": "Klara Nordin"
+   },
+   {
+    "start": 102,
+    "end": 113,
+    "type": "PERSON",
+    "text": "Sara Strand"
+   },
+   {
+    "start": 115,
+    "end": 131,
+    "type": "PHONE",
+    "text": "+46 70 174 06 33"
+   },
+   {
+    "start": 133,
+    "end": 157,
+    "type": "EMAIL",
+    "text": "sstrand@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-18-4",
+  "lang": "sv",
+  "kind": "handover",
+  "text": "Överlämning: Jonas tar över kunden Mälarstrand Advokatbyrå från Kwame Thornton. Kontaktperson hos kunden är Gustav Wallin, 070 174 06 07, gustav11@example.com. Avtalet löper till 2026-04-17.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 18,
+    "type": "PERSON",
+    "text": "Jonas"
+   },
+   {
+    "start": 35,
+    "end": 58,
+    "type": "ORG",
+    "text": "Mälarstrand Advokatbyrå"
+   },
+   {
+    "start": 64,
+    "end": 78,
+    "type": "PERSON",
+    "text": "Kwame Thornton"
+   },
+   {
+    "start": 108,
+    "end": 121,
+    "type": "PERSON",
+    "text": "Gustav Wallin"
+   },
+   {
+    "start": 123,
+    "end": 136,
+    "type": "PHONE",
+    "text": "070 174 06 07"
+   },
+   {
+    "start": 138,
+    "end": 158,
+    "type": "EMAIL",
+    "text": "gustav11@example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-19-1",
+  "lang": "sv",
+  "kind": "travel",
+  "text": "Resa för Märta Sundberg: tåg från Göteborg till Lund den 26 januari, hotell på Granvägen 29C. Bokningsnummer #784135. Vid frågor ring +46701740695.",
+  "spans": [
+   {
+    "start": 9,
+    "end": 23,
+    "type": "PERSON",
+    "text": "Märta Sundberg"
+   },
+   {
+    "start": 34,
+    "end": 42,
+    "type": "LOCATION",
+    "text": "Göteborg"
+   },
+   {
+    "start": 48,
+    "end": 52,
+    "type": "LOCATION",
+    "text": "Lund"
+   },
+   {
+    "start": 79,
+    "end": 92,
+    "type": "ADDRESS",
+    "text": "Granvägen 29C"
+   },
+   {
+    "start": 134,
+    "end": 146,
+    "type": "PHONE",
+    "text": "+46701740695"
+   }
+  ]
+ },
+ {
+  "id": "sv-19-2",
+  "lang": "sv",
+  "kind": "travel",
+  "text": "Resa för Anna Björk: tåg från Stockholm till Uppsala den 2026-08-19, hotell på Lingonbacken 45. Bokningsnummer #375246. Vid frågor ring +46701740616.",
+  "spans": [
+   {
+    "start": 9,
+    "end": 19,
+    "type": "PERSON",
+    "text": "Anna Björk"
+   },
+   {
+    "start": 30,
+    "end": 39,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   },
+   {
+    "start": 45,
+    "end": 52,
+    "type": "LOCATION",
+    "text": "Uppsala"
+   },
+   {
+    "start": 79,
+    "end": 94,
+    "type": "ADDRESS",
+    "text": "Lingonbacken 45"
+   },
+   {
+    "start": 136,
+    "end": 148,
+    "type": "PHONE",
+    "text": "+46701740616"
+   }
+  ]
+ },
+ {
+  "id": "sv-19-3",
+  "lang": "sv",
+  "kind": "travel",
+  "text": "Resa för Göran Nowak: tåg från Göteborg till Sundsvall den 2026-04-21, hotell på Rönngatan 2. Bokningsnummer ORD-42411. Vid frågor ring +46701740616.",
+  "spans": [
+   {
+    "start": 9,
+    "end": 20,
+    "type": "PERSON",
+    "text": "Göran Nowak"
+   },
+   {
+    "start": 31,
+    "end": 39,
+    "type": "LOCATION",
+    "text": "Göteborg"
+   },
+   {
+    "start": 45,
+    "end": 54,
+    "type": "LOCATION",
+    "text": "Sundsvall"
+   },
+   {
+    "start": 81,
+    "end": 92,
+    "type": "ADDRESS",
+    "text": "Rönngatan 2"
+   },
+   {
+    "start": 136,
+    "end": 148,
+    "type": "PHONE",
+    "text": "+46701740616"
+   }
+  ]
+ },
+ {
+  "id": "sv-19-4",
+  "lang": "sv",
+  "kind": "travel",
+  "text": "Resa för Sofia Hassan: tåg från Västerås till Stockholm den 2026-06-25, hotell på Björkallén 26. Bokningsnummer 2026-1645. Vid frågor ring 0701740684.",
+  "spans": [
+   {
+    "start": 9,
+    "end": 21,
+    "type": "PERSON",
+    "text": "Sofia Hassan"
+   },
+   {
+    "start": 32,
+    "end": 40,
+    "type": "LOCATION",
+    "text": "Västerås"
+   },
+   {
+    "start": 46,
+    "end": 55,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   },
+   {
+    "start": 82,
+    "end": 95,
+    "type": "ADDRESS",
+    "text": "Björkallén 26"
+   },
+   {
+    "start": 139,
+    "end": 149,
+    "type": "PHONE",
+    "text": "0701740684"
+   }
+  ]
+ },
+ {
+  "id": "sv-20-1",
+  "lang": "sv",
+  "kind": "complaint",
+  "text": "Jag heter Ryan Thornton och bor på Granstigen 43, 842 83 Göteborg. Den 2026-03-13 beställde jag en tvättmaskin från Havsörn IT AB men den har inte kommit. Mitt kundnummer är 3252045. Ring +46406280492 eller mejla ryan90@example.net.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 23,
+    "type": "PERSON",
+    "text": "Ryan Thornton"
+   },
+   {
+    "start": 35,
+    "end": 65,
+    "type": "ADDRESS",
+    "text": "Granstigen 43, 842 83 Göteborg"
+   },
+   {
+    "start": 116,
+    "end": 129,
+    "type": "ORG",
+    "text": "Havsörn IT AB"
+   },
+   {
+    "start": 188,
+    "end": 200,
+    "type": "PHONE",
+    "text": "+46406280492"
+   },
+   {
+    "start": 213,
+    "end": 231,
+    "type": "EMAIL",
+    "text": "ryan90@example.net"
+   }
+  ]
+ },
+ {
+  "id": "sv-20-2",
+  "lang": "sv",
+  "kind": "complaint",
+  "text": "Jag heter Priya Doyle och bor på Lönnallén 33, lgh 1031, 675 97 Örebro. Den 2026-09-22 beställde jag en tvättmaskin från Solvik Tandvård men den har inte kommit. Mitt kundnummer är 37-7327. Ring +46406280429 eller mejla priya.doyle@example.com.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 21,
+    "type": "PERSON",
+    "text": "Priya Doyle"
+   },
+   {
+    "start": 33,
+    "end": 70,
+    "type": "ADDRESS",
+    "text": "Lönnallén 33, lgh 1031, 675 97 Örebro"
+   },
+   {
+    "start": 121,
+    "end": 136,
+    "type": "ORG",
+    "text": "Solvik Tandvård"
+   },
+   {
+    "start": 195,
+    "end": 207,
+    "type": "PHONE",
+    "text": "+46406280429"
+   },
+   {
+    "start": 220,
+    "end": 243,
+    "type": "EMAIL",
+    "text": "priya.doyle@example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-20-3",
+  "lang": "sv",
+  "kind": "complaint",
+  "text": "Jag heter Fredrik Åkesson och bor på Grangränd 43, 465 68 Stockholm. Den 18 maj beställde jag en tvättmaskin från Skärgårdens Elservice men den har inte kommit. Mitt kundnummer är 4635625. Ring 040-628 04 49 eller mejla fredrik.akesson@mail.example.com.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 25,
+    "type": "PERSON",
+    "text": "Fredrik Åkesson"
+   },
+   {
+    "start": 37,
+    "end": 67,
+    "type": "ADDRESS",
+    "text": "Grangränd 43, 465 68 Stockholm"
+   },
+   {
+    "start": 114,
+    "end": 135,
+    "type": "ORG",
+    "text": "Skärgårdens Elservice"
+   },
+   {
+    "start": 194,
+    "end": 207,
+    "type": "PHONE",
+    "text": "040-628 04 49"
+   },
+   {
+    "start": 220,
+    "end": 252,
+    "type": "EMAIL",
+    "text": "fredrik.akesson@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-20-4",
+  "lang": "sv",
+  "kind": "complaint",
+  "text": "Jag heter Klara Ek och bor på Älvallén 39, 195 24 Malmö. Den 2026-05-24 beställde jag en tvättmaskin från Norrsken Logistik AB men den har inte kommit. Mitt kundnummer är 3500233. Ring 040 628 04 25 eller mejla klara.ek@mail.example.com.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 18,
+    "type": "PERSON",
+    "text": "Klara Ek"
+   },
+   {
+    "start": 30,
+    "end": 55,
+    "type": "ADDRESS",
+    "text": "Älvallén 39, 195 24 Malmö"
+   },
+   {
+    "start": 106,
+    "end": 126,
+    "type": "ORG",
+    "text": "Norrsken Logistik AB"
+   },
+   {
+    "start": 185,
+    "end": 198,
+    "type": "PHONE",
+    "text": "040 628 04 25"
+   },
+   {
+    "start": 211,
+    "end": 236,
+    "type": "EMAIL",
+    "text": "klara.ek@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-21-1",
+  "lang": "sv",
+  "kind": "moving",
+  "text": "Adressändring för Sofia Åkesson (19070965-9817): ny adress Älvvägen 25, lgh 1271, 115 61 Västerås från och med 19 januari. Tidigare bodde hon i 295 23 Malmö. Ny kod till porten skickas till sofia.akesson@example.net.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 31,
+    "type": "PERSON",
+    "text": "Sofia Åkesson"
+   },
+   {
+    "start": 33,
+    "end": 46,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "19070965-9817"
+   },
+   {
+    "start": 59,
+    "end": 97,
+    "type": "ADDRESS",
+    "text": "Älvvägen 25, lgh 1271, 115 61 Västerås"
+   },
+   {
+    "start": 144,
+    "end": 150,
+    "type": "POSTCODE",
+    "text": "295 23"
+   },
+   {
+    "start": 151,
+    "end": 156,
+    "type": "LOCATION",
+    "text": "Malmö"
+   },
+   {
+    "start": 190,
+    "end": 215,
+    "type": "EMAIL",
+    "text": "sofia.akesson@example.net"
+   }
+  ]
+ },
+ {
+  "id": "sv-21-2",
+  "lang": "sv",
+  "kind": "moving",
+  "text": "Adressändring för William Ashworth (650378-4586): ny adress Rönnbacken 2, 543 76 Göteborg från och med 4 januari. Tidigare bodde hon i 625 26 Umeå. Ny kod till porten skickas till washworth@mail.example.com.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 34,
+    "type": "PERSON",
+    "text": "William Ashworth"
+   },
+   {
+    "start": 36,
+    "end": 47,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "650378-4586"
+   },
+   {
+    "start": 60,
+    "end": 89,
+    "type": "ADDRESS",
+    "text": "Rönnbacken 2, 543 76 Göteborg"
+   },
+   {
+    "start": 135,
+    "end": 141,
+    "type": "POSTCODE",
+    "text": "625 26"
+   },
+   {
+    "start": 142,
+    "end": 146,
+    "type": "LOCATION",
+    "text": "Umeå"
+   },
+   {
+    "start": 180,
+    "end": 206,
+    "type": "EMAIL",
+    "text": "washworth@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-21-3",
+  "lang": "sv",
+  "kind": "moving",
+  "text": "Adressändring för George Doyle (20240463-2388): ny adress Kvarnstigen 15, 559 57 Stockholm från och med 26 oktober. Tidigare bodde hon i 670 86 Stockholm. Ny kod till porten skickas till gdoyle@example.com.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 30,
+    "type": "PERSON",
+    "text": "George Doyle"
+   },
+   {
+    "start": 32,
+    "end": 45,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "20240463-2388"
+   },
+   {
+    "start": 58,
+    "end": 90,
+    "type": "ADDRESS",
+    "text": "Kvarnstigen 15, 559 57 Stockholm"
+   },
+   {
+    "start": 137,
+    "end": 143,
+    "type": "POSTCODE",
+    "text": "670 86"
+   },
+   {
+    "start": 144,
+    "end": 153,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   },
+   {
+    "start": 187,
+    "end": 205,
+    "type": "EMAIL",
+    "text": "gdoyle@example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-21-4",
+  "lang": "sv",
+  "kind": "moving",
+  "text": "Adressändring för Astrid Nowak (040980-2386): ny adress Kvarnstigen 17, 225 29 Kiruna från och med 2026-06-25. Tidigare bodde hon i 160 20 Örebro. Ny kod till porten skickas till astrid98@example.com.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 30,
+    "type": "PERSON",
+    "text": "Astrid Nowak"
+   },
+   {
+    "start": 32,
+    "end": 43,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "040980-2386"
+   },
+   {
+    "start": 56,
+    "end": 85,
+    "type": "ADDRESS",
+    "text": "Kvarnstigen 17, 225 29 Kiruna"
+   },
+   {
+    "start": 132,
+    "end": 138,
+    "type": "POSTCODE",
+    "text": "160 20"
+   },
+   {
+    "start": 139,
+    "end": 145,
+    "type": "LOCATION",
+    "text": "Örebro"
+   },
+   {
+    "start": 179,
+    "end": 199,
+    "type": "EMAIL",
+    "text": "astrid98@example.com"
+   }
+  ]
+ },
+ {
+  "id": "sv-22-1",
+  "lang": "sv",
+  "kind": "developer",
+  "text": "Bidrag till projektet kom från Fredrik Strand (https://github.com/fredrikstrand2) och Jonas Bergström. Felrapporten skickades från 198.51.100.142 och gäller version 1.19.1. Fredrik jobbar på Granskog Data AB i Visby.",
+  "spans": [
+   {
+    "start": 31,
+    "end": 45,
+    "type": "PERSON",
+    "text": "Fredrik Strand"
+   },
+   {
+    "start": 47,
+    "end": 80,
+    "type": "URL",
+    "text": "https://github.com/fredrikstrand2"
+   },
+   {
+    "start": 86,
+    "end": 101,
+    "type": "PERSON",
+    "text": "Jonas Bergström"
+   },
+   {
+    "start": 131,
+    "end": 145,
+    "type": "IP",
+    "text": "198.51.100.142"
+   },
+   {
+    "start": 173,
+    "end": 180,
+    "type": "PERSON",
+    "text": "Fredrik"
+   },
+   {
+    "start": 191,
+    "end": 207,
+    "type": "ORG",
+    "text": "Granskog Data AB"
+   },
+   {
+    "start": 210,
+    "end": 215,
+    "type": "LOCATION",
+    "text": "Visby"
+   }
+  ]
+ },
+ {
+  "id": "sv-22-2",
+  "lang": "sv",
+  "kind": "developer",
+  "text": "Bidrag till projektet kom från Amelia Okafor (https://github.com/ameliaokafor9) och Lars Bergström. Felrapporten skickades från 203.0.113.20 och gäller version 6.7.3. Amelia jobbar på Blåklint Fastigheter i Stockholm.",
+  "spans": [
+   {
+    "start": 31,
+    "end": 44,
+    "type": "PERSON",
+    "text": "Amelia Okafor"
+   },
+   {
+    "start": 46,
+    "end": 78,
+    "type": "URL",
+    "text": "https://github.com/ameliaokafor9"
+   },
+   {
+    "start": 84,
+    "end": 98,
+    "type": "PERSON",
+    "text": "Lars Bergström"
+   },
+   {
+    "start": 128,
+    "end": 140,
+    "type": "IP",
+    "text": "203.0.113.20"
+   },
+   {
+    "start": 167,
+    "end": 173,
+    "type": "PERSON",
+    "text": "Amelia"
+   },
+   {
+    "start": 184,
+    "end": 204,
+    "type": "ORG",
+    "text": "Blåklint Fastigheter"
+   },
+   {
+    "start": 207,
+    "end": 216,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   }
+  ]
+ },
+ {
+  "id": "sv-22-3",
+  "lang": "sv",
+  "kind": "developer",
+  "text": "Bidrag till projektet kom från Grace Mensah (https://github.com/gracemensah4) och Fredrik Lundgren. Felrapporten skickades från 2001:db8::d7 och gäller version 1.2.8. Grace jobbar på Skärgårdens Elservice i Sundsvall.",
+  "spans": [
+   {
+    "start": 31,
+    "end": 43,
+    "type": "PERSON",
+    "text": "Grace Mensah"
+   },
+   {
+    "start": 45,
+    "end": 76,
+    "type": "URL",
+    "text": "https://github.com/gracemensah4"
+   },
+   {
+    "start": 82,
+    "end": 98,
+    "type": "PERSON",
+    "text": "Fredrik Lundgren"
+   },
+   {
+    "start": 128,
+    "end": 140,
+    "type": "IP",
+    "text": "2001:db8::d7"
+   },
+   {
+    "start": 167,
+    "end": 172,
+    "type": "PERSON",
+    "text": "Grace"
+   },
+   {
+    "start": 183,
+    "end": 204,
+    "type": "ORG",
+    "text": "Skärgårdens Elservice"
+   },
+   {
+    "start": 207,
+    "end": 216,
+    "type": "LOCATION",
+    "text": "Sundsvall"
+   }
+  ]
+ },
+ {
+  "id": "sv-22-4",
+  "lang": "sv",
+  "kind": "developer",
+  "text": "Bidrag till projektet kom från Ahmed Forsberg (https://github.com/ahmedforsberg6) och Karin Nyberg. Felrapporten skickades från 2001:db8::49 och gäller version 1.7.9. Ahmed jobbar på Lingonberg Bygg AB i Örebro.",
+  "spans": [
+   {
+    "start": 31,
+    "end": 45,
+    "type": "PERSON",
+    "text": "Ahmed Forsberg"
+   },
+   {
+    "start": 47,
+    "end": 80,
+    "type": "URL",
+    "text": "https://github.com/ahmedforsberg6"
+   },
+   {
+    "start": 86,
+    "end": 98,
+    "type": "PERSON",
+    "text": "Karin Nyberg"
+   },
+   {
+    "start": 128,
+    "end": 140,
+    "type": "IP",
+    "text": "2001:db8::49"
+   },
+   {
+    "start": 167,
+    "end": 172,
+    "type": "PERSON",
+    "text": "Ahmed"
+   },
+   {
+    "start": 183,
+    "end": 201,
+    "type": "ORG",
+    "text": "Lingonberg Bygg AB"
+   },
+   {
+    "start": 204,
+    "end": 210,
+    "type": "LOCATION",
+    "text": "Örebro"
+   }
+  ]
+ },
+ {
+  "id": "en-01-1",
+  "lang": "en",
+  "kind": "email",
+  "text": "Hi Maria,\n\nGreat to meet you in Dublin last week. I spoke with Charlotte Mensah at Bluefin Analytics and they would like to move forward. Could you give me a call on (312) 555-0137 when you have a minute?\n\nBest regards,\nMei Hughes\nOakhurst Lettings\nmhughes@mail.example.com",
+  "spans": [
+   {
+    "start": 3,
+    "end": 8,
+    "type": "PERSON",
+    "text": "Maria"
+   },
+   {
+    "start": 32,
+    "end": 38,
+    "type": "LOCATION",
+    "text": "Dublin"
+   },
+   {
+    "start": 63,
+    "end": 79,
+    "type": "PERSON",
+    "text": "Charlotte Mensah"
+   },
+   {
+    "start": 83,
+    "end": 100,
+    "type": "ORG",
+    "text": "Bluefin Analytics"
+   },
+   {
+    "start": 166,
+    "end": 180,
+    "type": "PHONE",
+    "text": "(312) 555-0137"
+   },
+   {
+    "start": 220,
+    "end": 230,
+    "type": "PERSON",
+    "text": "Mei Hughes"
+   },
+   {
+    "start": 231,
+    "end": 248,
+    "type": "ORG",
+    "text": "Oakhurst Lettings"
+   },
+   {
+    "start": 249,
+    "end": 273,
+    "type": "EMAIL",
+    "text": "mhughes@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-01-2",
+  "lang": "en",
+  "kind": "email",
+  "text": "Hi Thomas,\n\nGreat to meet you in Stockholm last week. I spoke with Oliver Hughes at Pinecrest Medical and they would like to move forward. Could you give me a call on (415) 555-0163 when you have a minute?\n\nBest regards,\nJames Whitaker\nAshford & Lowe\njwhitaker@example.com",
+  "spans": [
+   {
+    "start": 3,
+    "end": 9,
+    "type": "PERSON",
+    "text": "Thomas"
+   },
+   {
+    "start": 33,
+    "end": 42,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   },
+   {
+    "start": 67,
+    "end": 80,
+    "type": "PERSON",
+    "text": "Oliver Hughes"
+   },
+   {
+    "start": 84,
+    "end": 101,
+    "type": "ORG",
+    "text": "Pinecrest Medical"
+   },
+   {
+    "start": 167,
+    "end": 181,
+    "type": "PHONE",
+    "text": "(415) 555-0163"
+   },
+   {
+    "start": 221,
+    "end": 235,
+    "type": "PERSON",
+    "text": "James Whitaker"
+   },
+   {
+    "start": 236,
+    "end": 250,
+    "type": "ORG",
+    "text": "Ashford & Lowe"
+   },
+   {
+    "start": 251,
+    "end": 272,
+    "type": "EMAIL",
+    "text": "jwhitaker@example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-01-3",
+  "lang": "en",
+  "kind": "email",
+  "text": "Hi Sarah,\n\nGreat to meet you in Cardiff last week. I spoke with Klara Sundberg at Pinecrest Medical and they would like to move forward. Could you give me a call on 0161 496 0732 when you have a minute?\n\nBest regards,\nMikael Håkansson\nHarrowgate Software\nmikael.hakansson@example.net",
+  "spans": [
+   {
+    "start": 3,
+    "end": 8,
+    "type": "PERSON",
+    "text": "Sarah"
+   },
+   {
+    "start": 32,
+    "end": 39,
+    "type": "LOCATION",
+    "text": "Cardiff"
+   },
+   {
+    "start": 64,
+    "end": 78,
+    "type": "PERSON",
+    "text": "Klara Sundberg"
+   },
+   {
+    "start": 82,
+    "end": 99,
+    "type": "ORG",
+    "text": "Pinecrest Medical"
+   },
+   {
+    "start": 165,
+    "end": 178,
+    "type": "PHONE",
+    "text": "0161 496 0732"
+   },
+   {
+    "start": 218,
+    "end": 234,
+    "type": "PERSON",
+    "text": "Mikael Håkansson"
+   },
+   {
+    "start": 235,
+    "end": 254,
+    "type": "ORG",
+    "text": "Harrowgate Software"
+   },
+   {
+    "start": 255,
+    "end": 283,
+    "type": "EMAIL",
+    "text": "mikael.hakansson@example.net"
+   }
+  ]
+ },
+ {
+  "id": "en-01-4",
+  "lang": "en",
+  "kind": "email",
+  "text": "Hi Oliver,\n\nGreat to meet you in Edinburgh last week. I spoke with Ryan Gallagher at Bluefin Analytics and they would like to move forward. Could you give me a call on 020 7946 0055 when you have a minute?\n\nBest regards,\nKwame O'Brien\nPinecrest Medical\nkobrien@example.org",
+  "spans": [
+   {
+    "start": 3,
+    "end": 9,
+    "type": "PERSON",
+    "text": "Oliver"
+   },
+   {
+    "start": 33,
+    "end": 42,
+    "type": "LOCATION",
+    "text": "Edinburgh"
+   },
+   {
+    "start": 67,
+    "end": 81,
+    "type": "PERSON",
+    "text": "Ryan Gallagher"
+   },
+   {
+    "start": 85,
+    "end": 102,
+    "type": "ORG",
+    "text": "Bluefin Analytics"
+   },
+   {
+    "start": 168,
+    "end": 181,
+    "type": "PHONE",
+    "text": "020 7946 0055"
+   },
+   {
+    "start": 221,
+    "end": 234,
+    "type": "PERSON",
+    "text": "Kwame O'Brien"
+   },
+   {
+    "start": 235,
+    "end": 252,
+    "type": "ORG",
+    "text": "Pinecrest Medical"
+   },
+   {
+    "start": 253,
+    "end": 272,
+    "type": "EMAIL",
+    "text": "kobrien@example.org"
+   }
+  ]
+ },
+ {
+  "id": "en-02-1",
+  "lang": "en",
+  "kind": "support",
+  "text": "Ticket #90309: Customer Grace Whitaker says the invoice for £5,876.00 due on 10/02/2026 was charged twice. Reach her at gwhitaker@example.net or 0161 496 0889. Refund to IBAN SE46 8007 7035 2886 3920 7591 once finance approves.",
+  "spans": [
+   {
+    "start": 24,
+    "end": 38,
+    "type": "PERSON",
+    "text": "Grace Whitaker"
+   },
+   {
+    "start": 120,
+    "end": 141,
+    "type": "EMAIL",
+    "text": "gwhitaker@example.net"
+   },
+   {
+    "start": 145,
+    "end": 158,
+    "type": "PHONE",
+    "text": "0161 496 0889"
+   },
+   {
+    "start": 175,
+    "end": 204,
+    "type": "IBAN",
+    "text": "SE46 8007 7035 2886 3920 7591"
+   }
+  ]
+ },
+ {
+  "id": "en-02-2",
+  "lang": "en",
+  "kind": "support",
+  "text": "Ticket SR-5996: Customer Sarah Hughes says the invoice for £7,807.00 due on 22/06/2026 was charged twice. Reach her at sarah74@mail.example.com or 07700 900325. Refund to IBAN SE81 5004 8427 8418 0104 2933 once finance approves.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 37,
+    "type": "PERSON",
+    "text": "Sarah Hughes"
+   },
+   {
+    "start": 119,
+    "end": 143,
+    "type": "EMAIL",
+    "text": "sarah74@mail.example.com"
+   },
+   {
+    "start": 147,
+    "end": 159,
+    "type": "PHONE",
+    "text": "07700 900325"
+   },
+   {
+    "start": 176,
+    "end": 205,
+    "type": "IBAN",
+    "text": "SE81 5004 8427 8418 0104 2933"
+   }
+  ]
+ },
+ {
+  "id": "en-02-3",
+  "lang": "en",
+  "kind": "support",
+  "text": "Ticket INC300169: Customer James Ashworth says the invoice for £8,187.00 due on 28/03/2026 was charged twice. Reach her at james76@mail.example.com or 0161 496 0471. Refund to IBAN GB82 WEST 1234 5698 7654 32 once finance approves.",
+  "spans": [
+   {
+    "start": 27,
+    "end": 41,
+    "type": "PERSON",
+    "text": "James Ashworth"
+   },
+   {
+    "start": 123,
+    "end": 147,
+    "type": "EMAIL",
+    "text": "james76@mail.example.com"
+   },
+   {
+    "start": 151,
+    "end": 164,
+    "type": "PHONE",
+    "text": "0161 496 0471"
+   },
+   {
+    "start": 181,
+    "end": 208,
+    "type": "IBAN",
+    "text": "GB82 WEST 1234 5698 7654 32"
+   }
+  ]
+ },
+ {
+  "id": "en-02-4",
+  "lang": "en",
+  "kind": "support",
+  "text": "Ticket SR-1769: Customer Priya Whitaker says the invoice for £8,707.00 due on 18 March was charged twice. Reach her at priya.whitaker@mail.example.com or 020 7946 0021. Refund to IBAN GB33BUKB20201555555555 once finance approves.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 39,
+    "type": "PERSON",
+    "text": "Priya Whitaker"
+   },
+   {
+    "start": 119,
+    "end": 150,
+    "type": "EMAIL",
+    "text": "priya.whitaker@mail.example.com"
+   },
+   {
+    "start": 154,
+    "end": 167,
+    "type": "PHONE",
+    "text": "020 7946 0021"
+   },
+   {
+    "start": 184,
+    "end": 206,
+    "type": "IBAN",
+    "text": "GB33BUKB20201555555555"
+   }
+  ]
+ },
+ {
+  "id": "en-03-1",
+  "lang": "en",
+  "kind": "meeting",
+  "text": "Meeting notes, 13 January\nAttendees: Mei Kowalski, Grace Clarke, Ingrid\n1. Grace walked through the Manchester office budget.\n2. Mei will follow up with Northbridge Insurance about the renewal, version 7.16.6 of the contract.\n3. Next meeting 12 May at 14:30 in room 4C.",
+  "spans": [
+   {
+    "start": 37,
+    "end": 49,
+    "type": "PERSON",
+    "text": "Mei Kowalski"
+   },
+   {
+    "start": 51,
+    "end": 63,
+    "type": "PERSON",
+    "text": "Grace Clarke"
+   },
+   {
+    "start": 65,
+    "end": 71,
+    "type": "PERSON",
+    "text": "Ingrid"
+   },
+   {
+    "start": 75,
+    "end": 80,
+    "type": "PERSON",
+    "text": "Grace"
+   },
+   {
+    "start": 100,
+    "end": 110,
+    "type": "LOCATION",
+    "text": "Manchester"
+   },
+   {
+    "start": 129,
+    "end": 132,
+    "type": "PERSON",
+    "text": "Mei"
+   },
+   {
+    "start": 153,
+    "end": 174,
+    "type": "ORG",
+    "text": "Northbridge Insurance"
+   }
+  ]
+ },
+ {
+  "id": "en-03-2",
+  "lang": "en",
+  "kind": "meeting",
+  "text": "Meeting notes, 22 October\nAttendees: Chloe Turner, George Clarke, Lars\n1. George walked through the London office budget.\n2. Chloe will follow up with Harrowgate Software about the renewal, version 4.16.2 of the contract.\n3. Next meeting 2 January at 12:00 in room 8B.",
+  "spans": [
+   {
+    "start": 37,
+    "end": 49,
+    "type": "PERSON",
+    "text": "Chloe Turner"
+   },
+   {
+    "start": 51,
+    "end": 64,
+    "type": "PERSON",
+    "text": "George Clarke"
+   },
+   {
+    "start": 66,
+    "end": 70,
+    "type": "PERSON",
+    "text": "Lars"
+   },
+   {
+    "start": 74,
+    "end": 80,
+    "type": "PERSON",
+    "text": "George"
+   },
+   {
+    "start": 100,
+    "end": 106,
+    "type": "LOCATION",
+    "text": "London"
+   },
+   {
+    "start": 125,
+    "end": 130,
+    "type": "PERSON",
+    "text": "Chloe"
+   },
+   {
+    "start": 151,
+    "end": 170,
+    "type": "ORG",
+    "text": "Harrowgate Software"
+   }
+  ]
+ },
+ {
+  "id": "en-03-3",
+  "lang": "en",
+  "kind": "meeting",
+  "text": "Meeting notes, 8 January\nAttendees: Sara Nowak, Grace Ramirez, Hannah\n1. Grace walked through the Glasgow office budget.\n2. Sara will follow up with Copperleaf Consulting about the renewal, version 6.4.5 of the contract.\n3. Next meeting 15/03/2026 at 8:45 in room 6C.",
+  "spans": [
+   {
+    "start": 36,
+    "end": 46,
+    "type": "PERSON",
+    "text": "Sara Nowak"
+   },
+   {
+    "start": 48,
+    "end": 61,
+    "type": "PERSON",
+    "text": "Grace Ramirez"
+   },
+   {
+    "start": 63,
+    "end": 69,
+    "type": "PERSON",
+    "text": "Hannah"
+   },
+   {
+    "start": 73,
+    "end": 78,
+    "type": "PERSON",
+    "text": "Grace"
+   },
+   {
+    "start": 98,
+    "end": 105,
+    "type": "LOCATION",
+    "text": "Glasgow"
+   },
+   {
+    "start": 124,
+    "end": 128,
+    "type": "PERSON",
+    "text": "Sara"
+   },
+   {
+    "start": 149,
+    "end": 170,
+    "type": "ORG",
+    "text": "Copperleaf Consulting"
+   }
+  ]
+ },
+ {
+  "id": "en-03-4",
+  "lang": "en",
+  "kind": "meeting",
+  "text": "Meeting notes, 15 October\nAttendees: Göran Sundberg, Chloe Turner, Oliver\n1. Chloe walked through the Bristol office budget.\n2. Göran will follow up with Northbridge Insurance about the renewal, version 1.1.1 of the contract.\n3. Next meeting 1 March at 11:00 in room 2A.",
+  "spans": [
+   {
+    "start": 37,
+    "end": 51,
+    "type": "PERSON",
+    "text": "Göran Sundberg"
+   },
+   {
+    "start": 53,
+    "end": 65,
+    "type": "PERSON",
+    "text": "Chloe Turner"
+   },
+   {
+    "start": 67,
+    "end": 73,
+    "type": "PERSON",
+    "text": "Oliver"
+   },
+   {
+    "start": 77,
+    "end": 82,
+    "type": "PERSON",
+    "text": "Chloe"
+   },
+   {
+    "start": 102,
+    "end": 109,
+    "type": "LOCATION",
+    "text": "Bristol"
+   },
+   {
+    "start": 128,
+    "end": 133,
+    "type": "PERSON",
+    "text": "Göran"
+   },
+   {
+    "start": 154,
+    "end": 175,
+    "type": "ORG",
+    "text": "Northbridge Insurance"
+   }
+  ]
+ },
+ {
+  "id": "en-04-1",
+  "lang": "en",
+  "kind": "hr",
+  "text": "New starter: William Bennett joins the Stockholm team on 23 March. Home address: 128 Beech Terrace, London SE15 5NW. Emergency contact is Daniel Fletcher on +44 7700 900622. Line manager: Daniel O'Brien.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 28,
+    "type": "PERSON",
+    "text": "William Bennett"
+   },
+   {
+    "start": 39,
+    "end": 48,
+    "type": "LOCATION",
+    "text": "Stockholm"
+   },
+   {
+    "start": 81,
+    "end": 115,
+    "type": "ADDRESS",
+    "text": "128 Beech Terrace, London SE15 5NW"
+   },
+   {
+    "start": 138,
+    "end": 153,
+    "type": "PERSON",
+    "text": "Daniel Fletcher"
+   },
+   {
+    "start": 157,
+    "end": 172,
+    "type": "PHONE",
+    "text": "+44 7700 900622"
+   },
+   {
+    "start": 188,
+    "end": 202,
+    "type": "PERSON",
+    "text": "Daniel O'Brien"
+   }
+  ]
+ },
+ {
+  "id": "en-04-2",
+  "lang": "en",
+  "kind": "hr",
+  "text": "New starter: Amelia Kowalski joins the Dublin team on 4 January. Home address: 174 Harbour Drive, Bristol BS1 7QT. Emergency contact is William Clarke on 07700 900828. Line manager: James Chen.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 28,
+    "type": "PERSON",
+    "text": "Amelia Kowalski"
+   },
+   {
+    "start": 39,
+    "end": 45,
+    "type": "LOCATION",
+    "text": "Dublin"
+   },
+   {
+    "start": 79,
+    "end": 113,
+    "type": "ADDRESS",
+    "text": "174 Harbour Drive, Bristol BS1 7QT"
+   },
+   {
+    "start": 136,
+    "end": 150,
+    "type": "PERSON",
+    "text": "William Clarke"
+   },
+   {
+    "start": 154,
+    "end": 166,
+    "type": "PHONE",
+    "text": "07700 900828"
+   },
+   {
+    "start": 182,
+    "end": 192,
+    "type": "PERSON",
+    "text": "James Chen"
+   }
+  ]
+ },
+ {
+  "id": "en-04-3",
+  "lang": "en",
+  "kind": "hr",
+  "text": "New starter: Mei Harding joins the Dublin team on 28 October. Home address: 173 Orchard Road, Leeds LS6 8AB. Emergency contact is Priya Okafor on 07700 900460. Line manager: Grace Harding.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 24,
+    "type": "PERSON",
+    "text": "Mei Harding"
+   },
+   {
+    "start": 35,
+    "end": 41,
+    "type": "LOCATION",
+    "text": "Dublin"
+   },
+   {
+    "start": 76,
+    "end": 107,
+    "type": "ADDRESS",
+    "text": "173 Orchard Road, Leeds LS6 8AB"
+   },
+   {
+    "start": 130,
+    "end": 142,
+    "type": "PERSON",
+    "text": "Priya Okafor"
+   },
+   {
+    "start": 146,
+    "end": 158,
+    "type": "PHONE",
+    "text": "07700 900460"
+   },
+   {
+    "start": 174,
+    "end": 187,
+    "type": "PERSON",
+    "text": "Grace Harding"
+   }
+  ]
+ },
+ {
+  "id": "en-04-4",
+  "lang": "en",
+  "kind": "hr",
+  "text": "New starter: Thomas Patel joins the Cardiff team on 6 March. Home address: 99 Mill Avenue, Manchester M14 6QT. Emergency contact is Mei Thornton on 0161 496 0570. Line manager: Lars Nordin.",
+  "spans": [
+   {
+    "start": 13,
+    "end": 25,
+    "type": "PERSON",
+    "text": "Thomas Patel"
+   },
+   {
+    "start": 36,
+    "end": 43,
+    "type": "LOCATION",
+    "text": "Cardiff"
+   },
+   {
+    "start": 75,
+    "end": 109,
+    "type": "ADDRESS",
+    "text": "99 Mill Avenue, Manchester M14 6QT"
+   },
+   {
+    "start": 132,
+    "end": 144,
+    "type": "PERSON",
+    "text": "Mei Thornton"
+   },
+   {
+    "start": 148,
+    "end": 161,
+    "type": "PHONE",
+    "text": "0161 496 0570"
+   },
+   {
+    "start": 177,
+    "end": 188,
+    "type": "PERSON",
+    "text": "Lars Nordin"
+   }
+  ]
+ },
+ {
+  "id": "en-05-1",
+  "lang": "en",
+  "kind": "rental",
+  "text": "Tenant Ryan Turner at 7 Station Street reported a leak under the kitchen sink. An engineer from Northbridge Insurance will visit on 16 October between 11:30 and noon. Call Ryan on (415) 555-0172 if you need access.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 18,
+    "type": "PERSON",
+    "text": "Ryan Turner"
+   },
+   {
+    "start": 22,
+    "end": 38,
+    "type": "ADDRESS",
+    "text": "7 Station Street"
+   },
+   {
+    "start": 96,
+    "end": 117,
+    "type": "ORG",
+    "text": "Northbridge Insurance"
+   },
+   {
+    "start": 172,
+    "end": 176,
+    "type": "PERSON",
+    "text": "Ryan"
+   },
+   {
+    "start": 180,
+    "end": 194,
+    "type": "PHONE",
+    "text": "(415) 555-0172"
+   }
+  ]
+ },
+ {
+  "id": "en-05-2",
+  "lang": "en",
+  "kind": "rental",
+  "text": "Tenant Maja Andersson at 40 Beech Drive reported a leak under the kitchen sink. An engineer from Redwater Logistics will visit on 8 March between 8:45 and noon. Call Maja on 020 7946 0370 if you need access.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 21,
+    "type": "PERSON",
+    "text": "Maja Andersson"
+   },
+   {
+    "start": 25,
+    "end": 39,
+    "type": "ADDRESS",
+    "text": "40 Beech Drive"
+   },
+   {
+    "start": 97,
+    "end": 115,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 166,
+    "end": 170,
+    "type": "PERSON",
+    "text": "Maja"
+   },
+   {
+    "start": 174,
+    "end": 187,
+    "type": "PHONE",
+    "text": "020 7946 0370"
+   }
+  ]
+ },
+ {
+  "id": "en-05-3",
+  "lang": "en",
+  "kind": "rental",
+  "text": "Tenant Sarah Gallagher at 44 Orchard Drive reported a leak under the kitchen sink. An engineer from Northbridge Insurance will visit on 21/01/2026 between 10:45 and noon. Call Sarah on 07700 900587 if you need access.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 22,
+    "type": "PERSON",
+    "text": "Sarah Gallagher"
+   },
+   {
+    "start": 26,
+    "end": 42,
+    "type": "ADDRESS",
+    "text": "44 Orchard Drive"
+   },
+   {
+    "start": 100,
+    "end": 121,
+    "type": "ORG",
+    "text": "Northbridge Insurance"
+   },
+   {
+    "start": 176,
+    "end": 181,
+    "type": "PERSON",
+    "text": "Sarah"
+   },
+   {
+    "start": 185,
+    "end": 197,
+    "type": "PHONE",
+    "text": "07700 900587"
+   }
+  ]
+ },
+ {
+  "id": "en-05-4",
+  "lang": "en",
+  "kind": "rental",
+  "text": "Tenant Grace Okafor at 97 Beech Street reported a leak under the kitchen sink. An engineer from Kestrel Payroll will visit on 27/04/2026 between 12:00 and noon. Call Grace on 0161 496 0108 if you need access.",
+  "spans": [
+   {
+    "start": 7,
+    "end": 19,
+    "type": "PERSON",
+    "text": "Grace Okafor"
+   },
+   {
+    "start": 23,
+    "end": 38,
+    "type": "ADDRESS",
+    "text": "97 Beech Street"
+   },
+   {
+    "start": 96,
+    "end": 111,
+    "type": "ORG",
+    "text": "Kestrel Payroll"
+   },
+   {
+    "start": 166,
+    "end": 171,
+    "type": "PERSON",
+    "text": "Grace"
+   },
+   {
+    "start": 175,
+    "end": 188,
+    "type": "PHONE",
+    "text": "0161 496 0108"
+   }
+  ]
+ },
+ {
+  "id": "en-06-1",
+  "lang": "en",
+  "kind": "invoice",
+  "text": "Invoice #773775\nSupplier: Harrowgate Software\nBill to: William Turner, 113 Orchard Avenue, Manchester M14 8XY\nAmount due: £6,404.00\nPlease pay to IBAN SE48 8002 9910 9415 3558 3653 by 26 January. Questions? Email george26@example.net.",
+  "spans": [
+   {
+    "start": 26,
+    "end": 45,
+    "type": "ORG",
+    "text": "Harrowgate Software"
+   },
+   {
+    "start": 55,
+    "end": 69,
+    "type": "PERSON",
+    "text": "William Turner"
+   },
+   {
+    "start": 71,
+    "end": 109,
+    "type": "ADDRESS",
+    "text": "113 Orchard Avenue, Manchester M14 8XY"
+   },
+   {
+    "start": 151,
+    "end": 180,
+    "type": "IBAN",
+    "text": "SE48 8002 9910 9415 3558 3653"
+   },
+   {
+    "start": 213,
+    "end": 233,
+    "type": "EMAIL",
+    "text": "george26@example.net"
+   }
+  ]
+ },
+ {
+  "id": "en-06-2",
+  "lang": "en",
+  "kind": "invoice",
+  "text": "Invoice #374492\nSupplier: Pinecrest Medical\nBill to: Mei Nguyen, 104 Kingsley Road, Cardiff CF10 9NW\nAmount due: £6,332.00\nPlease pay to IBAN GB82 WEST 1234 5698 7654 32 by 26 May. Questions? Email lucas49@example.com.",
+  "spans": [
+   {
+    "start": 26,
+    "end": 43,
+    "type": "ORG",
+    "text": "Pinecrest Medical"
+   },
+   {
+    "start": 53,
+    "end": 63,
+    "type": "PERSON",
+    "text": "Mei Nguyen"
+   },
+   {
+    "start": 65,
+    "end": 100,
+    "type": "ADDRESS",
+    "text": "104 Kingsley Road, Cardiff CF10 9NW"
+   },
+   {
+    "start": 142,
+    "end": 169,
+    "type": "IBAN",
+    "text": "GB82 WEST 1234 5698 7654 32"
+   },
+   {
+    "start": 198,
+    "end": 217,
+    "type": "EMAIL",
+    "text": "lucas49@example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-06-3",
+  "lang": "en",
+  "kind": "invoice",
+  "text": "Invoice 2025-2009\nSupplier: Harrowgate Software\nBill to: Mikael Nowak, 17 Church Street, Manchester M14 4QT\nAmount due: £5,160.00\nPlease pay to IBAN GB33BUKB20201555555555 by 20/01/2026. Questions? Email abennett@example.org.",
+  "spans": [
+   {
+    "start": 28,
+    "end": 47,
+    "type": "ORG",
+    "text": "Harrowgate Software"
+   },
+   {
+    "start": 57,
+    "end": 69,
+    "type": "PERSON",
+    "text": "Mikael Nowak"
+   },
+   {
+    "start": 71,
+    "end": 107,
+    "type": "ADDRESS",
+    "text": "17 Church Street, Manchester M14 4QT"
+   },
+   {
+    "start": 149,
+    "end": 171,
+    "type": "IBAN",
+    "text": "GB33BUKB20201555555555"
+   },
+   {
+    "start": 204,
+    "end": 224,
+    "type": "EMAIL",
+    "text": "abennett@example.org"
+   }
+  ]
+ },
+ {
+  "id": "en-06-4",
+  "lang": "en",
+  "kind": "invoice",
+  "text": "Invoice 2025-8335\nSupplier: Oakhurst Lettings\nBill to: Chloe Fletcher, 54 Mill Street, London SE15 1NW\nAmount due: £1,565.00\nPlease pay to IBAN SE37 8005 5263 7278 2579 5867 by 23/04/2026. Questions? Email sofia81@example.com.",
+  "spans": [
+   {
+    "start": 28,
+    "end": 45,
+    "type": "ORG",
+    "text": "Oakhurst Lettings"
+   },
+   {
+    "start": 55,
+    "end": 69,
+    "type": "PERSON",
+    "text": "Chloe Fletcher"
+   },
+   {
+    "start": 71,
+    "end": 102,
+    "type": "ADDRESS",
+    "text": "54 Mill Street, London SE15 1NW"
+   },
+   {
+    "start": 144,
+    "end": 173,
+    "type": "IBAN",
+    "text": "SE37 8005 5263 7278 2579 5867"
+   },
+   {
+    "start": 206,
+    "end": 225,
+    "type": "EMAIL",
+    "text": "sofia81@example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-07-1",
+  "lang": "en",
+  "kind": "chat",
+  "text": "hey Elin, do you have Oskar's number? I only have her email oskar4@example.net. see you in Manchester on friday!",
+  "spans": [
+   {
+    "start": 4,
+    "end": 8,
+    "type": "PERSON",
+    "text": "Elin"
+   },
+   {
+    "start": 22,
+    "end": 27,
+    "type": "PERSON",
+    "text": "Oskar"
+   },
+   {
+    "start": 60,
+    "end": 78,
+    "type": "EMAIL",
+    "text": "oskar4@example.net"
+   },
+   {
+    "start": 91,
+    "end": 101,
+    "type": "LOCATION",
+    "text": "Manchester"
+   }
+  ]
+ },
+ {
+  "id": "en-07-2",
+  "lang": "en",
+  "kind": "chat",
+  "text": "hey Priya, do you have George's number? I only have her email gobrien@mail.example.com. see you in Dublin on friday!",
+  "spans": [
+   {
+    "start": 4,
+    "end": 9,
+    "type": "PERSON",
+    "text": "Priya"
+   },
+   {
+    "start": 23,
+    "end": 29,
+    "type": "PERSON",
+    "text": "George"
+   },
+   {
+    "start": 62,
+    "end": 86,
+    "type": "EMAIL",
+    "text": "gobrien@mail.example.com"
+   },
+   {
+    "start": 99,
+    "end": 105,
+    "type": "LOCATION",
+    "text": "Dublin"
+   }
+  ]
+ },
+ {
+  "id": "en-07-3",
+  "lang": "en",
+  "kind": "chat",
+  "text": "hey Siobhan, do you have Michael's number? I only have her email michael68@example.net. see you in Glasgow on friday!",
+  "spans": [
+   {
+    "start": 4,
+    "end": 11,
+    "type": "PERSON",
+    "text": "Siobhan"
+   },
+   {
+    "start": 25,
+    "end": 32,
+    "type": "PERSON",
+    "text": "Michael"
+   },
+   {
+    "start": 65,
+    "end": 86,
+    "type": "EMAIL",
+    "text": "michael68@example.net"
+   },
+   {
+    "start": 99,
+    "end": 106,
+    "type": "LOCATION",
+    "text": "Glasgow"
+   }
+  ]
+ },
+ {
+  "id": "en-07-4",
+  "lang": "en",
+  "kind": "chat",
+  "text": "hey Thomas, do you have Mei's number? I only have her email mei48@example.com. see you in Oslo on friday!",
+  "spans": [
+   {
+    "start": 4,
+    "end": 10,
+    "type": "PERSON",
+    "text": "Thomas"
+   },
+   {
+    "start": 24,
+    "end": 27,
+    "type": "PERSON",
+    "text": "Mei"
+   },
+   {
+    "start": 60,
+    "end": 77,
+    "type": "EMAIL",
+    "text": "mei48@example.com"
+   },
+   {
+    "start": 90,
+    "end": 94,
+    "type": "LOCATION",
+    "text": "Oslo"
+   }
+  ]
+ },
+ {
+  "id": "en-08-1",
+  "lang": "en",
+  "kind": "medical",
+  "text": "Referral from Bluefin Analytics. Patient: Emily Hughes, 154 Orchard Way, London SE15 5XY. Phone 020 7946 0063. Symptoms since 18 May. Referring clinician: Dr Astrid Nyberg.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 31,
+    "type": "ORG",
+    "text": "Bluefin Analytics"
+   },
+   {
+    "start": 42,
+    "end": 54,
+    "type": "PERSON",
+    "text": "Emily Hughes"
+   },
+   {
+    "start": 56,
+    "end": 88,
+    "type": "ADDRESS",
+    "text": "154 Orchard Way, London SE15 5XY"
+   },
+   {
+    "start": 96,
+    "end": 109,
+    "type": "PHONE",
+    "text": "020 7946 0063"
+   },
+   {
+    "start": 158,
+    "end": 171,
+    "type": "PERSON",
+    "text": "Astrid Nyberg"
+   }
+  ]
+ },
+ {
+  "id": "en-08-2",
+  "lang": "en",
+  "kind": "medical",
+  "text": "Referral from Northbridge Insurance. Patient: James Patel, 125 Station Street, Leeds LS6 1NW. Phone 020 7946 0977. Symptoms since 25 October. Referring clinician: Dr Ingrid Karlsson.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 35,
+    "type": "ORG",
+    "text": "Northbridge Insurance"
+   },
+   {
+    "start": 46,
+    "end": 57,
+    "type": "PERSON",
+    "text": "James Patel"
+   },
+   {
+    "start": 59,
+    "end": 92,
+    "type": "ADDRESS",
+    "text": "125 Station Street, Leeds LS6 1NW"
+   },
+   {
+    "start": 100,
+    "end": 113,
+    "type": "PHONE",
+    "text": "020 7946 0977"
+   },
+   {
+    "start": 166,
+    "end": 181,
+    "type": "PERSON",
+    "text": "Ingrid Karlsson"
+   }
+  ]
+ },
+ {
+  "id": "en-08-3",
+  "lang": "en",
+  "kind": "medical",
+  "text": "Referral from Brightmoor Systems. Patient: George O'Brien, 139 Kingsley Drive, London SE15 8AB. Phone 020 7946 0487. Symptoms since 11/04/2026. Referring clinician: Dr Chloe Kowalski.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 32,
+    "type": "ORG",
+    "text": "Brightmoor Systems"
+   },
+   {
+    "start": 43,
+    "end": 57,
+    "type": "PERSON",
+    "text": "George O'Brien"
+   },
+   {
+    "start": 59,
+    "end": 94,
+    "type": "ADDRESS",
+    "text": "139 Kingsley Drive, London SE15 8AB"
+   },
+   {
+    "start": 102,
+    "end": 115,
+    "type": "PHONE",
+    "text": "020 7946 0487"
+   },
+   {
+    "start": 168,
+    "end": 182,
+    "type": "PERSON",
+    "text": "Chloe Kowalski"
+   }
+  ]
+ },
+ {
+  "id": "en-08-4",
+  "lang": "en",
+  "kind": "medical",
+  "text": "Referral from Kestrel Payroll. Patient: Anna Dahl, 33 Willow Road, Cardiff CF10 2PL. Phone 0161 496 0880. Symptoms since 15/01/2026. Referring clinician: Dr Amelia Whitaker.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 29,
+    "type": "ORG",
+    "text": "Kestrel Payroll"
+   },
+   {
+    "start": 40,
+    "end": 49,
+    "type": "PERSON",
+    "text": "Anna Dahl"
+   },
+   {
+    "start": 51,
+    "end": 83,
+    "type": "ADDRESS",
+    "text": "33 Willow Road, Cardiff CF10 2PL"
+   },
+   {
+    "start": 91,
+    "end": 104,
+    "type": "PHONE",
+    "text": "0161 496 0880"
+   },
+   {
+    "start": 157,
+    "end": 172,
+    "type": "PERSON",
+    "text": "Amelia Whitaker"
+   }
+  ]
+ },
+ {
+  "id": "en-09-1",
+  "lang": "en",
+  "kind": "it",
+  "text": "Incident SR-7572: user sarah68@mail.example.com was locked out after repeated failed logins from 203.0.113.124. Last good login came from 203.0.113.211. Hannah Turner from IT in Edinburgh reset the account. Client 1.9.0.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 47,
+    "type": "EMAIL",
+    "text": "sarah68@mail.example.com"
+   },
+   {
+    "start": 97,
+    "end": 110,
+    "type": "IP",
+    "text": "203.0.113.124"
+   },
+   {
+    "start": 138,
+    "end": 151,
+    "type": "IP",
+    "text": "203.0.113.211"
+   },
+   {
+    "start": 153,
+    "end": 166,
+    "type": "PERSON",
+    "text": "Hannah Turner"
+   },
+   {
+    "start": 178,
+    "end": 187,
+    "type": "LOCATION",
+    "text": "Edinburgh"
+   }
+  ]
+ },
+ {
+  "id": "en-09-2",
+  "lang": "en",
+  "kind": "it",
+  "text": "Incident SR-2641: user lramirez@example.com was locked out after repeated failed logins from 198.51.100.88. Last good login came from 198.51.100.43. Göran Åkesson from IT in Leeds reset the account. Client 5.16.8.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 43,
+    "type": "EMAIL",
+    "text": "lramirez@example.com"
+   },
+   {
+    "start": 93,
+    "end": 106,
+    "type": "IP",
+    "text": "198.51.100.88"
+   },
+   {
+    "start": 134,
+    "end": 147,
+    "type": "IP",
+    "text": "198.51.100.43"
+   },
+   {
+    "start": 149,
+    "end": 162,
+    "type": "PERSON",
+    "text": "Göran Åkesson"
+   },
+   {
+    "start": 174,
+    "end": 179,
+    "type": "LOCATION",
+    "text": "Leeds"
+   }
+  ]
+ },
+ {
+  "id": "en-09-3",
+  "lang": "en",
+  "kind": "it",
+  "text": "Incident SR-9604: user ryan21@example.com was locked out after repeated failed logins from 2001:db8::5e. Last good login came from 198.51.100.64. Maja Björk from IT in Oslo reset the account. Client 2.17.5.",
+  "spans": [
+   {
+    "start": 23,
+    "end": 41,
+    "type": "EMAIL",
+    "text": "ryan21@example.com"
+   },
+   {
+    "start": 91,
+    "end": 103,
+    "type": "IP",
+    "text": "2001:db8::5e"
+   },
+   {
+    "start": 131,
+    "end": 144,
+    "type": "IP",
+    "text": "198.51.100.64"
+   },
+   {
+    "start": 146,
+    "end": 156,
+    "type": "PERSON",
+    "text": "Maja Björk"
+   },
+   {
+    "start": 168,
+    "end": 172,
+    "type": "LOCATION",
+    "text": "Oslo"
+   }
+  ]
+ },
+ {
+  "id": "en-09-4",
+  "lang": "en",
+  "kind": "it",
+  "text": "Incident INC587400: user anders95@example.org was locked out after repeated failed logins from 2001:db8::e1. Last good login came from 2001:db8::d6. Charlotte Whitaker from IT in Glasgow reset the account. Client 5.15.6.",
+  "spans": [
+   {
+    "start": 25,
+    "end": 45,
+    "type": "EMAIL",
+    "text": "anders95@example.org"
+   },
+   {
+    "start": 95,
+    "end": 107,
+    "type": "IP",
+    "text": "2001:db8::e1"
+   },
+   {
+    "start": 135,
+    "end": 147,
+    "type": "IP",
+    "text": "2001:db8::d6"
+   },
+   {
+    "start": 149,
+    "end": 167,
+    "type": "PERSON",
+    "text": "Charlotte Whitaker"
+   },
+   {
+    "start": 179,
+    "end": 186,
+    "type": "LOCATION",
+    "text": "Glasgow"
+   }
+  ]
+ },
+ {
+  "id": "en-10-1",
+  "lang": "en",
+  "kind": "swedish-colleague",
+  "text": "Our contractor in Oslo, Siobhan Patel, needs to be paid this month. Her personnummer is 197909212396 and she invoices through Ashford & Lowe, company registration number 556236-9818. Pay to SE20 6002 4106 2789 0485 3893.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 22,
+    "type": "LOCATION",
+    "text": "Oslo"
+   },
+   {
+    "start": 24,
+    "end": 37,
+    "type": "PERSON",
+    "text": "Siobhan Patel"
+   },
+   {
+    "start": 88,
+    "end": 100,
+    "type": "PERSONNUMMER",
+    "text": "197909212396"
+   },
+   {
+    "start": 126,
+    "end": 140,
+    "type": "ORG",
+    "text": "Ashford & Lowe"
+   },
+   {
+    "start": 170,
+    "end": 181,
+    "type": "ORGNR",
+    "text": "556236-9818"
+   },
+   {
+    "start": 190,
+    "end": 219,
+    "type": "IBAN",
+    "text": "SE20 6002 4106 2789 0485 3893"
+   }
+  ]
+ },
+ {
+  "id": "en-10-2",
+  "lang": "en",
+  "kind": "swedish-colleague",
+  "text": "Our contractor in Leeds, Lucas Harding, needs to be paid this month. Her personnummer is 18900105-9808 and she invoices through Oakhurst Lettings, company registration number 556336-0386. Pay to GB33BUKB20201555555555.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 23,
+    "type": "LOCATION",
+    "text": "Leeds"
+   },
+   {
+    "start": 25,
+    "end": 38,
+    "type": "PERSON",
+    "text": "Lucas Harding"
+   },
+   {
+    "start": 89,
+    "end": 102,
+    "type": "PERSONNUMMER",
+    "text": "18900105-9808"
+   },
+   {
+    "start": 128,
+    "end": 145,
+    "type": "ORG",
+    "text": "Oakhurst Lettings"
+   },
+   {
+    "start": 175,
+    "end": 186,
+    "type": "ORGNR",
+    "text": "556336-0386"
+   },
+   {
+    "start": 195,
+    "end": 217,
+    "type": "IBAN",
+    "text": "GB33BUKB20201555555555"
+   }
+  ]
+ },
+ {
+  "id": "en-10-3",
+  "lang": "en",
+  "kind": "swedish-colleague",
+  "text": "Our contractor in Bristol, Kwame Hughes, needs to be paid this month. Her personnummer is 199812222389 and she invoices through Copperleaf Consulting, company registration number 556735-7693. Pay to GB33BUKB20201555555555.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 25,
+    "type": "LOCATION",
+    "text": "Bristol"
+   },
+   {
+    "start": 27,
+    "end": 39,
+    "type": "PERSON",
+    "text": "Kwame Hughes"
+   },
+   {
+    "start": 90,
+    "end": 102,
+    "type": "PERSONNUMMER",
+    "text": "199812222389"
+   },
+   {
+    "start": 128,
+    "end": 149,
+    "type": "ORG",
+    "text": "Copperleaf Consulting"
+   },
+   {
+    "start": 179,
+    "end": 190,
+    "type": "ORGNR",
+    "text": "556735-7693"
+   },
+   {
+    "start": 199,
+    "end": 221,
+    "type": "IBAN",
+    "text": "GB33BUKB20201555555555"
+   }
+  ]
+ },
+ {
+  "id": "en-10-4",
+  "lang": "en",
+  "kind": "swedish-colleague",
+  "text": "Our contractor in Manchester, Chloe Thornton, needs to be paid this month. Her personnummer is 20200428-2386 and she invoices through Brightmoor Systems, company registration number 559370-8109. Pay to SE16 6006 4466 5953 6045 2306.",
+  "spans": [
+   {
+    "start": 18,
+    "end": 28,
+    "type": "LOCATION",
+    "text": "Manchester"
+   },
+   {
+    "start": 30,
+    "end": 44,
+    "type": "PERSON",
+    "text": "Chloe Thornton"
+   },
+   {
+    "start": 95,
+    "end": 108,
+    "type": "PERSONNUMMER",
+    "text": "20200428-2386"
+   },
+   {
+    "start": 134,
+    "end": 152,
+    "type": "ORG",
+    "text": "Brightmoor Systems"
+   },
+   {
+    "start": 182,
+    "end": 193,
+    "type": "ORGNR",
+    "text": "559370-8109"
+   },
+   {
+    "start": 202,
+    "end": 231,
+    "type": "IBAN",
+    "text": "SE16 6006 4466 5953 6045 2306"
+   }
+  ]
+ },
+ {
+  "id": "en-11-1",
+  "lang": "en",
+  "kind": "order",
+  "text": "Order ORD-26972 for Emily Patel has shipped to 70 Station Way, London SE15 3QT. Paid with card 4111 1111 1111 1111. Expected delivery 18/06/2026. Track it at https://status.example.org",
+  "spans": [
+   {
+    "start": 20,
+    "end": 31,
+    "type": "PERSON",
+    "text": "Emily Patel"
+   },
+   {
+    "start": 47,
+    "end": 78,
+    "type": "ADDRESS",
+    "text": "70 Station Way, London SE15 3QT"
+   },
+   {
+    "start": 95,
+    "end": 114,
+    "type": "CARD",
+    "text": "4111 1111 1111 1111"
+   }
+  ]
+ },
+ {
+  "id": "en-11-2",
+  "lang": "en",
+  "kind": "order",
+  "text": "Order #945005 for George Doyle has shipped to 57 Orchard Way, Bristol BS1 1PL. Paid with card 3782 822463 10005. Expected delivery 28 May. Track it at https://www.example.com/help/delivery",
+  "spans": [
+   {
+    "start": 18,
+    "end": 30,
+    "type": "PERSON",
+    "text": "George Doyle"
+   },
+   {
+    "start": 46,
+    "end": 77,
+    "type": "ADDRESS",
+    "text": "57 Orchard Way, Bristol BS1 1PL"
+   },
+   {
+    "start": 94,
+    "end": 111,
+    "type": "CARD",
+    "text": "3782 822463 10005"
+   }
+  ]
+ },
+ {
+  "id": "en-11-3",
+  "lang": "en",
+  "kind": "order",
+  "text": "Order 2026-7881 for Michael Fletcher has shipped to 22 Station Terrace, Manchester M14 2NW. Paid with card 3782 822463 10005. Expected delivery 26/02/2026. Track it at https://www.example.com/help/delivery",
+  "spans": [
+   {
+    "start": 20,
+    "end": 36,
+    "type": "PERSON",
+    "text": "Michael Fletcher"
+   },
+   {
+    "start": 52,
+    "end": 90,
+    "type": "ADDRESS",
+    "text": "22 Station Terrace, Manchester M14 2NW"
+   },
+   {
+    "start": 107,
+    "end": 124,
+    "type": "CARD",
+    "text": "3782 822463 10005"
+   }
+  ]
+ },
+ {
+  "id": "en-11-4",
+  "lang": "en",
+  "kind": "order",
+  "text": "Order #363291 for Lucas Chen has shipped to 69 Station Road, Bristol BS1 5XY. Paid with card 4242 4242 4242 4242. Expected delivery 2 January. Track it at https://www.example.net/support/faq",
+  "spans": [
+   {
+    "start": 18,
+    "end": 28,
+    "type": "PERSON",
+    "text": "Lucas Chen"
+   },
+   {
+    "start": 44,
+    "end": 76,
+    "type": "ADDRESS",
+    "text": "69 Station Road, Bristol BS1 5XY"
+   },
+   {
+    "start": 93,
+    "end": 112,
+    "type": "CARD",
+    "text": "4242 4242 4242 4242"
+   }
+  ]
+ },
+ {
+  "id": "en-12-1",
+  "lang": "en",
+  "kind": "reference",
+  "text": "Reference for Priya Turner: Priya worked with us at Bluefin Analytics from 2019 to 2023 as a project lead. Feel free to call me, Grace O'Brien, on 0161 496 0528.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 26,
+    "type": "PERSON",
+    "text": "Priya Turner"
+   },
+   {
+    "start": 28,
+    "end": 33,
+    "type": "PERSON",
+    "text": "Priya"
+   },
+   {
+    "start": 52,
+    "end": 69,
+    "type": "ORG",
+    "text": "Bluefin Analytics"
+   },
+   {
+    "start": 129,
+    "end": 142,
+    "type": "PERSON",
+    "text": "Grace O'Brien"
+   },
+   {
+    "start": 147,
+    "end": 160,
+    "type": "PHONE",
+    "text": "0161 496 0528"
+   }
+  ]
+ },
+ {
+  "id": "en-12-2",
+  "lang": "en",
+  "kind": "reference",
+  "text": "Reference for Amelia Clarke: Amelia worked with us at Copperleaf Consulting from 2019 to 2023 as a project lead. Feel free to call me, Erik Sjöberg, on 0161 496 0806.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 27,
+    "type": "PERSON",
+    "text": "Amelia Clarke"
+   },
+   {
+    "start": 29,
+    "end": 35,
+    "type": "PERSON",
+    "text": "Amelia"
+   },
+   {
+    "start": 54,
+    "end": 75,
+    "type": "ORG",
+    "text": "Copperleaf Consulting"
+   },
+   {
+    "start": 135,
+    "end": 147,
+    "type": "PERSON",
+    "text": "Erik Sjöberg"
+   },
+   {
+    "start": 152,
+    "end": 165,
+    "type": "PHONE",
+    "text": "0161 496 0806"
+   }
+  ]
+ },
+ {
+  "id": "en-12-3",
+  "lang": "en",
+  "kind": "reference",
+  "text": "Reference for Ben Gallagher: Ben worked with us at Redwater Logistics from 2019 to 2023 as a project lead. Feel free to call me, Sarah Patel, on 020 7946 0782.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 27,
+    "type": "PERSON",
+    "text": "Ben Gallagher"
+   },
+   {
+    "start": 29,
+    "end": 32,
+    "type": "PERSON",
+    "text": "Ben"
+   },
+   {
+    "start": 51,
+    "end": 69,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 129,
+    "end": 140,
+    "type": "PERSON",
+    "text": "Sarah Patel"
+   },
+   {
+    "start": 145,
+    "end": 158,
+    "type": "PHONE",
+    "text": "020 7946 0782"
+   }
+  ]
+ },
+ {
+  "id": "en-12-4",
+  "lang": "en",
+  "kind": "reference",
+  "text": "Reference for Rachel Ashworth: Rachel worked with us at Ashford & Lowe from 2019 to 2023 as a project lead. Feel free to call me, Charlotte Ramirez, on +44 7700 900493.",
+  "spans": [
+   {
+    "start": 14,
+    "end": 29,
+    "type": "PERSON",
+    "text": "Rachel Ashworth"
+   },
+   {
+    "start": 31,
+    "end": 37,
+    "type": "PERSON",
+    "text": "Rachel"
+   },
+   {
+    "start": 56,
+    "end": 70,
+    "type": "ORG",
+    "text": "Ashford & Lowe"
+   },
+   {
+    "start": 130,
+    "end": 147,
+    "type": "PERSON",
+    "text": "Charlotte Ramirez"
+   },
+   {
+    "start": 152,
+    "end": 167,
+    "type": "PHONE",
+    "text": "+44 7700 900493"
+   }
+  ]
+ },
+ {
+  "id": "en-13-1",
+  "lang": "en",
+  "kind": "school",
+  "text": "Dear parents of Chloe Hughes in class 8A. Parent evening is on 24/05/2026 at 14:15. Please contact Oliver Fletcher at oliver16@mail.example.com if the time does not suit you.",
+  "spans": [
+   {
+    "start": 16,
+    "end": 28,
+    "type": "PERSON",
+    "text": "Chloe Hughes"
+   },
+   {
+    "start": 99,
+    "end": 114,
+    "type": "PERSON",
+    "text": "Oliver Fletcher"
+   },
+   {
+    "start": 118,
+    "end": 143,
+    "type": "EMAIL",
+    "text": "oliver16@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-13-2",
+  "lang": "en",
+  "kind": "school",
+  "text": "Dear parents of Oliver Whitaker in class 4B. Parent evening is on 12/05/2026 at 9:30. Please contact Sofia Lundgren at sofia.lundgren@example.org if the time does not suit you.",
+  "spans": [
+   {
+    "start": 16,
+    "end": 31,
+    "type": "PERSON",
+    "text": "Oliver Whitaker"
+   },
+   {
+    "start": 101,
+    "end": 115,
+    "type": "PERSON",
+    "text": "Sofia Lundgren"
+   },
+   {
+    "start": 119,
+    "end": 145,
+    "type": "EMAIL",
+    "text": "sofia.lundgren@example.org"
+   }
+  ]
+ },
+ {
+  "id": "en-13-3",
+  "lang": "en",
+  "kind": "school",
+  "text": "Dear parents of Siobhan Doyle in class 6C. Parent evening is on 16/07/2026 at 8:30. Please contact Olivia Harding at olivia.harding@example.net if the time does not suit you.",
+  "spans": [
+   {
+    "start": 16,
+    "end": 29,
+    "type": "PERSON",
+    "text": "Siobhan Doyle"
+   },
+   {
+    "start": 99,
+    "end": 113,
+    "type": "PERSON",
+    "text": "Olivia Harding"
+   },
+   {
+    "start": 117,
+    "end": 143,
+    "type": "EMAIL",
+    "text": "olivia.harding@example.net"
+   }
+  ]
+ },
+ {
+  "id": "en-13-4",
+  "lang": "en",
+  "kind": "school",
+  "text": "Dear parents of Rachel Patel in class 2A. Parent evening is on 18/05/2026 at 9:00. Please contact Chloe Hughes at chughes@mail.example.com if the time does not suit you.",
+  "spans": [
+   {
+    "start": 16,
+    "end": 28,
+    "type": "PERSON",
+    "text": "Rachel Patel"
+   },
+   {
+    "start": 98,
+    "end": 110,
+    "type": "PERSON",
+    "text": "Chloe Hughes"
+   },
+   {
+    "start": 114,
+    "end": 138,
+    "type": "EMAIL",
+    "text": "chughes@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-14-1",
+  "lang": "en",
+  "kind": "profile",
+  "text": "Candidate: Ryan Ashworth, based in Edinburgh. Profile: https://www.linkedin.com/in/ryan-ashworth-71a1. Previously at Brightmoor Systems and Oakhurst Lettings. Referred by James Thornton.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 24,
+    "type": "PERSON",
+    "text": "Ryan Ashworth"
+   },
+   {
+    "start": 35,
+    "end": 44,
+    "type": "LOCATION",
+    "text": "Edinburgh"
+   },
+   {
+    "start": 55,
+    "end": 101,
+    "type": "URL",
+    "text": "https://www.linkedin.com/in/ryan-ashworth-71a1"
+   },
+   {
+    "start": 117,
+    "end": 135,
+    "type": "ORG",
+    "text": "Brightmoor Systems"
+   },
+   {
+    "start": 140,
+    "end": 157,
+    "type": "ORG",
+    "text": "Oakhurst Lettings"
+   },
+   {
+    "start": 171,
+    "end": 185,
+    "type": "PERSON",
+    "text": "James Thornton"
+   }
+  ]
+ },
+ {
+  "id": "en-14-2",
+  "lang": "en",
+  "kind": "profile",
+  "text": "Candidate: Sofia Holmgren, based in Cardiff. Profile: https://www.linkedin.com/in/sofia-holmgren-56x2. Previously at Northbridge Insurance and Harrowgate Software. Referred by Hannah Chen.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 25,
+    "type": "PERSON",
+    "text": "Sofia Holmgren"
+   },
+   {
+    "start": 36,
+    "end": 43,
+    "type": "LOCATION",
+    "text": "Cardiff"
+   },
+   {
+    "start": 54,
+    "end": 101,
+    "type": "URL",
+    "text": "https://www.linkedin.com/in/sofia-holmgren-56x2"
+   },
+   {
+    "start": 117,
+    "end": 138,
+    "type": "ORG",
+    "text": "Northbridge Insurance"
+   },
+   {
+    "start": 143,
+    "end": 162,
+    "type": "ORG",
+    "text": "Harrowgate Software"
+   },
+   {
+    "start": 176,
+    "end": 187,
+    "type": "PERSON",
+    "text": "Hannah Chen"
+   }
+  ]
+ },
+ {
+  "id": "en-14-3",
+  "lang": "en",
+  "kind": "profile",
+  "text": "Candidate: Kwame Turner, based in London. Profile: https://www.linkedin.com/in/kwame-turner-17x2. Previously at Oakhurst Lettings and Kestrel Payroll. Referred by Elin Karlsson.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 23,
+    "type": "PERSON",
+    "text": "Kwame Turner"
+   },
+   {
+    "start": 34,
+    "end": 40,
+    "type": "LOCATION",
+    "text": "London"
+   },
+   {
+    "start": 51,
+    "end": 96,
+    "type": "URL",
+    "text": "https://www.linkedin.com/in/kwame-turner-17x2"
+   },
+   {
+    "start": 112,
+    "end": 129,
+    "type": "ORG",
+    "text": "Oakhurst Lettings"
+   },
+   {
+    "start": 134,
+    "end": 149,
+    "type": "ORG",
+    "text": "Kestrel Payroll"
+   },
+   {
+    "start": 163,
+    "end": 176,
+    "type": "PERSON",
+    "text": "Elin Karlsson"
+   }
+  ]
+ },
+ {
+  "id": "en-14-4",
+  "lang": "en",
+  "kind": "profile",
+  "text": "Candidate: Kwame Doyle, based in Leeds. Profile: https://www.linkedin.com/in/kwame-doyle-87b7. Previously at Oakhurst Lettings and Northbridge Insurance. Referred by Sara Åkesson.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 22,
+    "type": "PERSON",
+    "text": "Kwame Doyle"
+   },
+   {
+    "start": 33,
+    "end": 38,
+    "type": "LOCATION",
+    "text": "Leeds"
+   },
+   {
+    "start": 49,
+    "end": 93,
+    "type": "URL",
+    "text": "https://www.linkedin.com/in/kwame-doyle-87b7"
+   },
+   {
+    "start": 109,
+    "end": 126,
+    "type": "ORG",
+    "text": "Oakhurst Lettings"
+   },
+   {
+    "start": 131,
+    "end": 152,
+    "type": "ORG",
+    "text": "Northbridge Insurance"
+   },
+   {
+    "start": 166,
+    "end": 178,
+    "type": "PERSON",
+    "text": "Sara Åkesson"
+   }
+  ]
+ },
+ {
+  "id": "en-15-1",
+  "lang": "en",
+  "kind": "insurance",
+  "text": "Claim #25601. Policy holder Fatima Björk, 9 Station Avenue, Bristol BS1 9AB. The bike was stolen outside Bluefin Analytics on 23/05/2026. Card on file 4000 0566 5566 5556. Contact 07700 900251.",
+  "spans": [
+   {
+    "start": 28,
+    "end": 40,
+    "type": "PERSON",
+    "text": "Fatima Björk"
+   },
+   {
+    "start": 42,
+    "end": 75,
+    "type": "ADDRESS",
+    "text": "9 Station Avenue, Bristol BS1 9AB"
+   },
+   {
+    "start": 105,
+    "end": 122,
+    "type": "ORG",
+    "text": "Bluefin Analytics"
+   },
+   {
+    "start": 151,
+    "end": 170,
+    "type": "CARD",
+    "text": "4000 0566 5566 5556"
+   },
+   {
+    "start": 180,
+    "end": 192,
+    "type": "PHONE",
+    "text": "07700 900251"
+   }
+  ]
+ },
+ {
+  "id": "en-15-2",
+  "lang": "en",
+  "kind": "insurance",
+  "text": "Claim INC590685. Policy holder Chloe Ramirez, 155 Church Way, London SE15 2NW. The bike was stolen outside Redwater Logistics on 21/01/2026. Card on file 4242 4242 4242 4242. Contact (415) 555-0184.",
+  "spans": [
+   {
+    "start": 31,
+    "end": 44,
+    "type": "PERSON",
+    "text": "Chloe Ramirez"
+   },
+   {
+    "start": 46,
+    "end": 77,
+    "type": "ADDRESS",
+    "text": "155 Church Way, London SE15 2NW"
+   },
+   {
+    "start": 107,
+    "end": 125,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 154,
+    "end": 173,
+    "type": "CARD",
+    "text": "4242 4242 4242 4242"
+   },
+   {
+    "start": 183,
+    "end": 197,
+    "type": "PHONE",
+    "text": "(415) 555-0184"
+   }
+  ]
+ },
+ {
+  "id": "en-15-3",
+  "lang": "en",
+  "kind": "insurance",
+  "text": "Claim SR-4058. Policy holder Per Lindgren, 59 Willow Drive, Manchester M14 3NW. The bike was stolen outside Ashford & Lowe on 27/08/2026. Card on file 4242 4242 4242 4242. Contact (202) 555-0162.",
+  "spans": [
+   {
+    "start": 29,
+    "end": 41,
+    "type": "PERSON",
+    "text": "Per Lindgren"
+   },
+   {
+    "start": 43,
+    "end": 78,
+    "type": "ADDRESS",
+    "text": "59 Willow Drive, Manchester M14 3NW"
+   },
+   {
+    "start": 108,
+    "end": 122,
+    "type": "ORG",
+    "text": "Ashford & Lowe"
+   },
+   {
+    "start": 151,
+    "end": 170,
+    "type": "CARD",
+    "text": "4242 4242 4242 4242"
+   },
+   {
+    "start": 180,
+    "end": 194,
+    "type": "PHONE",
+    "text": "(202) 555-0162"
+   }
+  ]
+ },
+ {
+  "id": "en-15-4",
+  "lang": "en",
+  "kind": "insurance",
+  "text": "Claim SR-5901. Policy holder Oliver Ashworth, 28 Harbour Street, London SE15 6XY. The bike was stolen outside Bluefin Analytics on 19 March. Card on file 4000 0566 5566 5556. Contact +44 7700 900879.",
+  "spans": [
+   {
+    "start": 29,
+    "end": 44,
+    "type": "PERSON",
+    "text": "Oliver Ashworth"
+   },
+   {
+    "start": 46,
+    "end": 80,
+    "type": "ADDRESS",
+    "text": "28 Harbour Street, London SE15 6XY"
+   },
+   {
+    "start": 110,
+    "end": 127,
+    "type": "ORG",
+    "text": "Bluefin Analytics"
+   },
+   {
+    "start": 154,
+    "end": 173,
+    "type": "CARD",
+    "text": "4000 0566 5566 5556"
+   },
+   {
+    "start": 183,
+    "end": 198,
+    "type": "PHONE",
+    "text": "+44 7700 900879"
+   }
+  ]
+ },
+ {
+  "id": "en-16-1",
+  "lang": "en",
+  "kind": "noise",
+  "text": "Reminder: the platform moves to version 7.2.8 on 24 October at 14:45. Expect about 9524724 minutes of downtime. Details at https://status.example.org. Reference SR-5932.",
+  "spans": []
+ },
+ {
+  "id": "en-16-2",
+  "lang": "en",
+  "kind": "noise",
+  "text": "Reminder: the platform moves to version 2.4.2 on 8 May at 16:00. Expect about 90-2568 minutes of downtime. Details at https://www.example.com/help/delivery. Reference SR-6532.",
+  "spans": []
+ },
+ {
+  "id": "en-16-3",
+  "lang": "en",
+  "kind": "noise",
+  "text": "Reminder: the platform moves to version 5.13.6 on 9 March at 14:15. Expect about 67-3893 minutes of downtime. Details at https://status.example.org. Reference INC584547.",
+  "spans": []
+ },
+ {
+  "id": "en-16-4",
+  "lang": "en",
+  "kind": "noise",
+  "text": "Reminder: the platform moves to version 8.16.2 on 10 October at 10:45. Expect about 22 minutes of downtime. Details at https://status.example.org. Reference INC505611.",
+  "spans": []
+ },
+ {
+  "id": "en-17-1",
+  "lang": "en",
+  "kind": "board",
+  "text": "Minutes of the Copperleaf Consulting board meeting held in Manchester. Viktor Strand chaired the meeting and Kwame Clarke took notes. Fredrik Andersson sent apologies.",
+  "spans": [
+   {
+    "start": 15,
+    "end": 36,
+    "type": "ORG",
+    "text": "Copperleaf Consulting"
+   },
+   {
+    "start": 59,
+    "end": 69,
+    "type": "LOCATION",
+    "text": "Manchester"
+   },
+   {
+    "start": 71,
+    "end": 84,
+    "type": "PERSON",
+    "text": "Viktor Strand"
+   },
+   {
+    "start": 109,
+    "end": 121,
+    "type": "PERSON",
+    "text": "Kwame Clarke"
+   },
+   {
+    "start": 134,
+    "end": 151,
+    "type": "PERSON",
+    "text": "Fredrik Andersson"
+   }
+  ]
+ },
+ {
+  "id": "en-17-2",
+  "lang": "en",
+  "kind": "board",
+  "text": "Minutes of the Oakhurst Lettings board meeting held in Cardiff. Charlotte Ramirez chaired the meeting and Hannah O'Brien took notes. Hannah Bennett sent apologies.",
+  "spans": [
+   {
+    "start": 15,
+    "end": 32,
+    "type": "ORG",
+    "text": "Oakhurst Lettings"
+   },
+   {
+    "start": 55,
+    "end": 62,
+    "type": "LOCATION",
+    "text": "Cardiff"
+   },
+   {
+    "start": 64,
+    "end": 81,
+    "type": "PERSON",
+    "text": "Charlotte Ramirez"
+   },
+   {
+    "start": 106,
+    "end": 120,
+    "type": "PERSON",
+    "text": "Hannah O'Brien"
+   },
+   {
+    "start": 133,
+    "end": 147,
+    "type": "PERSON",
+    "text": "Hannah Bennett"
+   }
+  ]
+ },
+ {
+  "id": "en-17-3",
+  "lang": "en",
+  "kind": "board",
+  "text": "Minutes of the Harrowgate Software board meeting held in Edinburgh. Frida Håkansson chaired the meeting and Michael Thornton took notes. Grace Bennett sent apologies.",
+  "spans": [
+   {
+    "start": 15,
+    "end": 34,
+    "type": "ORG",
+    "text": "Harrowgate Software"
+   },
+   {
+    "start": 57,
+    "end": 66,
+    "type": "LOCATION",
+    "text": "Edinburgh"
+   },
+   {
+    "start": 68,
+    "end": 83,
+    "type": "PERSON",
+    "text": "Frida Håkansson"
+   },
+   {
+    "start": 108,
+    "end": 124,
+    "type": "PERSON",
+    "text": "Michael Thornton"
+   },
+   {
+    "start": 137,
+    "end": 150,
+    "type": "PERSON",
+    "text": "Grace Bennett"
+   }
+  ]
+ },
+ {
+  "id": "en-17-4",
+  "lang": "en",
+  "kind": "board",
+  "text": "Minutes of the Bluefin Analytics board meeting held in Berlin. Amelia Thornton chaired the meeting and Fatima Sandberg took notes. Rachel Okafor sent apologies.",
+  "spans": [
+   {
+    "start": 15,
+    "end": 32,
+    "type": "ORG",
+    "text": "Bluefin Analytics"
+   },
+   {
+    "start": 55,
+    "end": 61,
+    "type": "LOCATION",
+    "text": "Berlin"
+   },
+   {
+    "start": 63,
+    "end": 78,
+    "type": "PERSON",
+    "text": "Amelia Thornton"
+   },
+   {
+    "start": 103,
+    "end": 118,
+    "type": "PERSON",
+    "text": "Fatima Sandberg"
+   },
+   {
+    "start": 131,
+    "end": 144,
+    "type": "PERSON",
+    "text": "Rachel Okafor"
+   }
+  ]
+ },
+ {
+  "id": "en-18-1",
+  "lang": "en",
+  "kind": "handover",
+  "text": "Handover: William takes over the Bluefin Analytics account from Sarah Bennett. The client contact is Charlotte Thornton, (202) 555-0180, cthornton@example.com. The contract runs until 11/09/2026.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 17,
+    "type": "PERSON",
+    "text": "William"
+   },
+   {
+    "start": 33,
+    "end": 50,
+    "type": "ORG",
+    "text": "Bluefin Analytics"
+   },
+   {
+    "start": 64,
+    "end": 77,
+    "type": "PERSON",
+    "text": "Sarah Bennett"
+   },
+   {
+    "start": 101,
+    "end": 119,
+    "type": "PERSON",
+    "text": "Charlotte Thornton"
+   },
+   {
+    "start": 121,
+    "end": 135,
+    "type": "PHONE",
+    "text": "(202) 555-0180"
+   },
+   {
+    "start": 137,
+    "end": 158,
+    "type": "EMAIL",
+    "text": "cthornton@example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-18-2",
+  "lang": "en",
+  "kind": "handover",
+  "text": "Handover: Nils takes over the Redwater Logistics account from Priya Whitaker. The client contact is James Thornton, 0161 496 0981, james.thornton@example.org. The contract runs until 22/04/2026.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 14,
+    "type": "PERSON",
+    "text": "Nils"
+   },
+   {
+    "start": 30,
+    "end": 48,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 62,
+    "end": 76,
+    "type": "PERSON",
+    "text": "Priya Whitaker"
+   },
+   {
+    "start": 100,
+    "end": 114,
+    "type": "PERSON",
+    "text": "James Thornton"
+   },
+   {
+    "start": 116,
+    "end": 129,
+    "type": "PHONE",
+    "text": "0161 496 0981"
+   },
+   {
+    "start": 131,
+    "end": 157,
+    "type": "EMAIL",
+    "text": "james.thornton@example.org"
+   }
+  ]
+ },
+ {
+  "id": "en-18-3",
+  "lang": "en",
+  "kind": "handover",
+  "text": "Handover: Emily takes over the Kestrel Payroll account from Maria Lindgren. The client contact is Daniel Bennett, 020 7946 0665, daniel63@example.net. The contract runs until 7 October.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 15,
+    "type": "PERSON",
+    "text": "Emily"
+   },
+   {
+    "start": 31,
+    "end": 46,
+    "type": "ORG",
+    "text": "Kestrel Payroll"
+   },
+   {
+    "start": 60,
+    "end": 74,
+    "type": "PERSON",
+    "text": "Maria Lindgren"
+   },
+   {
+    "start": 98,
+    "end": 112,
+    "type": "PERSON",
+    "text": "Daniel Bennett"
+   },
+   {
+    "start": 114,
+    "end": 127,
+    "type": "PHONE",
+    "text": "020 7946 0665"
+   },
+   {
+    "start": 129,
+    "end": 149,
+    "type": "EMAIL",
+    "text": "daniel63@example.net"
+   }
+  ]
+ },
+ {
+  "id": "en-18-4",
+  "lang": "en",
+  "kind": "handover",
+  "text": "Handover: Ben takes over the Redwater Logistics account from Siobhan Clarke. The client contact is Thomas Hughes, 07700 900120, thomas94@example.net. The contract runs until 28/06/2026.",
+  "spans": [
+   {
+    "start": 10,
+    "end": 13,
+    "type": "PERSON",
+    "text": "Ben"
+   },
+   {
+    "start": 29,
+    "end": 47,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 61,
+    "end": 75,
+    "type": "PERSON",
+    "text": "Siobhan Clarke"
+   },
+   {
+    "start": 99,
+    "end": 112,
+    "type": "PERSON",
+    "text": "Thomas Hughes"
+   },
+   {
+    "start": 114,
+    "end": 126,
+    "type": "PHONE",
+    "text": "07700 900120"
+   },
+   {
+    "start": 128,
+    "end": 148,
+    "type": "EMAIL",
+    "text": "thomas94@example.net"
+   }
+  ]
+ },
+ {
+  "id": "en-19-1",
+  "lang": "en",
+  "kind": "travel",
+  "text": "Travel for Sara Holmgren: train from Berlin to Dublin on 7 October, hotel on 112 Willow Avenue. Booking reference #381516. Questions? Call +44 7700 900076.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 24,
+    "type": "PERSON",
+    "text": "Sara Holmgren"
+   },
+   {
+    "start": 37,
+    "end": 43,
+    "type": "LOCATION",
+    "text": "Berlin"
+   },
+   {
+    "start": 47,
+    "end": 53,
+    "type": "LOCATION",
+    "text": "Dublin"
+   },
+   {
+    "start": 77,
+    "end": 94,
+    "type": "ADDRESS",
+    "text": "112 Willow Avenue"
+   },
+   {
+    "start": 139,
+    "end": 154,
+    "type": "PHONE",
+    "text": "+44 7700 900076"
+   }
+  ]
+ },
+ {
+  "id": "en-19-2",
+  "lang": "en",
+  "kind": "travel",
+  "text": "Travel for Sarah Morrison: train from Manchester to Bristol on 22/04/2026, hotel on 17 Mill Road. Booking reference 2026-3241. Questions? Call 07700 900954.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 25,
+    "type": "PERSON",
+    "text": "Sarah Morrison"
+   },
+   {
+    "start": 38,
+    "end": 48,
+    "type": "LOCATION",
+    "text": "Manchester"
+   },
+   {
+    "start": 52,
+    "end": 59,
+    "type": "LOCATION",
+    "text": "Bristol"
+   },
+   {
+    "start": 84,
+    "end": 96,
+    "type": "ADDRESS",
+    "text": "17 Mill Road"
+   },
+   {
+    "start": 143,
+    "end": 155,
+    "type": "PHONE",
+    "text": "07700 900954"
+   }
+  ]
+ },
+ {
+  "id": "en-19-3",
+  "lang": "en",
+  "kind": "travel",
+  "text": "Travel for George Nguyen: train from Bristol to Edinburgh on 28/01/2026, hotel on 136 Harbour Drive. Booking reference ORD-68184. Questions? Call 0161 496 0160.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 24,
+    "type": "PERSON",
+    "text": "George Nguyen"
+   },
+   {
+    "start": 37,
+    "end": 44,
+    "type": "LOCATION",
+    "text": "Bristol"
+   },
+   {
+    "start": 48,
+    "end": 57,
+    "type": "LOCATION",
+    "text": "Edinburgh"
+   },
+   {
+    "start": 82,
+    "end": 99,
+    "type": "ADDRESS",
+    "text": "136 Harbour Drive"
+   },
+   {
+    "start": 146,
+    "end": 159,
+    "type": "PHONE",
+    "text": "0161 496 0160"
+   }
+  ]
+ },
+ {
+  "id": "en-19-4",
+  "lang": "en",
+  "kind": "travel",
+  "text": "Travel for Emily Thornton: train from London to Berlin on 10/09/2026, hotel on 125 Station Lane. Booking reference 2026-4986. Questions? Call 0161 496 0235.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 25,
+    "type": "PERSON",
+    "text": "Emily Thornton"
+   },
+   {
+    "start": 38,
+    "end": 44,
+    "type": "LOCATION",
+    "text": "London"
+   },
+   {
+    "start": 48,
+    "end": 54,
+    "type": "LOCATION",
+    "text": "Berlin"
+   },
+   {
+    "start": 79,
+    "end": 95,
+    "type": "ADDRESS",
+    "text": "125 Station Lane"
+   },
+   {
+    "start": 142,
+    "end": 155,
+    "type": "PHONE",
+    "text": "0161 496 0235"
+   }
+  ]
+ },
+ {
+  "id": "en-20-1",
+  "lang": "en",
+  "kind": "relocation",
+  "text": "Olivia Turner is relocating to our Swedish office. Until the personnummer arrives she has samordningsnummer 19941267-2389. For now, post can go to the office in 733 71 Uppsala. Send the welcome pack to olivia.turner@example.net.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 13,
+    "type": "PERSON",
+    "text": "Olivia Turner"
+   },
+   {
+    "start": 108,
+    "end": 121,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "19941267-2389"
+   },
+   {
+    "start": 161,
+    "end": 167,
+    "type": "POSTCODE",
+    "text": "733 71"
+   },
+   {
+    "start": 168,
+    "end": 175,
+    "type": "LOCATION",
+    "text": "Uppsala"
+   },
+   {
+    "start": 202,
+    "end": 227,
+    "type": "EMAIL",
+    "text": "olivia.turner@example.net"
+   }
+  ]
+ },
+ {
+  "id": "en-20-2",
+  "lang": "en",
+  "kind": "relocation",
+  "text": "George Ashworth is relocating to our Swedish office. Until the personnummer arrives she has samordningsnummer 801286-2382. For now, post can go to the office in 743 13 Örebro. Send the welcome pack to george.ashworth@example.com.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 15,
+    "type": "PERSON",
+    "text": "George Ashworth"
+   },
+   {
+    "start": 110,
+    "end": 121,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "801286-2382"
+   },
+   {
+    "start": 161,
+    "end": 167,
+    "type": "POSTCODE",
+    "text": "743 13"
+   },
+   {
+    "start": 168,
+    "end": 174,
+    "type": "LOCATION",
+    "text": "Örebro"
+   },
+   {
+    "start": 201,
+    "end": 228,
+    "type": "EMAIL",
+    "text": "george.ashworth@example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-20-3",
+  "lang": "en",
+  "kind": "relocation",
+  "text": "Ryan O'Brien is relocating to our Swedish office. Until the personnummer arrives she has samordningsnummer 040981-2393. For now, post can go to the office in 916 43 Göteborg. Send the welcome pack to ryan.obrien@example.org.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 12,
+    "type": "PERSON",
+    "text": "Ryan O'Brien"
+   },
+   {
+    "start": 107,
+    "end": 118,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "040981-2393"
+   },
+   {
+    "start": 158,
+    "end": 164,
+    "type": "POSTCODE",
+    "text": "916 43"
+   },
+   {
+    "start": 165,
+    "end": 173,
+    "type": "LOCATION",
+    "text": "Göteborg"
+   },
+   {
+    "start": 200,
+    "end": 223,
+    "type": "EMAIL",
+    "text": "ryan.obrien@example.org"
+   }
+  ]
+ },
+ {
+  "id": "en-20-4",
+  "lang": "en",
+  "kind": "relocation",
+  "text": "Ingrid Nordin is relocating to our Swedish office. Until the personnummer arrives she has samordningsnummer 19941269-2395. For now, post can go to the office in 506 40 Örebro. Send the welcome pack to ingrid9@mail.example.com.",
+  "spans": [
+   {
+    "start": 0,
+    "end": 13,
+    "type": "PERSON",
+    "text": "Ingrid Nordin"
+   },
+   {
+    "start": 108,
+    "end": 121,
+    "type": "SAMORDNINGSNUMMER",
+    "text": "19941269-2395"
+   },
+   {
+    "start": 161,
+    "end": 167,
+    "type": "POSTCODE",
+    "text": "506 40"
+   },
+   {
+    "start": 168,
+    "end": 174,
+    "type": "LOCATION",
+    "text": "Örebro"
+   },
+   {
+    "start": 201,
+    "end": 225,
+    "type": "EMAIL",
+    "text": "ingrid9@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-21-1",
+  "lang": "en",
+  "kind": "developer",
+  "text": "The patch came from Sarah Patel (https://github.com/sarahpatel8) and was reviewed by Ryan Whitaker. The crash report was sent from 203.0.113.74 on version 1.12.2. Sarah works at Ashford & Lowe in Bristol.",
+  "spans": [
+   {
+    "start": 20,
+    "end": 31,
+    "type": "PERSON",
+    "text": "Sarah Patel"
+   },
+   {
+    "start": 33,
+    "end": 63,
+    "type": "URL",
+    "text": "https://github.com/sarahpatel8"
+   },
+   {
+    "start": 85,
+    "end": 98,
+    "type": "PERSON",
+    "text": "Ryan Whitaker"
+   },
+   {
+    "start": 131,
+    "end": 143,
+    "type": "IP",
+    "text": "203.0.113.74"
+   },
+   {
+    "start": 163,
+    "end": 168,
+    "type": "PERSON",
+    "text": "Sarah"
+   },
+   {
+    "start": 178,
+    "end": 192,
+    "type": "ORG",
+    "text": "Ashford & Lowe"
+   },
+   {
+    "start": 196,
+    "end": 203,
+    "type": "LOCATION",
+    "text": "Bristol"
+   }
+  ]
+ },
+ {
+  "id": "en-21-2",
+  "lang": "en",
+  "kind": "developer",
+  "text": "The patch came from Sarah Bennett (https://github.com/sarahbennett1) and was reviewed by Nils Dahl. The crash report was sent from 192.0.2.224 on version 3.17.2. Sarah works at Redwater Logistics in Berlin.",
+  "spans": [
+   {
+    "start": 20,
+    "end": 33,
+    "type": "PERSON",
+    "text": "Sarah Bennett"
+   },
+   {
+    "start": 35,
+    "end": 67,
+    "type": "URL",
+    "text": "https://github.com/sarahbennett1"
+   },
+   {
+    "start": 89,
+    "end": 98,
+    "type": "PERSON",
+    "text": "Nils Dahl"
+   },
+   {
+    "start": 131,
+    "end": 142,
+    "type": "IP",
+    "text": "192.0.2.224"
+   },
+   {
+    "start": 162,
+    "end": 167,
+    "type": "PERSON",
+    "text": "Sarah"
+   },
+   {
+    "start": 177,
+    "end": 195,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 199,
+    "end": 205,
+    "type": "LOCATION",
+    "text": "Berlin"
+   }
+  ]
+ },
+ {
+  "id": "en-21-3",
+  "lang": "en",
+  "kind": "developer",
+  "text": "The patch came from Ben Gallagher (https://github.com/bengallagher4) and was reviewed by Amelia Whitaker. The crash report was sent from 2001:db8::28 on version 4.7.7. Ben works at Redwater Logistics in Oslo.",
+  "spans": [
+   {
+    "start": 20,
+    "end": 33,
+    "type": "PERSON",
+    "text": "Ben Gallagher"
+   },
+   {
+    "start": 35,
+    "end": 67,
+    "type": "URL",
+    "text": "https://github.com/bengallagher4"
+   },
+   {
+    "start": 89,
+    "end": 104,
+    "type": "PERSON",
+    "text": "Amelia Whitaker"
+   },
+   {
+    "start": 137,
+    "end": 149,
+    "type": "IP",
+    "text": "2001:db8::28"
+   },
+   {
+    "start": 168,
+    "end": 171,
+    "type": "PERSON",
+    "text": "Ben"
+   },
+   {
+    "start": 181,
+    "end": 199,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 203,
+    "end": 207,
+    "type": "LOCATION",
+    "text": "Oslo"
+   }
+  ]
+ },
+ {
+  "id": "en-21-4",
+  "lang": "en",
+  "kind": "developer",
+  "text": "The patch came from Thomas Harding (https://github.com/thomasharding3) and was reviewed by Michael Mensah. The crash report was sent from 192.0.2.180 on version 6.6.9. Thomas works at Harrowgate Software in Dublin.",
+  "spans": [
+   {
+    "start": 20,
+    "end": 34,
+    "type": "PERSON",
+    "text": "Thomas Harding"
+   },
+   {
+    "start": 36,
+    "end": 69,
+    "type": "URL",
+    "text": "https://github.com/thomasharding3"
+   },
+   {
+    "start": 91,
+    "end": 105,
+    "type": "PERSON",
+    "text": "Michael Mensah"
+   },
+   {
+    "start": 138,
+    "end": 149,
+    "type": "IP",
+    "text": "192.0.2.180"
+   },
+   {
+    "start": 168,
+    "end": 174,
+    "type": "PERSON",
+    "text": "Thomas"
+   },
+   {
+    "start": 184,
+    "end": 203,
+    "type": "ORG",
+    "text": "Harrowgate Software"
+   },
+   {
+    "start": 207,
+    "end": 213,
+    "type": "LOCATION",
+    "text": "Dublin"
+   }
+  ]
+ },
+ {
+  "id": "en-22-1",
+  "lang": "en",
+  "kind": "complaint",
+  "text": "My name is Hannah Doyle and I live at 51 Elm Lane, Cardiff CF10 2NW. On 4 October I ordered a washing machine from Redwater Logistics and it never arrived. My customer number is 96-8420. Call +44 7700 900202 or email hannah1@mail.example.com.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 23,
+    "type": "PERSON",
+    "text": "Hannah Doyle"
+   },
+   {
+    "start": 38,
+    "end": 67,
+    "type": "ADDRESS",
+    "text": "51 Elm Lane, Cardiff CF10 2NW"
+   },
+   {
+    "start": 115,
+    "end": 133,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 192,
+    "end": 207,
+    "type": "PHONE",
+    "text": "+44 7700 900202"
+   },
+   {
+    "start": 217,
+    "end": 241,
+    "type": "EMAIL",
+    "text": "hannah1@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-22-2",
+  "lang": "en",
+  "kind": "complaint",
+  "text": "My name is George Ashworth and I live at 139 Mill Road, Manchester M14 6AB. On 2 March I ordered a washing machine from Pinecrest Medical and it never arrived. My customer number is 8007853. Call (312) 555-0136 or email george85@mail.example.com.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 26,
+    "type": "PERSON",
+    "text": "George Ashworth"
+   },
+   {
+    "start": 41,
+    "end": 74,
+    "type": "ADDRESS",
+    "text": "139 Mill Road, Manchester M14 6AB"
+   },
+   {
+    "start": 120,
+    "end": 137,
+    "type": "ORG",
+    "text": "Pinecrest Medical"
+   },
+   {
+    "start": 196,
+    "end": 210,
+    "type": "PHONE",
+    "text": "(312) 555-0136"
+   },
+   {
+    "start": 220,
+    "end": 245,
+    "type": "EMAIL",
+    "text": "george85@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-22-3",
+  "lang": "en",
+  "kind": "complaint",
+  "text": "My name is Sarah Bennett and I live at 32 Mill Lane, Leeds LS6 4XY. On 27 May I ordered a washing machine from Redwater Logistics and it never arrived. My customer number is 94-1080. Call 020 7946 0733 or email sbennett@mail.example.com.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 24,
+    "type": "PERSON",
+    "text": "Sarah Bennett"
+   },
+   {
+    "start": 39,
+    "end": 66,
+    "type": "ADDRESS",
+    "text": "32 Mill Lane, Leeds LS6 4XY"
+   },
+   {
+    "start": 111,
+    "end": 129,
+    "type": "ORG",
+    "text": "Redwater Logistics"
+   },
+   {
+    "start": 188,
+    "end": 201,
+    "type": "PHONE",
+    "text": "020 7946 0733"
+   },
+   {
+    "start": 211,
+    "end": 236,
+    "type": "EMAIL",
+    "text": "sbennett@mail.example.com"
+   }
+  ]
+ },
+ {
+  "id": "en-22-4",
+  "lang": "en",
+  "kind": "complaint",
+  "text": "My name is Rachel Okafor and I live at 44 Church Street, Bristol BS1 1AB. On 20/05/2026 I ordered a washing machine from Copperleaf Consulting and it never arrived. My customer number is 9731425. Call (312) 555-0152 or email rokafor@mail.example.com.",
+  "spans": [
+   {
+    "start": 11,
+    "end": 24,
+    "type": "PERSON",
+    "text": "Rachel Okafor"
+   },
+   {
+    "start": 39,
+    "end": 72,
+    "type": "ADDRESS",
+    "text": "44 Church Street, Bristol BS1 1AB"
+   },
+   {
+    "start": 121,
+    "end": 142,
+    "type": "ORG",
+    "text": "Copperleaf Consulting"
+   },
+   {
+    "start": 201,
+    "end": 215,
+    "type": "PHONE",
+    "text": "(312) 555-0152"
+   },
+   {
+    "start": 225,
+    "end": 249,
+    "type": "EMAIL",
+    "text": "rokafor@mail.example.com"
+   }
+  ]
+ }
+]

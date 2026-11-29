@@ -1,0 +1,30 @@
+sv-01-1  MISSED PERSON "Ebba Nyberg"  (got ORG "Ebba Nyberg")
+sv-01-2  MISSED ORG "Tallåsen Vårdcentral"  (got PERSON "Tallåsen")
+sv-01-3  MISSED PERSON "Ebba"
+sv-01-4  MISSED ORG "Skärgårdens Elservice"  (got LOCATION "Skärgårdens Elservice")
+sv-03-4  MISSED ORG "Solvik Tandvård"  (got PERSON "Solvik Tandvård")
+sv-05-3  MISSED ORG "Tallåsen Vårdcentral"  (got LOCATION "Tallåsen Vårdcentral")
+sv-06-3  MISSED ORG "Kvarnbo Redovisning"
+sv-12-4  MISSED PERSON "Sofia"  (got LOCATION "Sofia")
+sv-15-1  MISSED ORG "Västanvind Försäkring"  (got LOCATION "Västanvind Försäkring")
+sv-15-3  MISSED ORG "Västanvind Försäkring"  (got LOCATION "Västanvind Försäkring")
+sv-15-4  MISSED ORG "Kvarnbo Redovisning"  (got LOCATION "Kvarnbo")
+sv-18-1  MISSED PERSON "Siobhan"  (got ORG "Siobhan")
+sv-18-3  MISSED PERSON "Klara Nordin"  (got ORG "Klara Nordin")
+sv-18-4  MISSED PERSON "Kwame Thornton"  (got LOCATION "Kwame Thornton")
+sv-20-2  MISSED ORG "Solvik Tandvård"  (got LOCATION "Solvik Tandvård")
+sv-20-3  MISSED ORG "Skärgårdens Elservice"  (got LOCATION "Skärgårdens Elservice")
+en-01-1  MISSED ORG "Oakhurst Lettings"  (got LOCATION "Oakhurst")
+en-01-4  MISSED ORG "Pinecrest Medical"  (got ORG "Pinecrest")
+en-04-4  MISSED LOCATION "Cardiff"  (got ORG "Cardiff")
+en-05-4  MISSED PERSON "Grace"
+en-06-1  MISSED ORG "Harrowgate Software"
+en-06-2  MISSED ORG "Pinecrest Medical"
+en-06-3  MISSED ORG "Harrowgate Software"
+en-06-4  MISSED ORG "Oakhurst Lettings"  (got ORG "Oakhurst")
+en-07-4  MISSED PERSON "Mei"
+en-12-3  MISSED PERSON "Ben"
+en-14-4  MISSED ORG "Oakhurst Lettings"  (got ORG "Oakhurst Lettings and Northbridge Insurance")
+en-14-4  MISSED ORG "Northbridge Insurance"  (got ORG "Oakhurst Lettings and Northbridge Insurance")
+en-15-3  MISSED ORG "Ashford & Lowe"  (got LOCATION "Ashford & Lowe")
+en-17-1  MISSED ORG "Copperleaf Consulting"  (got ORG "Copperleaf Consulting board")

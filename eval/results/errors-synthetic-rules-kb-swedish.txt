@@ -1,0 +1,114 @@
+sv-01-1  MISSED PERSON "Ebba Nyberg"  (got PERSON "Ebba")
+sv-01-2  MISSED ORG "Tallåsen Vårdcentral"  (got ORG "Vårdcentral")
+sv-01-4  MISSED PERSON "Karin Karlsson"  (got PERSON "Karin")
+sv-06-2  MISSED PERSON "Lucas Thornton"  (got ORG "Lucas Thornton")
+sv-06-4  MISSED ORG "Solvik Tandvård"
+sv-07-2  MISSED PERSON "Oskar"  (got PERSON "Oskars")
+sv-12-1  MISSED ORG "Kvarnbo Redovisning"  (got LOCATION "Kvarnbo Redovisning")
+sv-15-4  MISSED ORG "Kvarnbo Redovisning"  (got LOCATION "Kvarnbo Redovisning")
+sv-18-1  MISSED PERSON "Olivia Doyle"  (got ORG "Olivia")
+sv-18-4  MISSED PERSON "Kwame Thornton"  (got ORG "Kwame Thornton")
+sv-21-3  MISSED LOCATION "Stockholm"
+en-01-1  MISSED ORG "Bluefin Analytics"
+en-01-1  MISSED PERSON "Mei Hughes"  (got PERSON "Hughes")
+en-01-1  MISSED ORG "Oakhurst Lettings"
+en-01-2  MISSED ORG "Pinecrest Medical"
+en-01-2  MISSED ORG "Ashford & Lowe"  (got PERSON "Ashford & Lowe")
+en-01-3  MISSED LOCATION "Cardiff"
+en-01-3  MISSED ORG "Pinecrest Medical"
+en-01-3  MISSED ORG "Harrowgate Software"  (got PERSON "Harrowgate")
+en-01-4  MISSED ORG "Bluefin Analytics"
+en-01-4  MISSED PERSON "Kwame O'Brien"
+en-01-4  MISSED ORG "Pinecrest Medical"
+en-02-1  MISSED PERSON "Grace Whitaker"
+en-02-4  MISSED PERSON "Priya Whitaker"
+en-03-1  MISSED PERSON "Mei"
+en-03-1  MISSED ORG "Northbridge Insurance"
+en-03-2  MISSED LOCATION "London"
+en-03-2  MISSED PERSON "Chloe"
+en-03-2  MISSED ORG "Harrowgate Software"
+en-03-3  MISSED PERSON "Grace"
+en-03-3  MISSED LOCATION "Glasgow"
+en-03-3  MISSED ORG "Copperleaf Consulting"
+en-03-4  MISSED PERSON "Chloe"
+en-03-4  MISSED LOCATION "Bristol"
+en-03-4  MISSED ORG "Northbridge Insurance"
+en-04-1  MISSED LOCATION "Stockholm"
+en-04-2  MISSED LOCATION "Dublin"
+en-04-3  MISSED LOCATION "Dublin"
+en-04-3  MISSED PERSON "Priya Okafor"
+en-04-4  MISSED LOCATION "Cardiff"
+en-05-1  MISSED ORG "Northbridge Insurance"
+en-05-1  MISSED PERSON "Ryan"
+en-05-2  MISSED ORG "Redwater Logistics"
+en-05-3  MISSED ORG "Northbridge Insurance"
+en-05-4  MISSED PERSON "Grace Okafor"
+en-05-4  MISSED ORG "Kestrel Payroll"
+en-05-4  MISSED PERSON "Grace"
+en-06-2  MISSED ORG "Pinecrest Medical"
+en-06-3  MISSED ORG "Harrowgate Software"
+en-06-4  MISSED ORG "Oakhurst Lettings"
+en-07-3  MISSED PERSON "Siobhan"
+en-07-4  MISSED PERSON "Mei"
+en-08-1  MISSED ORG "Bluefin Analytics"
+en-08-2  MISSED ORG "Northbridge Insurance"
+en-08-3  MISSED PERSON "Chloe Kowalski"  (got PERSON "Dr Chloe Kowalski")
+en-08-4  MISSED ORG "Kestrel Payroll"
+en-08-4  MISSED PERSON "Amelia Whitaker"  (got PERSON "Dr Amelia Whitaker")
+en-09-2  MISSED LOCATION "Leeds"
+en-10-1  MISSED PERSON "Siobhan Patel"  (got PERSON "Patel")
+en-10-1  MISSED ORG "Ashford & Lowe"  (got PERSON "Ashford & Lowe")
+en-10-2  MISSED ORG "Oakhurst Lettings"
+en-10-3  MISSED LOCATION "Bristol"
+en-10-3  MISSED ORG "Copperleaf Consulting"
+en-10-4  MISSED PERSON "Chloe Thornton"
+en-10-4  MISSED ORG "Brightmoor Systems"
+en-12-1  MISSED PERSON "Priya Turner"
+en-12-1  MISSED PERSON "Priya"
+en-12-1  MISSED ORG "Bluefin Analytics"
+en-12-2  MISSED ORG "Copperleaf Consulting"
+en-12-3  MISSED PERSON "Ben"
+en-12-3  MISSED ORG "Redwater Logistics"
+en-12-4  MISSED PERSON "Rachel"
+en-12-4  MISSED ORG "Ashford & Lowe"  (got PERSON "Ashford & Lowe")
+en-13-1  MISSED PERSON "Chloe Hughes"  (got PERSON "Hughes")
+en-13-3  MISSED PERSON "Siobhan Doyle"
+en-14-1  MISSED ORG "Brightmoor Systems"
+en-14-1  MISSED ORG "Oakhurst Lettings"
+en-14-2  MISSED ORG "Northbridge Insurance"
+en-14-2  MISSED ORG "Harrowgate Software"
+en-14-3  MISSED ORG "Oakhurst Lettings"
+en-14-3  MISSED ORG "Kestrel Payroll"
+en-14-4  MISSED ORG "Oakhurst Lettings"
+en-14-4  MISSED ORG "Northbridge Insurance"
+en-15-1  MISSED ORG "Bluefin Analytics"
+en-15-1  EXTRA  PERSON "Claim" (model)
+en-15-2  MISSED PERSON "Chloe Ramirez"  (got PERSON "Ramirez")
+en-15-2  MISSED ORG "Redwater Logistics"
+en-15-2  EXTRA  PERSON "Claim" (model)
+en-15-3  MISSED ORG "Ashford & Lowe"  (got PERSON "Ashford & Lowe")
+en-15-3  EXTRA  PERSON "Claim" (model)
+en-15-4  MISSED ORG "Bluefin Analytics"
+en-15-4  EXTRA  PERSON "Claim" (model)
+en-17-1  MISSED ORG "Copperleaf Consulting"
+en-17-2  MISSED ORG "Oakhurst Lettings"
+en-17-3  MISSED ORG "Harrowgate Software"
+en-17-4  MISSED ORG "Bluefin Analytics"
+en-18-1  MISSED PERSON "William"
+en-18-1  MISSED ORG "Bluefin Analytics"
+en-18-2  MISSED ORG "Redwater Logistics"
+en-18-3  MISSED PERSON "Emily"
+en-18-3  MISSED ORG "Kestrel Payroll"
+en-18-4  MISSED PERSON "Ben"
+en-18-4  MISSED ORG "Redwater Logistics"
+en-18-4  MISSED PERSON "Siobhan Clarke"  (got PERSON "Clarke")
+en-21-1  MISSED ORG "Ashford & Lowe"  (got PERSON "Ashford & Lowe")
+en-21-1  MISSED LOCATION "Bristol"
+en-21-2  MISSED ORG "Redwater Logistics"
+en-21-3  MISSED PERSON "Ben"
+en-21-3  MISSED ORG "Redwater Logistics"
+en-21-4  MISSED ORG "Harrowgate Software"
+en-22-1  MISSED ORG "Redwater Logistics"
+en-22-2  MISSED ORG "Pinecrest Medical"
+en-22-3  MISSED ORG "Redwater Logistics"
+en-22-4  MISSED ORG "Copperleaf Consulting"

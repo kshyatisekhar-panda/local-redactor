@@ -1,0 +1,204 @@
+[
+  {
+    "name": "rules only",
+    "examples": 30,
+    "perType": {
+      "PERSON": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30
+      },
+      "PHONE": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "ADDRESS": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "LOCATION": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5
+      },
+      "PERSONNUMMER": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "ORG": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "ORGNR": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "EMAIL": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "SAMORDNINGSNUMMER": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "IBAN": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "IP": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "CARD": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "URL": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "perLang": {
+      "sv": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 22
+      },
+      "en": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 24
+      }
+    },
+    "names": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 45
+    },
+    "overall": {
+      "tp": 34,
+      "fp": 0,
+      "fn": 46
+    },
+    "chars": {
+      "goldChars": 1109,
+      "coveredChars": 647,
+      "predictedChars": 647,
+      "correctChars": 647
+    },
+    "msPerText": 0.5307699999999992,
+    "errorCount": 46
+  },
+  {
+    "name": "rules + mbert-hrl (fp16)",
+    "examples": 30,
+    "perType": {
+      "PERSON": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 10
+      },
+      "PHONE": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "ADDRESS": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "LOCATION": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 0
+      },
+      "PERSONNUMMER": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "ORG": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1
+      },
+      "ORGNR": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "EMAIL": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "SAMORDNINGSNUMMER": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "IBAN": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "IP": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "CARD": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "URL": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "perLang": {
+      "sv": {
+        "tp": 34,
+        "fp": 1,
+        "fn": 6
+      },
+      "en": {
+        "tp": 34,
+        "fp": 1,
+        "fn": 6
+      }
+    },
+    "names": {
+      "tp": 34,
+      "fp": 2,
+      "fn": 11
+    },
+    "overall": {
+      "tp": 68,
+      "fp": 2,
+      "fn": 12
+    },
+    "chars": {
+      "goldChars": 1109,
+      "coveredChars": 1000,
+      "predictedChars": 1000,
+      "correctChars": 1000
+    },
+    "msPerText": 93.42939333333337,
+    "errorCount": 12
+  }
+]

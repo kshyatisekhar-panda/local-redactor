@@ -1,0 +1,33 @@
+hard-sv-01  MISSED PERSON "anna-karin ek-lund"  (got PERSON "anna-karin")
+hard-sv-02  MISSED PERSON "Stig Björk"  (got PERSON "Stig")
+hard-sv-02  MISSED LOCATION "Uppsala"
+hard-sv-03  MISSED ORG "Region Stockholm"
+hard-sv-03  MISSED PERSON "Lindgren"  (got PERSON "fru Lindgren")
+hard-sv-04  MISSED ORG "Granskog Data AB"
+hard-sv-05  MISSED EMAIL "erik punkt sandberg at example punkt com"
+hard-sv-06  MISSED PERSON "Ebba"
+hard-sv-06  MISSED ORG "Tallåsen Vårdcentral"
+hard-sv-06  MISSED LOCATION "Umeå"
+hard-sv-07  MISSED PERSON "Mark"
+hard-sv-11  MISSED PERSON "oskar.nyberg"
+hard-sv-11  MISSED PERSON "Fredrik"
+hard-sv-15  MISSED ORG "Fjällvind Konsult AB"
+hard-en-01  MISSED PERSON "bill"
+hard-en-01  MISSED PERSON "hope"
+hard-en-01  MISSED PERSON "bill"
+hard-en-02  MISSED ORG "Pinecrest Medical"
+hard-en-05  MISSED ORG "Copperleaf Consulting"
+hard-en-05  MISSED PERSON "Priya"
+hard-en-07  MISSED PERSON "KWAME MENSAH"  (got PERSON "MENSAH")
+hard-en-07  MISSED ORG "Brightmoor Systems"
+hard-en-08  MISSED LOCATION "Paris"
+hard-en-08  MISSED LOCATION "Washington"
+hard-en-08  MISSED PERSON "Georgia"
+hard-en-08  MISSED PERSON "Austin"
+hard-en-12  MISSED PERSON "Oliver Chen"  (got PERSON "Oliver")
+hard-en-12  MISSED ORG "Redwater Logistics"
+hard-en-12  MISSED PERSON "Siobhan Doyle"  (got PERSON "Doyle")
+hard-en-12  MISSED ORG "Ashford & Lowe"
+hard-en-12  MISSED LOCATION "Dublin"
+hard-en-15  MISSED ORG "Kestrel Payroll Oy"
+hard-en-15  MISSED PERSON "Mei"
