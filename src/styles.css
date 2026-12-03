@@ -395,17 +395,57 @@ select {
   width: 80%;
 }
 
+/* Name detection lives in step 2, next to the highlights it affects. */
 .model {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 10px 12px;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  border: 1px dashed var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface-2);
 }
 
 .model-text {
-  max-width: 330px;
-  font-size: 0.8rem;
-  line-height: 1.35;
+  flex: 1 1 220px;
+  font-size: 0.84rem;
+  line-height: 1.4;
   color: var(--muted);
+}
+
+.model-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.model .progress {
+  display: grid;
+  gap: 4px;
+  flex-basis: 100%;
+}
+
+.model .progress[hidden] {
+  display: none;
+}
+
+/* Ready: one quiet line, details on hover or focus of the badge. */
+.model:has(.badge.ready) {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.model:has(.badge.ready) .model-text,
+.model:has(.badge.ready) .model-actions {
+  display: none;
+}
+
+.badge.ready {
+  cursor: help;
 }
 
 .badge {
@@ -529,13 +569,6 @@ select {
   :root:not([data-theme='light']) .icon-btn .i-moon {
     display: none;
   }
-}
-
-.progress-inner {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding-bottom: 10px;
 }
 
 .bar {
@@ -1145,10 +1178,6 @@ td:first-child {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .model-text {
-    display: none;
-  }
-
   #input,
   .review,
   #output {
@@ -1167,13 +1196,8 @@ td:first-child {
 }
 
 @media (max-width: 560px) {
-  .model .check {
-    display: none;
-  }
-
-  .model {
-    order: 3;
-    width: 100%;
+  .model-actions {
+    margin-left: 0;
   }
 
   .card {

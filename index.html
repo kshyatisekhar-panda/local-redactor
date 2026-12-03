@@ -28,14 +28,6 @@
           <span>Local Redactor</span>
         </a>
 
-        <section class="model" aria-labelledby="model-title">
-          <h2 id="model-title" class="visually-hidden" data-i18n="model.title">Name detection model</h2>
-          <span id="model-badge" class="badge">Rules only</span>
-          <span id="model-text" class="model-text"></span>
-          <label class="check"><input id="model-webgpu" type="checkbox" checked /> <span data-i18n="model.webgpu">WebGPU</span></label>
-          <button id="model-load" type="button" class="btn small" data-i18n="model.load">Turn on name detection</button>
-        </section>
-
         <div class="prefs">
           <div class="langs" role="group" data-i18n-aria="nav.lang" aria-label="Language">
             <button type="button" data-lang="sv" aria-pressed="false">SV</button>
@@ -45,12 +37,6 @@
             <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" /></svg>
             <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z" /></svg>
           </button>
-        </div>
-      </div>
-      <div id="model-progress" class="progress" hidden>
-        <div class="wrap progress-inner">
-          <div class="bar"><span id="model-progress-bar"></span></div>
-          <span id="model-progress-text" class="muted small"></span>
         </div>
       </div>
     </header>
@@ -108,6 +94,20 @@
               <button type="button" role="tab" id="tab-output" aria-selected="false" aria-controls="pane-output" data-tab="output" data-i18n="step2.tab.output">Redacted text</button>
             </div>
           </div>
+
+          <section class="model" aria-labelledby="model-title">
+            <h3 id="model-title" class="visually-hidden" data-i18n="model.title">Name detection model</h3>
+            <span id="model-badge" class="badge" tabindex="0">Rules only</span>
+            <span id="model-text" class="model-text"></span>
+            <div class="model-actions">
+              <label class="check"><input id="model-webgpu" type="checkbox" checked /> <span data-i18n="model.webgpu">WebGPU</span></label>
+              <button id="model-load" type="button" class="btn small" data-i18n="model.load">Turn on name detection</button>
+            </div>
+            <div id="model-progress" class="progress" hidden>
+              <div class="bar"><span id="model-progress-bar"></span></div>
+              <span id="model-progress-text" class="muted small"></span>
+            </div>
+          </section>
 
           <fieldset class="legend">
             <legend class="visually-hidden" data-i18n="step2.legend">Types to redact</legend>

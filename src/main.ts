@@ -113,6 +113,8 @@ function renderModelUi() {
   els.modelBadge.textContent = modelView.badge();
   els.modelBadge.className = `badge ${modelView.kind}`.trim();
   els.modelText.textContent = modelView.text();
+  // Once ready, the technical details move into the badge's tooltip.
+  els.modelBadge.title = modelView.kind === 'ready' ? modelView.text() : '';
   els.modelLoad.title = msg.loadTitle(modelCfg.downloadMb.wasm, modelCfg.downloadMb.webgpu);
 }
 

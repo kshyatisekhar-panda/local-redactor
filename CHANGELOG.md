@@ -12,7 +12,7 @@ All notable changes to this project are written down here. The format follows [K
 ### Changed
 
 - New look built around redaction: ink on paper, a real redaction bar in the headline and a before and after example of what the AI sees.
-- The model status is a compact bar at the top instead of a large box.
+- Name detection moved from the top bar into step 2, next to the highlights it affects. When it is ready it shrinks to one line, with the technical details in a tooltip.
 
 ## [0.1.0] - 2026-12-03
 

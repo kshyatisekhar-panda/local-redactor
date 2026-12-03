@@ -12,7 +12,7 @@ const en = {
   'nav.theme.toDark': 'Switch to dark theme',
   'nav.lang': 'Language',
   'model.title': 'Name detection model',
-  'model.badge.rules': 'Rules only',
+  'model.badge.rules': 'Names off',
   'model.badge.loading': 'Loading',
   'model.badge.error': 'Error',
   'model.load': 'Turn on name detection',
@@ -75,7 +75,7 @@ const sv: Record<Key, string> = {
   'nav.theme.toDark': 'Byt till mörkt tema',
   'nav.lang': 'Språk',
   'model.title': 'Modell för namn',
-  'model.badge.rules': 'Bara regler',
+  'model.badge.rules': 'Namn av',
   'model.badge.loading': 'Laddar',
   'model.badge.error': 'Fel',
   'model.load': 'Slå på namnigenkänning',
@@ -248,8 +248,8 @@ export const msg = {
   checkFailed: (m: string) => (lang === 'sv' ? `Namnkontrollen misslyckades: ${m}` : `Name check failed: ${m}`),
   rulesText: (mb: number) =>
     lang === 'sv'
-      ? `Nummer, e-post och adresser hittas med regler. Namn kräver en modell på ${mb} MB som laddas ner en gång.`
-      : `Numbers, emails and addresses are found by rules. Names need a one time ${mb} MB model.`,
+      ? `Namn hittas inte än. Nummer, e-post och adresser gör det. Namnigenkänningen laddar ner ${mb} MB en gång och körs sedan här.`
+      : `Names are not detected yet. Numbers, emails and addresses are. Name detection downloads ${mb} MB once, then runs here.`,
   loadTitle: (wasm: number, gpu: number) =>
     lang === 'sv'
       ? `Laddar ner cirka ${wasm} MB med WASM eller ${gpu} MB med WebGPU, en gång`
@@ -265,8 +265,8 @@ export const msg = {
     lang === 'sv' ? `Laddar ner ${a} av ${b} MB (bara första gången)` : `Downloading ${a} of ${b} MB (only the first time)`,
   readyBadge: (where: string) =>
     lang === 'sv'
-      ? `Namnigenkänning på${where.startsWith('WebGPU') ? ' (grafikkort)' : ' (processor)'}`
-      : `Name detection on${where.startsWith('WebGPU') ? ' (graphics card)' : ' (CPU)'}`,
+      ? `Namn kontrolleras${where.startsWith('WebGPU') ? ' (grafikkort)' : ' (processor)'}`
+      : `Names checked${where.startsWith('WebGPU') ? ' (graphics card)' : ' (CPU)'}`,
   readyText: (where: string, dtype: string, secs: string, note?: string) =>
     (lang === 'sv'
       ? `Namnmodellen är klar med ${where}, ${dtype}-vikter, laddad på ${secs} s.`
