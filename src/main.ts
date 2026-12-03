@@ -517,7 +517,7 @@ els.modelLoad.textContent = `Turn on name detection`;
 els.modelLoad.setAttribute('aria-describedby', 'model-text');
 els.modelLoad.title = `Downloads about ${modelCfg.downloadMb.wasm} MB on WASM or ${modelCfg.downloadMb.webgpu} MB on WebGPU, once`;
 els.modelLoad.addEventListener('click', startModel);
-els.modelText.textContent = `Numbers, emails and addresses are found by rules. Names need a ${modelCfg.downloadMb.wasm} to ${modelCfg.downloadMb.webgpu} MB model.`;
+els.modelText.textContent = `Numbers, emails and addresses are found by rules. Names need a one time ${modelCfg.downloadMb.wasm} MB model.`;
 
 let toastTimer: number | undefined;
 function toast(message: string) {
@@ -529,3 +529,26 @@ function toast(message: string) {
 
 update();
 if (readPref()) startModel();
+
+/* View tabs: review highlights or the redacted text ----------------------------------- */
+
+const tabs = [...document.querySelectorAll<HTMLButtonElement>('[data-tab]')];
+function showTab(name: string) {
+  for (const t of tabs) {
+    const on = t.dataset.tab === name;
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+    $(`pane-${t.dataset.tab}`).hidden = !on;
+  }
+}
+for (const t of tabs) {
+  t.addEventListener('click', () => showTab(t.dataset.tab!));
+  t.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    const i = tabs.indexOf(t);
+    const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+    showTab(next.dataset.tab!);
+    next.focus();
+  });
+}
+showTab('review');

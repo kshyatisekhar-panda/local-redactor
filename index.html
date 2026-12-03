@@ -18,105 +18,133 @@
   </head>
   <body>
     <a class="skip" href="#input">Skip to the text box</a>
-    <header class="site">
-      <div class="wrap">
-        <div class="brand">
+
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="/">
           <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="26" height="5" rx="2.5" /><rect x="3" y="15" width="16" height="5" rx="2.5" class="soft" /><rect x="3" y="23" width="21" height="5" rx="2.5" /></svg>
-          <div>
-            <h1>Local Redactor</h1>
-            <p class="tagline">Hide personal data before you paste text into an AI chat. Everything runs in this tab.</p>
-          </div>
-        </div>
+          <span>Local Redactor</span>
+        </a>
         <section class="model" aria-labelledby="model-title">
           <h2 id="model-title" class="visually-hidden">Name detection model</h2>
-          <div class="model-row">
-            <span id="model-badge" class="badge">Rules only</span>
-            <span id="model-text" class="model-text">Numbers, emails and addresses are found by rules. Names need the model.</span>
-          </div>
-          <div class="model-row">
-            <button id="model-load" type="button" class="btn primary small">Turn on name detection</button>
-            <label class="check"><input id="model-webgpu" type="checkbox" checked /> Use WebGPU when available</label>
-          </div>
-          <div id="model-progress" class="progress" hidden>
-            <div class="bar"><span id="model-progress-bar"></span></div>
-            <span id="model-progress-text" class="muted small"></span>
-          </div>
-          <p class="muted small privacy">The model downloads once from Hugging Face and your browser keeps it. Your text never leaves this device.</p>
+          <span id="model-badge" class="badge">Rules only</span>
+          <span id="model-text" class="model-text">Numbers, emails and addresses are found by rules. Names need the model.</span>
+          <label class="check"><input id="model-webgpu" type="checkbox" checked /> WebGPU</label>
+          <button id="model-load" type="button" class="btn primary small">Turn on name detection</button>
         </section>
+      </div>
+      <div id="model-progress" class="progress" hidden>
+        <div class="wrap progress-inner">
+          <div class="bar"><span id="model-progress-bar"></span></div>
+          <span id="model-progress-text" class="muted small"></span>
+        </div>
       </div>
     </header>
 
-    <main class="wrap grid">
-      <section class="panel" aria-labelledby="step1">
-        <div class="panel-head">
-          <h2 id="step1"><span class="step">1</span> Paste your text</h2>
-          <div class="actions">
-            <button type="button" class="btn ghost small" data-example="sv">Swedish example</button>
-            <button type="button" class="btn ghost small" data-example="en">English example</button>
-            <button type="button" id="clear-input" class="btn ghost small">Clear</button>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 id="hero-title">Share text with AI. <span>Keep the personal data.</span></h1>
+      <p class="hero-lede">
+        Paste an email, a ticket or meeting notes. Names, phone numbers, personnummer and addresses become
+        placeholders like <code>[PERSON_1]</code>. When the AI answers, put the real values back.
+      </p>
+      <ul class="trust">
+        <li><span aria-hidden="true">●</span> Runs entirely in this tab</li>
+        <li><span aria-hidden="true">●</span> No server, no tracking, nothing saved</li>
+        <li><span aria-hidden="true">●</span> Swedish and English</li>
+      </ul>
+    </section>
+
+    <main class="wrap">
+      <!-- Redact -->
+      <section class="workspace" aria-labelledby="step1">
+        <div class="card">
+          <div class="card-head">
+            <h2 id="step1"><span class="step">1</span> Your text</h2>
+            <div class="actions">
+              <button type="button" class="btn ghost small" data-example="sv">Swedish example</button>
+              <button type="button" class="btn ghost small" data-example="en">English example</button>
+              <button type="button" id="clear-input" class="btn ghost small">Clear</button>
+            </div>
+          </div>
+          <label for="input" class="visually-hidden">Text to redact</label>
+          <textarea id="input" spellcheck="false" placeholder="Paste an email, a support ticket or meeting notes. Swedish and English both work."></textarea>
+          <p class="muted small" id="input-hint">Tip: press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to copy the redacted text.</p>
+        </div>
+
+        <div class="card card-result" aria-labelledby="step2">
+          <div class="card-head">
+            <h2 id="step2"><span class="step">2</span> What the AI will see</h2>
+            <div class="seg" role="tablist" aria-label="View">
+              <button type="button" role="tab" id="tab-review" aria-selected="true" aria-controls="pane-review" data-tab="review">Review</button>
+              <button type="button" role="tab" id="tab-output" aria-selected="false" aria-controls="pane-output" data-tab="output">Redacted text</button>
+            </div>
+          </div>
+
+          <fieldset class="legend">
+            <legend class="visually-hidden">Types to redact</legend>
+            <div id="legend"></div>
+          </fieldset>
+
+          <div id="pane-review" role="tabpanel" aria-labelledby="tab-review" class="pane">
+            <div id="review" class="review" tabindex="-1" aria-describedby="review-help"></div>
+            <p id="review-help" class="muted small">Click a highlight to keep that value visible. Select any other text to hide it too.</p>
+            <div id="selection-bar" class="selection-bar" hidden>
+              <span class="small">Hide <strong id="selection-text"></strong> as</span>
+              <label for="selection-type" class="visually-hidden">Type</label>
+              <select id="selection-type"></select>
+              <button id="selection-add" type="button" class="btn primary small">Hide it</button>
+            </div>
+            <details class="manual">
+              <summary>Add a value by typing it</summary>
+              <form id="term-form" class="term-form">
+                <label for="term-text">Value to hide</label>
+                <input id="term-text" type="text" autocomplete="off" />
+                <label for="term-type">Type</label>
+                <select id="term-type"></select>
+                <button type="submit" class="btn small">Add</button>
+              </form>
+            </details>
+            <div id="choices" class="choices"></div>
+          </div>
+
+          <div id="pane-output" role="tabpanel" aria-labelledby="tab-output" class="pane" hidden>
+            <label for="output" class="visually-hidden">Redacted text</label>
+            <textarea id="output" readonly spellcheck="false" placeholder="The redacted text appears here."></textarea>
+          </div>
+
+          <div class="copybar">
+            <p id="output-summary" class="muted small" aria-live="polite"></p>
+            <span id="detect-status" class="muted small" aria-live="polite"></span>
+            <button id="copy-output" type="button" class="btn primary">Copy redacted text</button>
           </div>
         </div>
-        <label for="input" class="visually-hidden">Text to redact</label>
-        <textarea id="input" spellcheck="false" placeholder="Paste an email, a support ticket or meeting notes. Swedish and English both work."></textarea>
-        <p class="muted small" id="input-hint">Tip: press Ctrl + Enter to copy the redacted text.</p>
       </section>
 
-      <section class="panel" aria-labelledby="step2">
-        <div class="panel-head">
-          <h2 id="step2"><span class="step">2</span> Review what gets hidden</h2>
-          <span id="detect-status" class="muted small" aria-live="polite"></span>
+      <!-- Restore -->
+      <section class="card restore" aria-labelledby="step3">
+        <div class="card-head">
+          <h2 id="step3"><span class="step">3</span> Got an answer? Put the real values back</h2>
+          <button id="copy-restored" type="button" class="btn small">Copy result</button>
         </div>
-        <fieldset class="legend">
-          <legend class="visually-hidden">Types to redact</legend>
-          <div id="legend"></div>
-        </fieldset>
-        <div id="review" class="review" tabindex="-1" aria-describedby="review-help"></div>
-        <p id="review-help" class="muted small">Select a highlight to keep that value visible everywhere. Select any other text with the mouse to hide it too.</p>
-        <div id="selection-bar" class="selection-bar" hidden>
-          <span class="small">Hide <strong id="selection-text"></strong> as</span>
-          <label for="selection-type" class="visually-hidden">Type</label>
-          <select id="selection-type"></select>
-          <button id="selection-add" type="button" class="btn primary small">Hide it</button>
+        <div class="restore-grid">
+          <div>
+            <label for="answer" class="field-label">The AI's answer</label>
+            <textarea id="answer" spellcheck="false" placeholder="Paste the reply that contains [PERSON_1] and friends."></textarea>
+          </div>
+          <div class="restore-arrow" aria-hidden="true">→</div>
+          <div>
+            <label for="restored" class="field-label">With real values</label>
+            <textarea id="restored" readonly spellcheck="false" placeholder="The answer with names and numbers back in place."></textarea>
+          </div>
         </div>
-        <details class="manual">
-          <summary>Add a value by typing it</summary>
-          <form id="term-form" class="term-form">
-            <label for="term-text">Value to hide</label>
-            <input id="term-text" type="text" autocomplete="off" />
-            <label for="term-type">Type</label>
-            <select id="term-type"></select>
-            <button type="submit" class="btn small">Add</button>
-          </form>
-        </details>
-        <div id="choices" class="choices"></div>
-      </section>
-
-      <section class="panel" aria-labelledby="step3">
-        <div class="panel-head">
-          <h2 id="step3"><span class="step">3</span> Copy the redacted text</h2>
-          <button id="copy-output" type="button" class="btn primary small">Copy</button>
-        </div>
-        <label for="output" class="visually-hidden">Redacted text</label>
-        <textarea id="output" readonly spellcheck="false" placeholder="The redacted text appears here."></textarea>
-        <p id="output-summary" class="muted small" aria-live="polite"></p>
-      </section>
-
-      <section class="panel" aria-labelledby="step4">
-        <div class="panel-head">
-          <h2 id="step4"><span class="step">4</span> Put the real values back</h2>
-          <button id="copy-restored" type="button" class="btn small">Copy</button>
-        </div>
-        <label for="answer" class="field-label">Paste the AI's answer</label>
-        <textarea id="answer" spellcheck="false" placeholder="Paste the reply that contains [PERSON_1] and friends."></textarea>
-        <label for="restored" class="field-label">With real values</label>
-        <textarea id="restored" readonly spellcheck="false"></textarea>
         <p id="restore-summary" class="muted small" aria-live="polite"></p>
       </section>
 
-      <section class="panel wide" aria-labelledby="mapping-title">
+      <!-- Mapping -->
+      <section class="card mapping-card" aria-labelledby="mapping-title">
         <details id="mapping">
           <summary><span id="mapping-title" class="summary-title">Placeholder mapping</span> <span id="mapping-count" class="muted small"></span></summary>
-          <p class="muted small">Kept in memory only. It is gone when you close or reload this tab, or press the button below.</p>
+          <p class="muted small">Kept in memory only. It is gone when you close or reload this tab, or press Forget everything.</p>
           <div class="table-wrap"><table><thead><tr><th scope="col">Placeholder</th><th scope="col">Real value</th></tr></thead><tbody id="mapping-body"></tbody></table></div>
         </details>
         <button id="forget" type="button" class="btn danger small">Forget everything</button>
@@ -124,7 +152,7 @@
     </main>
 
     <footer class="wrap site-foot">
-      <p class="muted small">No backend, no analytics, no cookies, nothing saved. The page's security policy only allows connections to this site and to Hugging Face for the model files. Detection is good, not perfect: always read the result before you share it.</p>
+      <p class="muted small">No backend, no analytics, no cookies. The page's security policy only allows connections to this site and to Hugging Face for the model files. Detection is good, not perfect: always read the result before you share it.</p>
     </footer>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script type="module" src="/src/main.ts"></script>
