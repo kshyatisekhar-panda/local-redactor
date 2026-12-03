@@ -2,7 +2,7 @@
 
 All notable changes to this project are written down here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.2.0] - 2026-12-04
 
 ### Added
 
@@ -29,4 +29,5 @@ First public release.
 - Evaluation with a generated set of 176 texts and a hand written hard set of 30 texts, with per type scores and a comparison of four models.
 - A Content Security Policy that only allows connections to the site itself and to Hugging Face.
 
+[0.2.0]: https://github.com/kshyatisekhar-panda/local-redactor/releases/tag/v0.2.0
 [0.1.0]: https://github.com/kshyatisekhar-panda/local-redactor/releases/tag/v0.1.0
