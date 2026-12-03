@@ -1,7 +1,8 @@
 import './styles.css';
 import { DEFAULT_MODEL, NER_MODELS } from './core/models';
 import { detectAll, ignoreKey, type UserTerm } from './core/pipeline';
-import { ENTITY_TYPES, TYPE_LABELS, type EntityType, type Span } from './core/types';
+import { ENTITY_TYPES, type EntityType, type Span } from './core/types';
+import { applyStatic, lang, msg, setLang, t, typeLabel, type Lang } from './i18n';
 import { Vault, redact, restore } from './core/vault';
 import { EXAMPLES } from './examples';
 import type { FromWorker, ToWorker } from './worker/protocol';
@@ -98,10 +99,21 @@ function writePref(on: boolean) {
 let worker: Worker | null = null;
 const modelCfg = NER_MODELS[DEFAULT_MODEL];
 
-function setModelUi(badge: string, text: string, kind: '' | 'ready' | 'error' = '') {
-  els.modelBadge.textContent = badge;
-  els.modelBadge.className = `badge ${kind}`.trim();
-  els.modelText.textContent = text;
+type Kind = '' | 'ready' | 'error';
+let modelView: { badge: () => string; text: () => string; kind: Kind } = {
+  badge: () => t('model.badge.rules'),
+  text: () => msg.rulesText(modelCfg.downloadMb.wasm),
+  kind: '',
+};
+function setModelUi(badge: () => string, text: () => string, kind: Kind = '') {
+  modelView = { badge, text, kind };
+  renderModelUi();
+}
+function renderModelUi() {
+  els.modelBadge.textContent = modelView.badge();
+  els.modelBadge.className = `badge ${modelView.kind}`.trim();
+  els.modelText.textContent = modelView.text();
+  els.modelLoad.title = msg.loadTitle(modelCfg.downloadMb.wasm, modelCfg.downloadMb.webgpu);
 }
 
 function startModel() {
@@ -109,29 +121,29 @@ function startModel() {
   els.modelLoad.disabled = true;
   els.modelWebGpu.disabled = true;
   els.modelProgress.hidden = false;
-  setModelUi('Loading', 'Starting the model…');
+  setModelUi(() => t('model.badge.loading'), msg.starting);
   worker = new Worker(new URL('./worker/ner.worker.ts', import.meta.url), { type: 'module' });
   worker.onmessage = (e: MessageEvent<FromWorker>) => onWorkerMessage(e.data);
   worker.onerror = (e) => {
-    setModelUi('Error', `The model could not start: ${e.message}`, 'error');
+    setModelUi(() => t('model.badge.error'), () => msg.startFailed(e.message), 'error');
     els.modelLoad.disabled = false;
   };
-  const msg: ToWorker = { type: 'load', modelKey: modelCfg.key, preferWebGpu: els.modelWebGpu.checked };
-  worker.postMessage(msg);
+  const loadMsg: ToWorker = { type: 'load', modelKey: modelCfg.key, preferWebGpu: els.modelWebGpu.checked };
+  worker.postMessage(loadMsg);
 }
 
 const mb = (bytes: number) => (bytes / 1_000_000).toFixed(0);
 
-function onWorkerMessage(msg: FromWorker) {
-  switch (msg.type) {
+function onWorkerMessage(m: FromWorker) {
+  switch (m.type) {
     case 'progress': {
-      const pct = msg.total ? Math.min(100, (msg.loaded / msg.total) * 100) : 0;
+      const pct = m.total ? Math.min(100, (m.loaded / m.total) * 100) : 0;
       els.modelProgressBar.style.width = `${pct.toFixed(1)}%`;
-      els.modelProgressText.textContent = `Downloading ${mb(msg.loaded)} of ${mb(msg.total)} MB (only the first time)`;
+      els.modelProgressText.textContent = msg.downloading(mb(m.loaded), mb(m.total));
       break;
     }
     case 'status':
-      setModelUi('Loading', `${msg.message}…`);
+      setModelUi(() => t('model.badge.loading'), () => msg.status(m.message));
       break;
     case 'ready': {
       state.modelReady = true;
@@ -139,24 +151,24 @@ function onWorkerMessage(msg: FromWorker) {
       els.modelProgress.hidden = true;
       els.modelLoad.hidden = true;
       els.modelWebGpu.closest('label')!.hidden = true;
-      const where = msg.device === 'webgpu' ? 'WebGPU' : 'WASM (CPU)';
+      const where = m.device === 'webgpu' ? 'WebGPU' : 'WASM (CPU)';
       setModelUi(
-        `Names on ${where}`,
-        `Name model ready on ${where}, ${msg.dtype} weights, loaded in ${(msg.loadMs / 1000).toFixed(1)} s.${msg.note ? ` ${msg.note}` : ''}`,
+        () => msg.readyBadge(where),
+        () => msg.readyText(where, m.dtype, (m.loadMs / 1000).toFixed(1), m.note),
         'ready',
       );
       requestModel();
       break;
     }
     case 'result':
-      if (msg.id !== state.pendingId) return;
-      state.modelSpans = msg.spans;
-      els.detectStatus.textContent = `Names checked in ${Math.round(msg.ms)} ms`;
+      if (m.id !== state.pendingId) return;
+      state.modelSpans = m.spans;
+      els.detectStatus.textContent = msg.checkedIn(Math.round(m.ms));
       update();
       break;
     case 'error':
-      if (msg.id !== undefined) {
-        els.detectStatus.textContent = `Name check failed: ${msg.message}`;
+      if (m.id !== undefined) {
+        els.detectStatus.textContent = msg.checkFailed(m.message);
         return;
       }
       state.modelReady = false;
@@ -165,7 +177,7 @@ function onWorkerMessage(msg: FromWorker) {
       els.modelWebGpu.disabled = false;
       worker?.terminate();
       worker = null;
-      setModelUi('Error', `Could not load the model: ${msg.message}. Rules still work.`, 'error');
+      setModelUi(() => t('model.badge.error'), () => msg.loadFailed(m.message), 'error');
       break;
   }
 }
@@ -180,10 +192,10 @@ function requestModel() {
     els.detectStatus.textContent = '';
     return;
   }
-  els.detectStatus.textContent = 'Checking names…';
+  els.detectStatus.textContent = msg.checking();
   modelTimer = window.setTimeout(() => {
-    const msg: ToWorker = { type: 'detect', id, text: state.text };
-    worker!.postMessage(msg);
+    const detectMsg: ToWorker = { type: 'detect', id, text: state.text };
+    worker!.postMessage(detectMsg);
   }, 350);
 }
 
@@ -208,7 +220,7 @@ function update() {
 
   const n = state.spans.length;
   els.outputSummary.textContent = state.text.trim()
-    ? `${n} ${n === 1 ? 'value' : 'values'} hidden${state.modelReady ? '' : '. Names are not checked until name detection is on.'}`
+    ? msg.hidden(n, state.modelReady)
     : '';
 }
 
@@ -236,9 +248,9 @@ function renderReview(spans: Span[]) {
     btn.dataset.value = s.text;
     btn.dataset.source = s.source;
     btn.textContent = s.text;
-    const label = TYPE_LABELS[s.type];
+    const label = typeLabel(s.type);
     const placeholder = kept ? '' : vault.placeholderFor(s.type, s.text);
-    btn.title = kept ? `${label}, kept visible. Select to hide it again.` : `${label}, becomes ${placeholder}. Select to keep it visible.`;
+    btn.title = kept ? msg.kept(label) : msg.becomes(label, placeholder);
     btn.setAttribute('aria-label', `${s.text}: ${btn.title}`);
     btn.setAttribute('aria-pressed', String(!kept));
     frag.append(btn);
@@ -267,7 +279,7 @@ function renderLegend(counts: Map<EntityType, number>) {
     const sw = document.createElement('span');
     sw.className = 'swatch';
     sw.setAttribute('aria-hidden', 'true');
-    label.append(input, sw, `${TYPE_LABELS[type]} ${n}`);
+    label.append(input, sw, `${typeLabel(type)} ${n}`);
     frag.append(label);
   }
   els.legend.replaceChildren(frag);
@@ -302,11 +314,11 @@ function renderChoices() {
     frag.append(wrap);
   };
   list(
-    'Kept visible:',
+    msg.keptList(),
     [...state.ignored].map(([key, value]) => {
       return {
         text: value,
-        action: 'Hide again',
+        action: msg.hideAgain(),
         onClick: () => {
           state.ignored.delete(key);
           update();
@@ -315,10 +327,10 @@ function renderChoices() {
     }),
   );
   list(
-    'Added by you:',
+    msg.addedList(),
     state.userTerms.map((t, i) => ({
-      text: `${t.text} (${TYPE_LABELS[t.type]})`,
-      action: 'Remove',
+      text: `${t.text} (${typeLabel(t.type)})`,
+      action: msg.remove(),
       onClick: () => {
         state.userTerms.splice(i, 1);
         update();
@@ -330,7 +342,7 @@ function renderChoices() {
 
 function renderMapping() {
   const entries = state.previewVault.entries();
-  els.mappingCount.textContent = entries.length ? `${entries.length} in memory` : '';
+  els.mappingCount.textContent = entries.length ? msg.inMemory(entries.length) : '';
   const frag = document.createDocumentFragment();
   for (const e of entries) {
     const tr = document.createElement('tr');
@@ -353,8 +365,8 @@ function updateRestore() {
   }
   const result = restore(answer, state.previewVault);
   els.restored.value = result.text;
-  const parts = [`${result.restored} ${result.restored === 1 ? 'placeholder' : 'placeholders'} restored.`];
-  if (result.unknown.length) parts.push(`Not in this session: ${result.unknown.join(', ')}.`);
+  const parts = [msg.restored(result.restored)];
+  if (result.unknown.length) parts.push(msg.unknown(result.unknown.join(', ')));
   els.restoreSummary.textContent = parts.join(' ');
 }
 
@@ -444,7 +456,7 @@ function addTerm(text: string, type: EntityType) {
   if (!value) return;
   if (!state.userTerms.some((t) => t.text === value && t.type === type)) state.userTerms.push({ text: value, type });
   update();
-  toast(`Hiding "${value}" everywhere in the text`);
+  toast(msg.hiding(value));
 }
 
 els.selectionAdd.addEventListener('click', () => {
@@ -459,16 +471,21 @@ els.termForm.addEventListener('submit', (e) => {
   els.termText.value = '';
 });
 
-for (const select of [els.selectionType, els.termType]) {
-  for (const type of ['PERSON', 'ORG', 'LOCATION', 'ADDRESS', 'EMAIL', 'PHONE', 'OTHER'] as EntityType[]) {
-    const opt = document.createElement('option');
-    opt.value = type;
-    opt.textContent = TYPE_LABELS[type];
-    select.append(opt);
+function fillTypeSelects() {
+  for (const select of [els.selectionType, els.termType]) {
+    const current = select.value;
+    select.replaceChildren();
+    for (const type of ['PERSON', 'ORG', 'LOCATION', 'ADDRESS', 'EMAIL', 'PHONE', 'OTHER'] as EntityType[]) {
+      const opt = document.createElement('option');
+      opt.value = type;
+      opt.textContent = typeLabel(type);
+      select.append(opt);
+    }
+    if (current) select.value = current;
   }
 }
 
-async function copy(text: string, what: string) {
+async function copy(text: string, what: 'redacted' | 'restored') {
   if (!text) return;
   try {
     await navigator.clipboard.writeText(text);
@@ -481,18 +498,18 @@ async function copy(text: string, what: string) {
     document.execCommand('copy');
     ta.remove();
   }
-  toast(`${what} copied`);
+  toast(msg.copied(what));
 }
 
 function copyOutput() {
   // From now on the values in this text keep their placeholders, even if you paste
   // another text later. That way an answer about either text restores correctly.
   state.sessionVault = state.previewVault.clone();
-  void copy(els.output.value, 'Redacted text');
+  void copy(els.output.value, 'redacted');
 }
 
 $('copy-output').addEventListener('click', copyOutput);
-$('copy-restored').addEventListener('click', () => void copy(els.restored.value, 'Restored text'));
+$('copy-restored').addEventListener('click', () => void copy(els.restored.value, 'restored'));
 els.input.addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
     e.preventDefault();
@@ -510,14 +527,11 @@ $('forget').addEventListener('click', () => {
   els.input.value = '';
   els.answer.value = '';
   setText('');
-  toast('Text and mapping cleared from memory');
+  toast(msg.cleared());
 });
 
-els.modelLoad.textContent = `Turn on name detection`;
 els.modelLoad.setAttribute('aria-describedby', 'model-text');
-els.modelLoad.title = `Downloads about ${modelCfg.downloadMb.wasm} MB on WASM or ${modelCfg.downloadMb.webgpu} MB on WebGPU, once`;
 els.modelLoad.addEventListener('click', startModel);
-els.modelText.textContent = `Numbers, emails and addresses are found by rules. Names need a one time ${modelCfg.downloadMb.wasm} MB model.`;
 
 let toastTimer: number | undefined;
 function toast(message: string) {
@@ -527,7 +541,50 @@ function toast(message: string) {
   toastTimer = window.setTimeout(() => els.toast.classList.remove('show'), 1800);
 }
 
-update();
+/* Language and theme ------------------------------------------------------------------ */
+
+function applyLang() {
+  applyStatic();
+  els.review.dataset.empty = t('step2.empty');
+  fillTypeSelects();
+  renderModelUi();
+  renderThemeButton();
+  update();
+}
+
+for (const b of document.querySelectorAll<HTMLButtonElement>('[data-lang]')) {
+  b.addEventListener('click', () => {
+    if (b.dataset.lang === lang) return;
+    setLang(b.dataset.lang as Lang);
+    applyLang();
+  });
+}
+
+const THEME_KEY = 'local-redactor:theme';
+const themeBtn = $<HTMLButtonElement>('theme-toggle');
+function currentTheme(): 'light' | 'dark' {
+  const set = document.documentElement.dataset.theme;
+  if (set === 'light' || set === 'dark') return set;
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+function renderThemeButton() {
+  const label = currentTheme() === 'dark' ? t('nav.theme.toLight') : t('nav.theme.toDark');
+  themeBtn.setAttribute('aria-label', label);
+  themeBtn.title = label;
+}
+themeBtn.addEventListener('click', () => {
+  const next = currentTheme() === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try {
+    localStorage.setItem(THEME_KEY, next);
+  } catch {
+    /* storage can be blocked */
+  }
+  renderThemeButton();
+});
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', renderThemeButton);
+
+applyLang();
 if (readPref()) startModel();
 
 /* View tabs: review highlights or the redacted text ----------------------------------- */

@@ -2,6 +2,18 @@
 
 All notable changes to this project are written down here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Swedish interface, with an SV and EN switch. Swedish is picked automatically when the browser is set to Swedish.
+- Light and dark themes. The page follows the system setting until you choose one, and remembers the choice.
+
+### Changed
+
+- New look built around redaction: ink on paper, a real redaction bar in the headline and a before and after example of what the AI sees.
+- The model status is a compact bar at the top instead of a large box.
+
 ## [0.1.0] - 2026-12-03
 
 First public release.

@@ -28,7 +28,7 @@ This tool makes the safe path the easy one:
 
 ## What leaves your device
 
-Your text: nothing. There is no backend, no analytics, no cookies, and nothing is written to storage. The only thing remembered between visits is whether you turned name detection on.
+Your text: nothing. There is no backend, no analytics, no cookies, and your text is never written to storage. The only things remembered between visits are three preferences: whether you turned name detection on, your language and your light or dark theme.
 
 The name model: once. The first time you turn on name detection, the browser downloads the model weights from the Hugging Face CDN (about 182 MB on WASM, 358 MB on WebGPU) and keeps them in its cache. The model downloads once, your text never does.
 
