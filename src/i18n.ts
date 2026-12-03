@@ -263,7 +263,10 @@ export const msg = {
   },
   downloading: (a: string, b: string) =>
     lang === 'sv' ? `Laddar ner ${a} av ${b} MB (bara första gången)` : `Downloading ${a} of ${b} MB (only the first time)`,
-  readyBadge: (where: string) => (lang === 'sv' ? `Namn med ${where}` : `Names on ${where}`),
+  readyBadge: (where: string) =>
+    lang === 'sv'
+      ? `Namnigenkänning på${where.startsWith('WebGPU') ? ' (grafikkort)' : ' (processor)'}`
+      : `Name detection on${where.startsWith('WebGPU') ? ' (graphics card)' : ' (CPU)'}`,
   readyText: (where: string, dtype: string, secs: string, note?: string) =>
     (lang === 'sv'
       ? `Namnmodellen är klar med ${where}, ${dtype}-vikter, laddad på ${secs} s.`
