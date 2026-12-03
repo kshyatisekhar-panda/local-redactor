@@ -53,6 +53,7 @@ const GROUP: Record<EntityType, string> = {
   PERSONNUMMER: 'id',
   SAMORDNINGSNUMMER: 'id',
   ORGNR: 'id',
+  BIRTHDATE: 'id',
   IBAN: 'money',
   CARD: 'money',
   OTHER: 'other',

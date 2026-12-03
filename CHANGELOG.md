@@ -4,6 +4,10 @@ All notable changes to this project are written down here. The format follows [K
 
 ## [Unreleased]
 
+### Added
+
+- Dates of birth are detected when a birth keyword comes right before them ("född 16 november 1990", "date of birth: 1990-11-16", "DOB 11/16/1990"). Only the date is hidden.
+
 ### Changed
 
 - Names in all caps signatures (`MÄRTA HOLMGREN`) are now found: the model reads short lines written entirely in capitals in title case. Hard set F1 went from 90.7 to 92.1, person recall from 66.7 to 73.3.

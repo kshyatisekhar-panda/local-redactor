@@ -1,5 +1,6 @@
 import type { Span } from '../types';
 import { detectAddresses, detectPostcodes } from './address';
+import { detectBirthdates } from './birthdate';
 import { detectEmails, detectIps, detectPhones, detectUrls } from './contact';
 import { detectCards, detectIbans } from './finance';
 import { detectSwedishIds } from './personnummer';
@@ -15,6 +16,7 @@ export function detectRules(text: string): Span[] {
     ...detectIbans(text),
     ...detectCards(text),
     ...detectSwedishIds(text),
+    ...detectBirthdates(text),
     ...detectIps(text),
     ...detectPhones(text),
     ...detectAddresses(text),
