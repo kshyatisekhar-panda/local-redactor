@@ -13,7 +13,7 @@ Hej [PERSON_1]! ... konsulten [PERSON_2], personnummer [PERSONNUMMER_1], telefon
 
 ![Local Redactor: Swedish text with a personnummer, address, phone number, IBAN and email highlighted for redaction](docs/screenshot.png)
 
-*The Swedish example with the rule detectors on. Names are found too once name detection is turned on.*
+*The Swedish example with the rule detectors on. Names are found too once name detection is turned on. The interface is in English and Swedish, in light and dark.*
 
 ## Why
 
