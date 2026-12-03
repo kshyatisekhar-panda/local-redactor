@@ -3,8 +3,11 @@
 [![CI](https://github.com/kshyatisekhar-panda/local-redactor/actions/workflows/ci.yml/badge.svg)](https://github.com/kshyatisekhar-panda/local-redactor/actions/workflows/ci.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Runs in the browser](https://img.shields.io/badge/runs-in%20the%20browser-4f46e5.svg)
+[![Live demo](https://img.shields.io/badge/live-local--redactor.vercel.app-111111.svg)](https://local-redactor.vercel.app)
 
 Hide personal data in Swedish and English text before you paste it into ChatGPT or Claude, then put the real values back into the answer. It all runs in your browser tab. There is no server.
+
+**[Try it live: local-redactor.vercel.app](https://local-redactor.vercel.app)**
 
 ```
 Hej Karin! ... konsulten Johan Lindqvist, personnummer 19901116-2964, telefon 070-174 06 43
