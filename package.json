@@ -3,6 +3,23 @@
   "private": true,
   "version": "0.1.0",
   "description": "Redact personal data from English and Swedish text in the browser before you paste it into an AI chat.",
+  "license": "MIT",
+  "author": "Kshyatisekhar Panda",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kshyatisekhar-panda/local-redactor.git"
+  },
+  "keywords": [
+    "privacy",
+    "gdpr",
+    "redaction",
+    "pii",
+    "ner",
+    "transformers.js",
+    "webgpu",
+    "swedish",
+    "personnummer"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite --port 5173 --strictPort",

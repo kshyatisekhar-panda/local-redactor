@@ -1,11 +1,19 @@
 # Local Redactor
 
+[![CI](https://github.com/kshyatisekhar-panda/local-redactor/actions/workflows/ci.yml/badge.svg)](https://github.com/kshyatisekhar-panda/local-redactor/actions/workflows/ci.yml)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![Runs in the browser](https://img.shields.io/badge/runs-in%20the%20browser-4f46e5.svg)
+
 Hide personal data in Swedish and English text before you paste it into ChatGPT or Claude, then put the real values back into the answer. It all runs in your browser tab. There is no server.
 
 ```
 Hej Karin! ... konsulten Johan Lindqvist, personnummer 19901116-2964, telefon 070-174 06 43
 Hej [PERSON_1]! ... konsulten [PERSON_2], personnummer [PERSONNUMMER_1], telefon [PHONE_1]
 ```
+
+![Local Redactor: Swedish text with a personnummer, address, phone number, IBAN and email highlighted for redaction](docs/screenshot.png)
+
+*The Swedish example with the rule detectors on. Names are found too once name detection is turned on.*
 
 ## Why
 
@@ -200,3 +208,7 @@ src/main.ts          the page
 eval/                dataset generator, hard set and evaluation script
 tests/               Vitest unit tests
 ```
+
+## License
+
+[MIT](LICENSE)
