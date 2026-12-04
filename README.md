@@ -141,24 +141,24 @@ Run it yourself with `npm run eval`. Results below are from that command, copied
 
 | Type | Gold | Rules only P | R | F1 | Rules + model P | R | F1 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| PERSON | 30 | n/a | 0.0 | n/a | 100.0 | 66.7 | 80.0 |
+| PERSON | 30 | n/a | 0.0 | n/a | 100.0 | 73.3 | 84.6 |
 | ORG | 10 | n/a | 0.0 | n/a | 100.0 | 90.0 | 94.7 |
 | LOCATION | 5 | n/a | 0.0 | n/a | 71.4 | 100.0 | 83.3 |
 | EMAIL | 5 | 100.0 | 80.0 | 88.9 | 100.0 | 80.0 | 88.9 |
 | Other rule types (ADDRESS, PHONE, ids, IBAN, CARD, IP, URL) | 30 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 |
-| **All** | 80 | **100.0** | **42.5** | **59.6** | **97.1** | **85.0** | **90.7** |
+| **All** | 80 | **100.0** | **42.5** | **59.6** | **97.2** | **87.5** | **92.1** |
 
 | Setup | Personal characters hidden | Hidden characters that were personal |
 |---|---:|---:|
 | Rules only | 58.3 | 100.0 |
-| Rules + model | 90.2 | 100.0 |
+| Rules + model | 92.3 | 100.0 |
 
 The browser uses the q8 weights on WASM, which is what the tables above measure. On WebGPU it uses the fp16 weights; `npm run eval -- --dtype fp16` gives 97.3 overall on the synthetic set and 90.7 on the hard set.
 
 ### How to read this honestly
 
 * **The rule scores are flattering.** I wrote the rules and the synthetic templates, so 100 on every structured type mostly shows that the rules handle the formats I thought of. Real text will contain formats I did not think of. The hard set is a fairer test and still has few examples per type: one personnummer, two card numbers. Treat it as a smoke test, not a benchmark.
-* **Names are the weak spot.** On the hard set the model missed a third of the people: everything written in lowercase (`anna-karin ek-lund`, `bill`, `hope`), both all caps signatures (`MÄRTA HOLMGREN`, `KWAME MENSAH`), a username (`oskar.nyberg`) and "Priya" in a short sentence. The model is cased and leans heavily on capital letters.
+* **Names are the weak spot.** On the hard set the model misses about a quarter of the people: everything written in lowercase (`anna-karin ek-lund`, `bill`, `hope`), a username (`oskar.nyberg`) and "Priya" in a short sentence. The model is cased and leans heavily on capital letters. All caps signatures (`MÄRTA HOLMGREN`, `KWAME MENSAH`) used to be missed too; the model now reads short all caps lines in title case, which found both.
 * **Organisations are second weakest.** Invented Swedish company names without "AB", such as "Solvik Tandvård", are often tagged as places, and "Region Stockholm" became a place. They are still hidden, which is why the character level numbers are higher than the strict ones, but they get the wrong placeholder type.
 * **Ambiguous names.** "Sofia" and "Georgia" are tagged as places.
 * **Obfuscated email** like "erik punkt sandberg at example punkt com" is not found.
@@ -184,7 +184,7 @@ The first `npm run eval` downloads the model into `.cache/models`. The build is 
 ## Limitations
 
 * Detection is good, not perfect. Read the highlights before you share anything. The tool reduces risk, it does not remove it.
-* Names in lowercase or all caps are often missed (see above). So are usernames and nicknames.
+* Names in lowercase are often missed (see above). So are usernames and nicknames.
 * Dates of birth, ages, job titles, health details and other indirect identifiers are not detected. A redacted text can still identify someone through context.
 * Only Swedish and English were tested. Other languages may work partly, because the model is multilingual, but nothing was measured.
 * Swedish genitive forms are handled only when the tokenizer splits off the final s. Otherwise "Astrids" and "Astrid" get different placeholders, though both are hidden.
@@ -194,7 +194,6 @@ The first `npm run eval` downloads the model into `.cache/models`. The build is 
 
 ## What I would do next
 
-* Run the model a second time on a copy of the text with all caps words in title case, to catch signatures.
 * Fine tune a small model on Swedish and English PII data (SUC 3.0 plus synthetic data like this set) and quantise it, instead of picking the best existing one.
 * Detect dates of birth, and offer to generalise them ("1990") instead of hiding them.
 * A larger evaluation set written by other people, ideally from real but consented and anonymised text.

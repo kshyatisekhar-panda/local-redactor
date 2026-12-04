@@ -2,6 +2,12 @@
 
 All notable changes to this project are written down here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Names in all caps signatures (`MÄRTA HOLMGREN`) are now found: the model reads short lines written entirely in capitals in title case. Hard set F1 went from 90.7 to 92.1, person recall from 66.7 to 73.3.
+
 ## [0.2.0] - 2026-12-04
 
 ### Added

@@ -97,7 +97,7 @@
       "predictedChars": 647,
       "correctChars": 647
     },
-    "msPerText": 0.4919466666666665,
+    "msPerText": 1.0124966666666675,
     "errorCount": 46
   },
   {
@@ -105,9 +105,9 @@
     "examples": 30,
     "perType": {
       "PERSON": {
-        "tp": 20,
+        "tp": 22,
         "fp": 0,
-        "fn": 10
+        "fn": 8
       },
       "PHONE": {
         "tp": 8,
@@ -172,33 +172,33 @@
     },
     "perLang": {
       "sv": {
-        "tp": 34,
+        "tp": 35,
         "fp": 1,
-        "fn": 6
+        "fn": 5
       },
       "en": {
-        "tp": 34,
+        "tp": 35,
         "fp": 1,
-        "fn": 6
+        "fn": 5
       }
     },
     "names": {
-      "tp": 34,
+      "tp": 36,
       "fp": 2,
-      "fn": 11
+      "fn": 9
     },
     "overall": {
-      "tp": 68,
+      "tp": 70,
       "fp": 2,
-      "fn": 12
+      "fn": 10
     },
     "chars": {
       "goldChars": 1109,
-      "coveredChars": 1000,
-      "predictedChars": 1000,
-      "correctChars": 1000
+      "coveredChars": 1024,
+      "predictedChars": 1024,
+      "correctChars": 1024
     },
-    "msPerText": 51.91372666666666,
-    "errorCount": 12
+    "msPerText": 227.21206999999995,
+    "errorCount": 10
   }
 ]
