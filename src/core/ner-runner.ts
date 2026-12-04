@@ -1,5 +1,5 @@
 import type { PreTrainedModel, PreTrainedTokenizer } from '@huggingface/transformers';
-import { chunkText, decodeEntities, refineModelSpans, softmaxRows } from './ner';
+import { chunkText, decodeEntities, refineModelSpans, softmaxRows, titleCaseShoutedLines } from './ner';
 import type { Span } from './types';
 
 /**
@@ -14,7 +14,9 @@ export async function runNer(
 ): Promise<Span[]> {
   const id2label = (model.config as unknown as { id2label: Record<string, string> }).id2label;
   const spans: Span[] = [];
-  for (const chunk of chunkText(text)) {
+  // The model reads a copy with shouted lines in title case; offsets are identical.
+  const readable = titleCaseShoutedLines(text);
+  for (const chunk of chunkText(readable)) {
     const tokens = tokenizer.tokenize(chunk.text).slice(0, 510);
     const inputs = tokenizer(chunk.text, { truncation: true, max_length: 512 });
     const output = await model(inputs);
@@ -28,7 +30,9 @@ export async function runNer(
     const decoded = decodeEntities(chunk.text, { tokens: tokens.slice(0, rows), probs }, { id2label, threshold });
     const found = refineModelSpans(chunk.text, decoded);
     for (const s of found) {
-      spans.push({ ...s, start: s.start + chunk.offset, end: s.end + chunk.offset });
+      const start = s.start + chunk.offset;
+      const end = s.end + chunk.offset;
+      spans.push({ ...s, start, end, text: text.slice(start, end) });
     }
   }
   return spans;

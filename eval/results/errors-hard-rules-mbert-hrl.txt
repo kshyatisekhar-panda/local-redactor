@@ -1,12 +1,10 @@
 hard-sv-01  MISSED PERSON "anna-karin ek-lund"
 hard-sv-01  MISSED PERSON "björn"
 hard-sv-03  MISSED ORG "Region Stockholm"  (got LOCATION "Region Stockholm")
-hard-sv-04  MISSED PERSON "MÄRTA HOLMGREN"
 hard-sv-05  MISSED EMAIL "erik punkt sandberg at example punkt com"
 hard-sv-11  MISSED PERSON "oskar.nyberg"
 hard-en-01  MISSED PERSON "bill"
 hard-en-01  MISSED PERSON "hope"
 hard-en-01  MISSED PERSON "bill"
 hard-en-05  MISSED PERSON "Priya"
-hard-en-07  MISSED PERSON "KWAME MENSAH"
 hard-en-08  MISSED PERSON "Georgia"  (got LOCATION "Georgia")
