@@ -47,6 +47,7 @@ Two kinds of detection run side by side, and their results are merged.
 |---|---|
 | Personnummer and samordningsnummer | All common formats (`YYMMDD-NNNN`, `YYYYMMDDNNNN`, `+` for people over 100). The date must exist (with leap years when the century is known), the Luhn check digit must match, and day 61 to 91 means samordningsnummer. A bare ten digit number that also reads as a Swedish phone number counts as a phone number unless a keyword like "personnummer" comes right before it. |
 | Organisationsnummer | Third digit 2 or higher, Luhn check. Without a hyphen it needs a keyword such as "org.nr". |
+| Date of birth | Only right after a birth keyword ("född", "födelsedatum", "born", "date of birth", "DOB"), so meeting dates and deadlines stay visible. ISO, European and US numeric dates, and written dates in Swedish and English ("16 november 1990", "November 16, 1990"). Only the date is hidden; the keyword stays. |
 | Phone numbers | Swedish national and `+46` formats, British, American and other international numbers. Dates, amounts, versions and plain long numbers are rejected. |
 | Email | Unicode aware, so `åsa.öberg@example.org` works. |
 | IBAN | Country length table and the ISO 13616 mod 97 check. |
@@ -185,7 +186,7 @@ The first `npm run eval` downloads the model into `.cache/models`. The build is 
 
 * Detection is good, not perfect. Read the highlights before you share anything. The tool reduces risk, it does not remove it.
 * Names in lowercase are often missed (see above). So are usernames and nicknames.
-* Dates of birth, ages, job titles, health details and other indirect identifiers are not detected. A redacted text can still identify someone through context.
+* Ages, job titles, health details and other indirect identifiers are not detected, and a date of birth is only found when a birth keyword comes right before it. A redacted text can still identify someone through context.
 * Only Swedish and English were tested. Other languages may work partly, because the model is multilingual, but nothing was measured.
 * Swedish genitive forms are handled only when the tokenizer splits off the final s. Otherwise "Astrids" and "Astrid" get different placeholders, though both are hidden.
 * A typo in a personnummer makes the checksum fail, and then it is not detected. That is the price of the checksum keeping false positives down.
@@ -195,7 +196,7 @@ The first `npm run eval` downloads the model into `.cache/models`. The build is 
 ## What I would do next
 
 * Fine tune a small model on Swedish and English PII data (SUC 3.0 plus synthetic data like this set) and quantise it, instead of picking the best existing one.
-* Detect dates of birth, and offer to generalise them ("1990") instead of hiding them.
+* Offer to generalise dates of birth ("1990") instead of hiding them completely.
 * A larger evaluation set written by other people, ideally from real but consented and anonymised text.
 
 ## Project layout
