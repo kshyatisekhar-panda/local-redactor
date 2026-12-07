@@ -228,7 +228,9 @@ function cleanSpan(text: string, start: number, end: number, type: EntityType, s
  * Short words that the models in models.ts tend to tag as organisations even though they
  * are not names in the texts this tool sees: "IBAN", "IT" (the department) and so on.
  */
-const NOT_A_NAME = new Set(['IBAN', 'IT', 'HR', 'IP', 'VAT', 'CEO', 'CTO', 'CFO', 'VD', 'PDF', 'SMS', 'OK', 'ID', 'FAQ', 'AI', 'API', 'URL', 'Dr', 'Hej', 'Hi']);
+const NOT_A_NAME = new Set(['IBAN', 'IT', 'HR', 'IP', 'VAT', 'CEO', 'CTO', 'CFO', 'VD', 'PDF', 'SMS', 'OK', 'ID', 'FAQ', 'AI', 'API', 'URL', 'Dr', 'Hej', 'Hi',
+  // Sign-off abbreviations: MVH (med vänlig hälsning), VH, BR (best regards), KR (kind regards).
+  'MVH', 'Mvh', 'VH', 'Vh', 'BR', 'KR']);
 
 /**
  * Drops known non names and strips an English possessive, so "Sarah's" becomes "Sarah".
@@ -259,4 +261,30 @@ export function softmaxRows(data: ArrayLike<number>, rows: number, cols: number)
     out.push(row);
   }
   return out;
+}
+
+/**
+ * Name models lean heavily on capital letters, so a signature in all caps ("MÄRTA HOLMGREN")
+ * is often missed. This returns a copy of the text where every short line written entirely in
+ * capitals is turned into title case ("Märta Holmgren"). Each character is changed in place, so
+ * offsets in the copy match the original exactly. Normal sentences, and capitals inside them
+ * such as GDPR or IBAN, are left alone.
+ */
+export function titleCaseShoutedLines(text: string, maxWords = 6): string {
+  return text.replace(/[^\n]+/g, (line) => {
+    const letters = line.match(/\p{L}/gu) ?? [];
+    if (letters.length < 4) return line;
+    if (letters.some((c) => c !== c.toUpperCase() || c === c.toLowerCase())) return line;
+    const words = line.trim().split(/\s+/);
+    if (words.length < 2 || words.length > maxWords) return line;
+    let out = '';
+    let startOfWord = true;
+    for (const c of line) {
+      const lower = c.toLowerCase();
+      // Keep the character as it is if lower casing would change the length (rare, e.g. İ).
+      out += startOfWord || lower.length !== c.length ? c : lower;
+      startOfWord = !/[\p{L}\d]/u.test(c);
+    }
+    return out;
+  });
 }
