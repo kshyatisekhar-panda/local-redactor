@@ -1,0 +1,44 @@
+name: Missed or wrong detection
+description: Personal data that was not hidden, or something hidden that should not be
+labels: [detection]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste real personal data here.** Issues are public. Replace every real name, number and address with a made up one that has the same shape, for example `Anna Lindqvist` or the test personnummer `19121212-1212`.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened
+      options:
+        - Personal data was not hidden
+        - Something was hidden that is not personal data
+        - It was hidden with the wrong type
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: A made up example that shows it
+      description: The smallest text that reproduces it, with fake values only.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Was name detection on?
+      options:
+        - "Yes"
+        - "No, rules only"
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language of the text
+      options:
+        - Swedish
+        - English
+        - Both
